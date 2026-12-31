@@ -338,18 +338,18 @@
     "us": {
       "name": "United States",
       "language": "en",
-      "taxLabels": [ "Federal income tax", "Social Security and Medicare", "State and local income tax", "City Wage Taxes", "Capital gains tax" ],
+      "taxLabels": [ "Federal income tax", "Social Security and Medicare", "State and local income tax", "City Income Taxes", "Capital gains tax" ],
       "investmentLabels": [ "Brokerage", "529" ],
       "translations": {
-        "es": { "Federal income tax": "Impuesto federal sobre la renta", "Social Security and Medicare": "Seguro Social y Medicare", "State and local income tax": "Impuesto estatal y local sobre la renta", "City Wage Taxes": "Impuestos municipales sobre los salarios", "Capital gains tax": "Impuesto sobre ganancias de capital", "Brokerage": "Corretaje" },
-        "fr": { "Federal income tax": "Impôt fédéral sur le revenu", "Social Security and Medicare": "Social Security et Medicare", "State and local income tax": "Impôts sur le revenu des États et des collectivités locales", "City Wage Taxes": "Impôts municipaux sur les salaires", "Capital gains tax": "Impôt sur les plus-values", "Brokerage": "Courtage" },
-        "de": { "Federal income tax": "Einkommensteuer des Bundes", "Social Security and Medicare": "Social Security und Medicare", "State and local income tax": "Einkommensteuer der Bundesstaaten und Gemeinden", "City Wage Taxes": "Städtische Lohnsteuern", "Capital gains tax": "Steuer auf Veräußerungsgewinne", "Brokerage": "Depot" },
-        "it": { "Federal income tax": "Imposta federale sul reddito", "Social Security and Medicare": "Social Security e Medicare", "State and local income tax": "Imposta statale e locale sul reddito", "City Wage Taxes": "Imposte comunali sugli stipendi", "Capital gains tax": "Imposta sulle plusvalenze", "Brokerage": "Conto titoli" }
+        "es": { "Federal income tax": "Impuesto federal sobre la renta", "Social Security and Medicare": "Seguro Social y Medicare", "State and local income tax": "Impuesto estatal y local sobre la renta", "City Income Taxes": "Impuestos municipales sobre la renta", "Capital gains tax": "Impuesto sobre ganancias de capital", "Brokerage": "Corretaje" },
+        "fr": { "Federal income tax": "Impôt fédéral sur le revenu", "Social Security and Medicare": "Social Security et Medicare", "State and local income tax": "Impôts sur le revenu des États et des collectivités locales", "City Income Taxes": "Impôts municipaux sur le revenu", "Capital gains tax": "Impôt sur les plus-values", "Brokerage": "Courtage" },
+        "de": { "Federal income tax": "Einkommensteuer des Bundes", "Social Security and Medicare": "Social Security und Medicare", "State and local income tax": "Einkommensteuer der Bundesstaaten und Gemeinden", "City Income Taxes": "Städtische Einkommensteuern", "Capital gains tax": "Steuer auf Veräußerungsgewinne", "Brokerage": "Depot" },
+        "it": { "Federal income tax": "Imposta federale sul reddito", "Social Security and Medicare": "Social Security e Medicare", "State and local income tax": "Imposta statale e locale sul reddito", "City Income Taxes": "Imposte comunali sul reddito", "Capital gains tax": "Imposta sulle plusvalenze", "Brokerage": "Conto titoli" }
       },
       "currencyCode": "USD",
       "economicData": {
         "inflation": 2.7387,
-        "exchangeRate": { "perEur": 1.07 }
+        "exchangeRate": { "perEur": 1.06 }
       },
       "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
     },

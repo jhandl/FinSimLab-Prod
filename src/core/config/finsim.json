@@ -8,6 +8,7 @@
   "showLocalTermsToggle": false,
   "showFullTourButton": true,
   "showPriceJustification": false,
+  "showCountryNotes": false,
   "showPensionTooltip": true,
   "autoShiftOnRelocationAgeChange": true,
   "linkCountryFlags": true,

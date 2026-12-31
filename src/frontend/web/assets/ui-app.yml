@@ -231,6 +231,7 @@ CountryAccessCheckout:
       gift:
         activation: {}
   countryList:
+    modelNotes: {}
     bulk: {}
     aria: {}
   tiers:

@@ -1,9 +1,9 @@
 {
   "packId": "tax-lv",
   "country": "lv",
-  "deployId": "1591d961ce4d1e873c264b0fd2897cc254035f26",
+  "deployId": "c5dec1d8f14ebafc58da60bc28adda74dc5f193b",
   "algorithm": "AES-256-GCM",
   "payload": "payload.enc",
-  "nonce": "TK3Rq_ULLeX4n_V9",
-  "payloadSha256": "333769c4ae1ea3659d4fcbf2f49ec94306b8c00af5f4ee7a3177999c9d37e6a6"
+  "nonce": "5K7WpxHUGtXBrgBU",
+  "payloadSha256": "de928bf0e494497886500c16ad35463207468f2465fc42d12d48a10f90117845"
 }

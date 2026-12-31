@@ -1145,6 +1145,131 @@ CountryAccessCheckout:
           eyebrow: Dein Aktionscode wird aktiviert
           message: Warten auf die Bestätigung des Aktionscodes. Das dauert normalerweise einige Sekunden.
   countryList:
+    modelNotes:
+      ar: |-
+        Für die Sozialabgaben verteilt FinSimLab dein Gehalt und die jährliche Sonderzahlung gleichmäßig auf alle Monate. Schwankt dein Gehalt stark, zahlst du möglicherweise weniger als hier berechnet.
+
+        Von deiner Rente zieht FinSimLab 6 % für die Krankenversicherung ab, als wärst du selbstständig gewesen. Warst du angestellt, kann deine Nettorente höher ausfallen.
+      at: |-
+        Standardmäßig teilt FinSimLab dein Jahresgehalt in 12 Monatsgehälter und zwei Sonderzahlungen in Höhe je eines Monatsgehalts auf. Du kannst auch 12 Zahlungen wählen. Davon hängt ab, wie viel Lohnsteuer abgezogen wird.
+
+        Die Einstellung gilt für beide Personen. Bekommt eine Person 14 Gehälter und die andere 12, stimmt die Anzahl nur für eine Person.
+      be: |-
+        Für die kommunale Einkommensteuer kannst du Löwen oder Mechelen wählen. Auch wenn du woanders wohnst, verwendet FinSimLab den Steuersatz der gewählten Stadt.
+
+        Bei den Sozialabgaben geht FinSimLab von 12 gleichen Monatsgehältern, einem 13. Gehalt und zusätzlichem Urlaubsgeld aus. Bekommst du eine dieser Sonderzahlungen oder beide nicht, können deine Abzüge anders ausfallen.
+      bg: |-
+        FinSimLab berücksichtigt bei der Einkommensteuer höchstens zwei Kinder. Hast du auch für ein drittes Kind Anspruch auf die Ermäßigung, kann die berechnete Steuer zu hoch sein.
+
+        Besitzt du ein Haus oder eine Wohnung, fehlen in der Rechnung die kommunale Grundsteuer und die Müllgebühren. Du kannst beides als jährliche Ausgaben eintragen.
+      br: |-
+        FinSimLab geht bei Paaren von getrennten Steuererklärungen aus. Eine mögliche Ersparnis durch eine gemeinsame Erklärung fehlt deshalb im Ergebnis.
+
+        Die Simulation lässt die Mindeststeuer auf hohe Einkommen außer Acht. Besteht ein großer Teil deines Einkommens aus Dividenden, kann deine Steuer höher ausfallen als hier berechnet.
+      ch: |-
+        Für die kommunale Einkommensteuer ist die Stadt Zürich voreingestellt. Du kannst auch Kilchberg oder Winterthur wählen. Selbst wenn du in einem anderen Kanton wohnst, gelten in der Simulation die Regeln des Kantons Zürich.
+
+        Die Wahl der Gemeinde wirkt sich nur auf die Einkommensteuer aus. Für die Vermögensteuer verwendet FinSimLab immer die Steuersätze der Stadt Zürich.
+      cy: |-
+        Wenn du eine Wohnung oder ein Haus vermietest, setzt FinSimLab 20 % der Mieteinnahmen als Kosten an. Pro 1.000 € Miete zieht es also 200 € für Kosten ab, bevor es die Einkommensteuer berechnet.
+
+        FinSimLab geht außerdem davon aus, dass Dividenden aus neueren Gewinnen stammen. Bei Ausschüttungen aus älteren Gewinnen kann die berechnete Steuer zu niedrig sein.
+      cz: |-
+        Wenn du eine Immobilie vermietest, zieht FinSimLab 30 % der Mieteinnahmen als Kosten ab, höchstens 600.000 CZK pro Jahr. Sind deine absetzbaren Kosten höher, kann die berechnete Steuer zu hoch sein.
+
+        Bei Familien rechnet FinSimLab die Steuergutschrift dem Elternteil mit dem höheren Gehalt zu. Dabei zählen höchstens zwei Kinder unter 18 Jahren.
+      de: |-
+        Ab 24 Jahren berechnet FinSimLab deinen Beitrag zur Pflegeversicherung so, als hättest du keine Kinder. Hast du Kinder, kann dein Nettogehalt höher ausfallen als hier angegeben.
+
+        FinSimLab zählt 84,5 % deiner gesetzlichen Rente zum steuerpflichtigen Einkommen. Dieser Anteil bleibt gleich, auch wenn deine Rente vor oder nach 2027 beginnt.
+      dk: |-
+        FinSimLab rechnet zunächst mit dem Einkommensteuersatz von Kopenhagen ohne Kirchensteuer. Zahlst du Kirchensteuer, wähle eine der Optionen für die Gemeindesteuer, die sie enthalten.
+
+        Bei Ehepaaren zählt FinSimLab die Erträge aus Aktien zusammen. Für den höheren Steuersatz gilt dabei die Einkommensgrenze für eine einzelne Person. So kann die berechnete Steuer zu hoch ausfallen.
+      ee: |-
+        Standardmäßig fließen bei FinSimLab 2 % deines Gehalts in die zweite Säule der Altersvorsorge. Du kannst auch 0 %, 4 % oder 6 % wählen. Für beide Personen gilt derselbe Satz.
+
+        Verkaufst du in einem normalen Depot eine Aktie mit Verlust und eine andere mit Gewinn, besteuert FinSimLab den Gewinn, ohne den Verlust abzuziehen. Auch in späteren Jahren wird der Verlust nicht angerechnet.
+      es: |-
+        FinSimLab berechnet deine Einkommensteuer standardmäßig einmal für Madrid und einmal für Katalonien und nimmt den Durchschnitt beider Beträge. Du kannst auch eine der beiden Regionen wählen. Für andere Regionen gibt es keine eigene Einstellung.
+
+        FinSimLab besteuert das Einkommen beider Personen getrennt. Eine mögliche Steuerersparnis durch eine gemeinsame Erklärung ist im Ergebnis nicht enthalten.
+      fi: |-
+        Für die Gemeindesteuer verwendet FinSimLab den Steuersatz von Helsinki, sofern du keinen anderen wählst. Die Auswahl ist begrenzt. Eventuell musst du den Satz wählen, der dem deiner Gemeinde am nächsten kommt.
+
+        Kannst du die Fahrtkosten zur Arbeit absetzen, zahlst du möglicherweise weniger Steuern als hier berechnet. FinSimLab berücksichtigt diesen Abzug nicht.
+      fr: |-
+        Bei der Einkommensteuer berücksichtigt FinSimLab nur ein Kind unter 18 Jahren. Hast du mehrere Kinder, kann die berechnete Steuerentlastung zu gering sein.
+
+        Wenn du über einen französischen Aktiensparplan (PEA) investierst, geht FinSimLab davon aus, dass du erst nach fünf Jahren Geld entnimmst. Hebst du früher Geld ab, zahlst du möglicherweise mehr Steuern als hier berechnet.
+      gr: |-
+        FinSimLab geht davon aus, dass du genug mit Karte oder auf anderem elektronischem Weg bezahlst, um die steuerliche Vorgabe zu erfüllen. Zahlst du meist bar, fehlt in der Schätzung möglicherweise ein Steuerzuschlag.
+
+        Besitzt du ein Haus oder eine Wohnung, fehlen die jährliche Grundsteuer (ENFIA) und die Gemeindegebühren. Du kannst beides als jährliche Ausgaben eintragen.
+      hr: |-
+        FinSimLab verwendet die Einkommensteuersätze von Zagreb, sofern du keine andere Option wählst. Fehlen die Sätze deiner Gemeinde, kannst du die nächstliegenden wählen.
+
+        Wenn du neben der gesetzlichen Rente weiterarbeitest, berechnet FinSimLab die Steuerermäßigung für deine Rente so, als wäre sie dein einziges Einkommen. Dadurch kann die geschätzte Gesamtsteuer zu hoch ausfallen.
+      hu: |-
+        FinSimLab berechnet die Steuerermäßigung für höchstens zwei Kinder. Bei drei oder mehr Kindern kann die tatsächliche Steuerersparnis höher sein.
+
+        Bei einem langfristigen Anlagekonto (TBSZ) geht FinSimLab davon aus, dass du das Geld nach dem Einzahlungsjahr noch fünf volle Jahre angelegt lässt. Steuern auf eine frühere Entnahme sind nicht eingerechnet.
+      ie: |-
+        FinSimLab berechnet deine Sozialversicherungsbeiträge (PRSI) so, als würdest du jede Woche gleich viel verdienen. Arbeitest du nur einen Teil des Jahres, kann die Summe von der auf deinen Gehaltsabrechnungen abweichen.
+
+        Wenn dir dein Haus oder deine Wohnung gehört, fehlt die örtliche Grundsteuer (Local Property Tax) in den Wohnkosten. Du kannst sie als jährliche Ausgabe eintragen.
+      it: |-
+        FinSimLab berechnet die örtliche Einkommensteuer so, als würdest du in Mailand in der Lombardei wohnen. Anderswo in Italien können in deiner Gemeinde und Region andere Steuersätze gelten.
+
+        FinSimLab nimmt außerdem an, dass du in einem Großunternehmen arbeitest und erst nach 1995 in die gesetzliche Rentenversicherung eingezahlt hast. Hast du früher angefangen, können die geschätzten Abzüge bei hohem Gehalt zu niedrig sein.
+      lt: |-
+        FinSimLab geht davon aus, dass du nicht in die litauische Zusatzrente einzahlst, die sogenannte zweite Säule. Zahlst du dort ein, kann dein tatsächliches Nettogehalt niedriger sein als hier angegeben.
+
+        Besitzt du ein Grundstück oder Gebäude, fehlen in der Rechnung die Grundsteuern und die Abgabe auf Zweitwohnungen. Du kannst diese Beträge als jährliche Ausgaben eintragen.
+      lu: |-
+        Verkaufst du eine Zweitwohnung nach sechs vollen Jahren, berechnet FinSimLab keine Steuer auf den Gewinn. Bei einem hohen Gewinn kann dadurch der Betrag, der dir nach dem Verkauf bleibt, deutlich zu hoch erscheinen.
+
+        FinSimLab geht außerdem von einer Vollzeitstelle mit regelmäßigem Gehalt aus. Arbeitest du in Teilzeit, zieht die Simulation möglicherweise zu hohe Sozialabgaben vom Gehalt ab.
+      lv: |-
+        FinSimLab behandelt das gesamte Guthaben auf deinem Anlagekonto zu Beginn der Simulation als eigene Einzahlungen. Enthält es bereits Gewinne, kann der Betrag, den du laut Simulation steuerfrei abheben kannst, zu hoch sein.
+
+        Vermietest du eine Immobilie, geht FinSimLab davon aus, dass du den Mietvertrag für die vereinfachte Besteuerung mit 10 % auf die Miete gemeldet hast und kaum Kosten hast.
+      mt: |-
+        Bei unverheirateten Paaren zählt FinSimLab beide Einkommen zusammen und besteuert die Summe so, als hätte eine Person alles verdient. Die berechnete Einkommensteuer kann dadurch zu hoch sein.
+
+        Wenn du verheiratet bist und Rente beziehst, musst du den steuerfreien Rentenbetrag und eine mögliche Steuerermäßigung selbst eintragen. Bleiben die Felder leer, berücksichtigt FinSimLab beides nicht.
+      nl: |-
+        Für die niederländische Steuer auf Anlagen (Box 3) verwendet FinSimLab den Wert deiner Aktien, Anleihen und Fonds zu Jahresbeginn. Für den Betrag über dem Freibetrag rechnet FinSimLab mit 6 % Ertrag, selbst wenn du in diesem Jahr Verluste machst.
+
+        Bargeld, Sparguthaben, Schulden und vermietete Immobilien bleiben bei dieser Berechnung außen vor.
+      pl: |-
+        Bei Ehepaaren geht FinSimLab von einer gemeinsamen Steuererklärung aus. Die Steuergutschrift für Kinder fehlt bei Ehepaaren. Hast du Anspruch darauf, kann die berechnete Steuer zu hoch sein.
+
+        FinSimLab geht außerdem davon aus, dass du das ganze Jahr dieselbe Stelle an deinem Wohnort hast. Wechselst du die Stelle oder arbeitest nur einige Monate, können deine absetzbaren beruflichen Kosten anders ausfallen.
+      pt: |-
+        Wenn du eine Immobilie mit Gewinn verkaufst, berechnet FinSimLab die Steuer auf die Hälfte des Gewinns, ohne dein übriges Einkommen einzubeziehen. Bei hohem Gehalt kann die geschätzte Steuer auf den Verkauf zu niedrig sein.
+
+        FinSimLab berechnet die kommunale Steuerermäßigung so, als würdest du in Viseu wohnen und deine Steuererklärung fristgerecht abgeben. Deine Gemeinde kann eine andere Ermäßigung gewähren.
+      ro: |-
+        Für die Krankenversicherung rechnet FinSimLab alle Miet- und Kapitalerträge des Haushalts einer Person zu. Verteilen sich diese Einkünfte auf zwei Personen, kann der geschätzte Beitrag zu hoch sein.
+
+        FinSimLab geht außerdem davon aus, dass du aus einer Hauptbeschäftigung jeden Monat das gleiche Gehalt bekommst. Bei einem Stellenwechsel oder einer hohen Sonderzahlung können die Abzüge auf deinen Gehaltsabrechnungen anders ausfallen.
+      se: |-
+        Wenn du mit 66 Jahren oder später noch arbeitest, berechnet FinSimLab die Steuer auf dein Gehalt wie bei jüngeren Beschäftigten. Dein Nettogehalt kann höher ausfallen als hier angegeben.
+
+        Bei Mieteinnahmen geht FinSimLab davon aus, dass du ein einzelnes Haus besitzt und es ganzjährig vermietest. Vermietest du eine Wohnung oder dauert die Vermietung nur wenige Monate, können andere Steuerabzüge gelten.
+      si: |-
+        FinSimLab zieht für jede versicherte Person im Job den festen Krankenversicherungsbeitrag für ein ganzes Jahr ab. Warst du nur einen Teil des Jahres versichert, kann der Abzug zu hoch sein.
+
+        Verkaufst du dein selbst genutztes Zuhause, geht FinSimLab davon aus, dass du dort die für die volle Steuerbefreiung nötigen drei Jahre durchgehend gewohnt hast. Bist du zeitweise ausgezogen, kann die geschätzte Steuer auf den Verkauf zu niedrig sein.
+      sk: |-
+        FinSimLab rechnet den Steuerbonus für höchstens zwei Kinder dem Elternteil mit dem höheren Gehalt zu. Wäre der Bonus beim anderen Elternteil höher, erscheint dieser Vorteil nicht im Ergebnis.
+
+        Bei Aktien und Anleihen geht FinSimLab davon aus, dass du an einem regulierten Markt handelst. Nach zwei vollen Jahren behandelt die Simulation den Gewinn aus dem Verkauf als steuerfrei.
+      us: |-
+        Voreingestellt ist Kalifornien. Für die örtlichen Steuern geht FinSimLab davon aus, dass du das ganze Jahr in der größten Stadt des gewählten Bundesstaats wohnst und arbeitest. In deiner Stadt können andere Steuern anfallen.
+
+        Bei unverheirateten Paaren besteuert FinSimLab die Gehälter getrennt, zählt aber Anlagegewinne und Dividenden zusammen. Dadurch kann die geschätzte Einkommensteuer auf Bundesebene zu hoch ausfallen.
     addCountries: Dein Tarif umfasst jetzt mehr Länder. Wähle aus, welche du hinzufügen möchtest. Nach dem Speichern ist diese Auswahl endgültig.
     empty: Keine Länder entsprechen deinen Filtern.
     sortSelected: Ausgewählte Länder zuerst

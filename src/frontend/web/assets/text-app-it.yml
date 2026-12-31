@@ -1145,6 +1145,131 @@ CountryAccessCheckout:
           eyebrow: Attivazione della promozione
           message: In attesa della conferma della promozione. Di solito bastano pochi secondi.
   countryList:
+    modelNotes:
+      ar: |-
+        Per stimare i contributi previdenziali, FinSimLab distribuisce lo stipendio e la tredicesima in parti uguali sui dodici mesi. Se lo stipendio varia molto da un mese all’altro, potresti pagare meno del previsto.
+
+        Dalla pensione detrae il 6% per l’assistenza sanitaria, come se avessi lavorato in proprio. Se hai lavorato come dipendente, la tua pensione netta potrebbe essere più alta.
+      at: |-
+        Per impostazione predefinita, FinSimLab divide lo stipendio annuo in 12 mensilità più tredicesima e quattordicesima dello stesso importo. Puoi scegliere solo 12 mensilità. La scelta cambia le imposte trattenute sullo stipendio.
+
+        L’impostazione vale per entrambi i partner. Se uno riceve 14 mensilità e l’altro 12, per uno dei due il calcolo userà il numero sbagliato di mensilità.
+      be: |-
+        Per l’imposta comunale sul reddito puoi scegliere tra Lovanio e Mechelen. Anche se abiti altrove, FinSimLab applica l’aliquota della città scelta.
+
+        Per stimare i contributi sociali, FinSimLab presume che tu riceva 12 stipendi mensili uguali, una tredicesima e un premio per le ferie. Se non ricevi entrambe le somme extra, le trattenute potrebbero essere diverse.
+      bg: |-
+        FinSimLab riduce l’imposta sul reddito per un massimo di due figli. Se anche un terzo figlio dà diritto alla riduzione, l’imposta stimata potrebbe essere troppo alta.
+
+        Se hai una casa di proprietà, FinSimLab non include l’imposta comunale sull’immobile né la tassa sui rifiuti. Puoi aggiungere entrambe alle spese annuali.
+      br: |-
+        FinSimLab presume che ciascun partner presenti una dichiarazione dei redditi separata. Se la dichiarazione congiunta vi farebbe pagare meno imposte, il risparmio non compare nei risultati.
+
+        La simulazione non include l’imposta minima sui redditi elevati. Se gran parte del tuo reddito proviene da dividendi, potresti pagare più imposte del previsto.
+      ch: |-
+        Per l’imposta comunale sul reddito, FinSimLab usa inizialmente la città di Zurigo. Puoi anche scegliere Kilchberg o Winterthur. Se abiti in un altro cantone, il calcolo segue comunque le regole del cantone di Zurigo.
+
+        La scelta del comune incide solo sull’imposta sul reddito. Per stimare l’imposta sul patrimonio, FinSimLab usa sempre le aliquote della città di Zurigo.
+      cy: |-
+        Se dai in affitto una casa, FinSimLab presume che il 20% del canone serva a coprire le spese. Per ogni 1.000 € di affitto incassati, deduce 200 € di spese prima di calcolare l’imposta sul reddito.
+
+        FinSimLab presume anche che i dividendi provengano da utili recenti. Se provengono da utili di anni precedenti, l’imposta stimata potrebbe essere troppo bassa.
+      cz: |-
+        Se affitti un immobile, FinSimLab considera come spese il 30% dei canoni che incassi, fino a 600.000 CZK all’anno. Se le tue spese deducibili sono maggiori, l’imposta stimata potrebbe essere troppo alta.
+
+        Se hai figli, FinSimLab presume che il genitore con lo stipendio più alto richieda il credito d’imposta. Il calcolo considera al massimo due figli di età inferiore a 18 anni.
+      de: |-
+        Dai 24 anni FinSimLab calcola il contributo per l’assicurazione contro la perdita di autosufficienza come se non avessi figli. Se hai figli, lo stipendio netto potrebbe essere più alto della stima.
+
+        FinSimLab include l’84,5% della pensione pubblica nel reddito imponibile. La percentuale resta la stessa anche se inizi a ricevere la pensione prima o dopo il 2027.
+      dk: |-
+        FinSimLab usa inizialmente l’aliquota di Copenaghen senza l’imposta ecclesiastica. Se la paghi, scegli una delle opzioni per le imposte locali che la includono.
+
+        Per le coppie sposate, FinSimLab somma i redditi da azioni dei due coniugi, ma applica l’aliquota più alta appena il totale supera la soglia prevista per una sola persona. La stima dell’imposta può quindi essere troppo alta.
+      ee: |-
+        Per impostazione predefinita, FinSimLab destina il 2% dello stipendio al secondo pilastro della pensione. Puoi scegliere anche lo 0%, il 4% o il 6%. La stessa percentuale vale per entrambi i partner.
+
+        Se in un normale conto titoli vendi un’azione in perdita e un’altra in guadagno, FinSimLab tassa il guadagno senza sottrarre la perdita. Non la deduce neanche negli anni successivi.
+      es: |-
+        Di norma FinSimLab calcola l’imposta sul reddito una volta per Madrid e una per la Catalogna, poi fa la media dei due importi. Puoi anche scegliere una delle due regioni. Le altre non hanno un’impostazione dedicata.
+
+        FinSimLab tassa separatamente i redditi dei due partner. Se la dichiarazione congiunta vi farebbe risparmiare, il risparmio non compare nei risultati.
+      fi: |-
+        FinSimLab applica l’aliquota comunale di Helsinki se non ne scegli un’altra. Le opzioni sono limitate, quindi potresti dover scegliere l’aliquota più vicina a quella del tuo comune.
+
+        Se puoi dedurre le spese di viaggio tra casa e lavoro, potresti pagare meno imposte del previsto. FinSimLab non include questa deduzione.
+      fr: |-
+        Per calcolare l’imposta sul reddito della tua famiglia, FinSimLab considera un solo figlio minorenne. Se ne hai due o più, il risparmio fiscale stimato potrebbe essere troppo basso.
+
+        Se investi in un piano di risparmio in azioni (PEA), FinSimLab presume che tu aspetti cinque anni prima di prelevare. Se prelevi prima, potresti pagare più imposte del previsto.
+      gr: |-
+        FinSimLab presume che tu paghi con carta o altri mezzi elettronici una quota delle tue spese sufficiente a soddisfare il requisito fiscale. Se paghi soprattutto in contanti, la stima potrebbe tralasciare un’imposta aggiuntiva.
+
+        Se hai una casa di proprietà, la stima esclude l’imposta annuale sull’immobile (ENFIA) e le tasse comunali. Puoi aggiungerle alle spese annuali.
+      hr: |-
+        FinSimLab usa le aliquote dell’imposta sul reddito di Zagabria se non scegli un’altra opzione. Se quelle del tuo comune non sono in elenco, puoi scegliere le più vicine.
+
+        Se continui a lavorare mentre ricevi la pensione pubblica, FinSimLab calcola la riduzione d’imposta sulla pensione come se fosse il tuo unico reddito. L’imposta totale stimata potrebbe quindi essere troppo alta.
+      hu: |-
+        FinSimLab calcola l’agevolazione fiscale per un massimo di due figli. Se ne hai tre o più, la stima potrebbe includere solo una parte del risparmio a cui hai diritto.
+
+        Per un conto di investimento a lungo termine (TBSZ), FinSimLab presume che il denaro resti investito per cinque anni interi dopo l’anno del versamento. Non include le eventuali imposte sui prelievi anticipati.
+      ie: |-
+        FinSimLab stima i contributi previdenziali (PRSI) come se guadagnassi lo stesso importo ogni settimana. Se lavori solo per una parte dell’anno, il totale potrebbe essere diverso da quello che risulta dalle buste paga.
+
+        Se hai una casa di proprietà, FinSimLab non include l’imposta locale sull’immobile (Local Property Tax) nelle spese per la casa. Puoi aggiungerla come spesa annuale.
+      it: |-
+        FinSimLab calcola le addizionali comunali e regionali sul reddito come se abitassi a Milano, in Lombardia. Se vivi altrove in Italia, il tuo comune e la tua regione potrebbero applicare aliquote diverse.
+
+        Presume inoltre che tu lavori per una grande azienda e abbia iniziato a versare i contributi per la pensione pubblica dopo il 1995. Se hai iniziato prima e hai uno stipendio alto, le trattenute stimate potrebbero essere troppo basse.
+      lt: |-
+        FinSimLab presume che tu non versi contributi alla previdenza complementare lituana, chiamata secondo pilastro. Se li versi, lo stipendio netto indicato potrebbe superare quello che ricevi.
+
+        Se possiedi terreni o fabbricati, la simulazione esclude le imposte sugli immobili, compresa quella sulle seconde case. Puoi aggiungerle alle spese annuali.
+      lu: |-
+        Se vendi una seconda casa dopo averla posseduta per sei anni interi, FinSimLab non calcola imposte sul guadagno. Se il guadagno è elevato, la stima di quanto ti resta dopo la vendita può essere molto più alta del dovuto.
+
+        FinSimLab presume anche che tu lavori a tempo pieno con uno stipendio regolare. Se lavori a tempo parziale, potrebbe sottrarre troppi contributi sociali dallo stipendio.
+      lv: |-
+        Se il conto di investimento ha già un saldo all’inizio della simulazione, FinSimLab lo considera interamente composto da tuoi versamenti. Se include anche guadagni, la cifra che puoi prelevare senza pagare imposte potrebbe risultare troppo alta.
+
+        Se affitti un immobile, FinSimLab presume che tu abbia registrato il contratto per il regime semplificato al 10% sui canoni e che tu abbia pochissime spese.
+      mt: |-
+        Se tu e il tuo partner non siete sposati, FinSimLab somma i vostri redditi e calcola l’imposta come se li avesse guadagnati una sola persona. La stima può quindi essere troppo alta.
+
+        Se sei sposato e ricevi una pensione, devi inserire gli importi dell’eventuale esenzione e della riduzione d’imposta sulla pensione. Se lasci i campi vuoti, FinSimLab non applica nessuna delle due.
+      nl: |-
+        Per calcolare l’imposta olandese sugli investimenti (Box 3), FinSimLab usa il valore di azioni, obbligazioni e fondi a inizio anno. Presume un rendimento del 6% sulla parte che supera la soglia esente, anche se quell’anno subisci una perdita.
+
+        Il calcolo esclude contanti, risparmi in banca, debiti e immobili che dai in affitto.
+      pl: |-
+        Per le coppie sposate, FinSimLab presume che la dichiarazione sia congiunta. Non applica il credito d’imposta per i figli alle coppie sposate, quindi se ne avete diritto l’imposta stimata potrebbe essere troppo alta.
+
+        FinSimLab presume anche che tu abbia un unico lavoro nel comune di residenza per tutto l’anno. Se cambi lavoro o lavori solo alcuni mesi, l’importo che puoi dedurre per le spese di lavoro potrebbe essere diverso.
+      pt: |-
+        Se vendi una casa e ci guadagni, FinSimLab calcola l’imposta sulla metà del guadagno senza tenere conto degli altri redditi. Se ricevi anche uno stipendio alto, l’imposta stimata sulla vendita potrebbe essere troppo bassa.
+
+        FinSimLab calcola la riduzione comunale dell’imposta come se abitassi a Viseu e presentassi la dichiarazione in tempo. Il tuo comune potrebbe offrire una riduzione diversa.
+      ro: |-
+        Per stimare i contributi sanitari, FinSimLab attribuisce a una sola persona tutti i redditi familiari da affitti e investimenti. Se li condividi con il tuo partner, la stima potrebbe essere troppo alta.
+
+        FinSimLab presume anche che tu riceva lo stesso stipendio ogni mese da un unico lavoro principale. Se cambi lavoro o ricevi un premio elevato, le trattenute in busta paga potrebbero essere diverse.
+      se: |-
+        Se continui a lavorare dai 66 anni in poi, FinSimLab calcola le imposte sullo stipendio come se avessi meno di 66 anni. Il tuo stipendio netto potrebbe essere più alto della stima.
+
+        Se incassi affitti, FinSimLab presume che tu dia in affitto una sola casa di tua proprietà per tutto l’anno. Le deduzioni possono cambiare se affitti un appartamento o se la locazione dura solo pochi mesi.
+      si: |-
+        FinSimLab detrae la quota fissa dell’assicurazione sanitaria per un anno intero per ogni lavoratore assicurato. Se la tua copertura è durata solo parte dell’anno, la trattenuta potrebbe essere troppo alta.
+
+        Quando vendi l’abitazione principale, FinSimLab presume che tu ci abbia vissuto senza interruzioni per i tre anni necessari all’esenzione totale. Se hai abitato altrove per un periodo, l’imposta stimata sulla vendita potrebbe essere troppo bassa.
+      sk: |-
+        FinSimLab presume che il genitore con lo stipendio più alto richieda il bonus fiscale per un massimo di due figli. FinSimLab non verifica se l’altro genitore avrebbe diritto a un bonus maggiore.
+
+        Per azioni e obbligazioni, FinSimLab presume che tu operi su un mercato regolamentato. Considera esente da imposte il guadagno sulla vendita dopo due anni interi di possesso.
+      us: |-
+        FinSimLab parte dalla California. Qualunque sia lo Stato scelto, stima le imposte locali come se vivessi e lavorassi tutto l’anno nella sua città più popolosa. Il tuo comune potrebbe applicare imposte diverse.
+
+        Se tu e il tuo partner non siete sposati, FinSimLab tassa separatamente gli stipendi ma somma i guadagni sugli investimenti e i dividendi di entrambi. La stima dell’imposta federale potrebbe quindi essere troppo alta.
     addCountries: Il tuo piano ora include più paesi. Scegli quali aggiungere. Una volta salvata, la scelta è definitiva.
     empty: Nessun paese corrisponde ai filtri impostati.
     sortSelected: Paesi selezionati in cima

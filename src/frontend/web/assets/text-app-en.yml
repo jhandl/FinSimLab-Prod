@@ -1145,6 +1145,131 @@ CountryAccessCheckout:
           eyebrow: Activating your promo
           message: Waiting for promo confirmation. This usually takes a few seconds.
   countryList:
+    modelNotes:
+      ar: |-
+        FinSimLab spreads your salary and annual bonus evenly over the year to estimate social insurance contributions. If your pay varies a lot from month to month, you may pay less than shown.
+
+        For pensions, it deducts 6% for health care, as if you had been self-employed. If you were an employee, your take-home pension may be higher than shown.
+      at: |-
+        By default, FinSimLab divides your yearly salary into 12 monthly payments and two extra payments of the same size. Choosing 12 payments instead changes how much tax comes out of your pay.
+
+        The choice applies to both partners. If one of you gets 14 payments and the other gets 12, the estimate will use the wrong schedule for one of you.
+      be: |-
+        For local income tax, you can choose Leuven or Mechelen. If you live elsewhere, FinSimLab still uses the rate for the town you select.
+
+        To estimate your social insurance contributions, FinSimLab assumes you get 12 equal monthly salaries, an extra month’s salary and a holiday bonus. Your deductions may differ if you don’t get both extras.
+      bg: |-
+        FinSimLab reduces your income tax for up to two eligible children. If you have a third child who also qualifies, the estimate may be too high.
+
+        If you own a home, FinSimLab leaves out the local property tax and waste collection fee. You can add both bills to your yearly expenses.
+      br: |-
+        FinSimLab assumes you and your partner file separate tax returns. If you would pay less by filing together, those savings won’t show up in the results.
+
+        The simulation leaves out the minimum tax on high incomes. If much of your income comes from dividends, your tax bill could be higher than shown.
+      ch: |-
+        FinSimLab starts with the city of Zürich for local income tax. You can also choose Kilchberg or Winterthur. If you live in another canton, the estimate still uses the rules for the canton of Zürich.
+
+        Changing the town only affects income tax. FinSimLab always estimates the tax on your wealth using the city of Zürich’s rates.
+      cy: |-
+        If you rent out a home, FinSimLab assumes 20% of the rent goes towards expenses. For every €1,000 in rent, it deducts €200 for expenses before calculating income tax.
+
+        It also assumes companies pay dividends out of recent profits. If a company pays you from older profits, the tax shown may be too low.
+      cz: |-
+        If you rent out a property, FinSimLab treats 30% of the rent as expenses, up to 600,000 CZK a year. If your deductible costs are higher, it may overestimate your tax.
+
+        If you have children, FinSimLab assumes the parent with the higher salary claims the tax credit. It counts up to two children under 18.
+      de: |-
+        From age 24, FinSimLab calculates your long-term care insurance payments as if you had no children. If you’re a parent, your take-home pay may be higher than shown.
+
+        FinSimLab treats 84.5% of your state pension as taxable income. It uses this percentage even if your pension starts earlier or later than 2027.
+      dk: |-
+        FinSimLab starts with Copenhagen’s income tax rate and leaves out church tax. If you pay church tax, choose one of the local tax options that includes it.
+
+        If you’re married, FinSimLab adds up what you both earn from shares but uses the limit for one person to decide when the higher tax rate starts. This can make your tax bill look too high.
+      ee: |-
+        FinSimLab assumes you pay 2% of your salary into Estonia’s supplementary pension scheme (the second pillar). You can choose 0%, 4% or 6% instead, but the same rate applies to both partners.
+
+        If you sell one share at a loss and another at a profit in a regular brokerage account, FinSimLab taxes the profit without deducting the loss. It ignores the loss in later years too.
+      es: |-
+        By default, FinSimLab works out your income tax twice, once for Madrid and once for Catalonia, then takes the average. You can choose either region instead. Other regions have no setting of their own.
+
+        FinSimLab taxes each partner’s earnings separately. If filing a joint return would save you money, the results won’t include those savings.
+      fi: |-
+        FinSimLab uses Helsinki’s local income tax rate unless you choose another. Only a few rates are available, so you may have to pick the one closest to your town’s rate.
+
+        If you can deduct the cost of travelling to work, your tax bill may be lower than shown. FinSimLab leaves out that deduction.
+      fr: |-
+        FinSimLab counts only one child under 18 when it estimates your family’s income tax. If you have two or more children, your tax bill may be lower than shown.
+
+        If you invest through a PEA share savings plan, FinSimLab assumes you wait five years before taking money out. If you withdraw sooner, you may pay more tax than shown.
+      gr: |-
+        FinSimLab assumes you pay enough of your expenses by card or other electronic means to meet the tax rules. If you mostly pay in cash, it may miss an extra tax charge.
+
+        If you own a home, the estimate leaves out the annual property tax (ENFIA) and municipal fees. You can add them to your yearly expenses.
+      hr: |-
+        FinSimLab uses Zagreb’s income tax rates unless you choose another option. If your town’s rates aren’t listed, you can choose the closest match.
+
+        If you keep working while collecting a state pension, FinSimLab calculates your pension tax reduction as if the pension were your only income. This can make your total tax bill look too high.
+      hu: |-
+        FinSimLab calculates the family tax break for up to two children. If you have three or more, the estimate may miss some of the tax savings you qualify for.
+
+        For a long-term investment account (TBSZ), FinSimLab assumes you keep the money invested for five full years after the year you deposit it. It leaves out any tax on taking the money out early.
+      ie: |-
+        FinSimLab estimates your social insurance contributions (PRSI) as if you earned the same amount every week. If you work only part of the year, the total may differ from what you see on your payslips.
+
+        If you own a home, FinSimLab leaves Local Property Tax out of your housing costs. You can add it as a yearly expense.
+      it: |-
+        FinSimLab calculates local income taxes as if you lived in Milan, in the Lombardy region. If you live elsewhere in Italy, your town and region may charge different rates.
+
+        It also assumes you work for a large company and started paying into the state pension system after 1995. If you started earlier, it may underestimate the deductions from a high salary.
+      lt: |-
+        FinSimLab assumes you don’t pay into Lithuania’s supplementary pension scheme, known as the second pillar. If you do, it may show more take-home pay than you receive.
+
+        If you own land or a building, the simulation leaves out property taxes, including the charge on second homes. You can add these bills to your yearly expenses.
+      lu: |-
+        If you sell a second home after owning it for six full years, FinSimLab shows no tax on the profit. If the profit is large, you may keep much less of it than the estimate suggests.
+
+        FinSimLab also assumes you work full time for regular pay. If you work part time, it may deduct too much from your salary for social insurance.
+      lv: |-
+        If your investment account already holds money when the simulation starts, FinSimLab treats the whole balance as money you paid in. If some of it is profit, the estimate of how much you can withdraw tax-free may be too high.
+
+        If you rent out a property, FinSimLab assumes you registered the lease for the simplified 10% tax on rent and have very few expenses.
+      mt: |-
+        If you and your partner aren’t married, FinSimLab adds your incomes together and taxes the total as if one person earned it all. This can make your income tax look too high.
+
+        If you’re married and receive a pension, you need to enter any pension tax exemption and rebate yourself. Leaving those fields blank means FinSimLab gives you neither.
+      nl: |-
+        For Dutch investment tax (Box 3), FinSimLab looks at the shares, bonds and funds you own at the start of the year. It assumes you earn 6% on the amount above your tax-free allowance, even in a year when you lose money.
+
+        This calculation leaves out cash savings, debts and properties you rent out.
+      pl: |-
+        If you’re married, FinSimLab assumes you file a joint tax return. It leaves out the child tax credit for married couples, so it may overestimate your tax if you qualify.
+
+        FinSimLab also assumes you work at one local job all year. If you change jobs or work for just a few months, the amount you can deduct for work expenses may differ.
+      pt: |-
+        If you sell a home at a profit, FinSimLab calculates tax on half the profit without counting your other income. If you also earn a high salary, the tax on the sale may be too low.
+
+        FinSimLab estimates your local tax discount as if you lived in Viseu and filed on time. Your town may offer a different discount.
+      ro: |-
+        When estimating health insurance contributions, FinSimLab treats all your household’s rent and investment income as one person’s. If you and your partner share that income, the estimate may be too high.
+
+        FinSimLab also assumes you earn the same salary each month from one main job. If you change jobs or get a large bonus, the deductions on your payslips may differ.
+      se: |-
+        If you work past 65, FinSimLab still calculates tax on your salary as if you were younger. You may take home more pay than the simulation shows.
+
+        If you receive rent, FinSimLab assumes you rent out one house you own for the whole year. Your tax deductions may differ if you rent out a flat or let the property for only a few months.
+      si: |-
+        FinSimLab deducts a full year’s health insurance fee for each insured worker. If you were insured for only part of the year, the deduction may be too high.
+
+        When you sell your main home, FinSimLab assumes you lived there for three years in a row to qualify for the full tax break. If you moved out for a while, it may underestimate tax on the sale.
+      sk: |-
+        FinSimLab assumes the parent with the higher salary claims the tax bonus for up to two children. The other parent might qualify for a larger bonus, but FinSimLab doesn’t check.
+
+        For shares and bonds, FinSimLab assumes you trade on a regulated market. It treats the profit on a sale as tax-free once you’ve held the investment for two full years.
+      us: |-
+        California is the default state. FinSimLab estimates local taxes as if you lived and worked all year in the largest city in your chosen state.
+
+        If you and your partner aren’t married, FinSimLab taxes your wages separately but combines your investment gains and dividends. This can make your federal tax bill look too high.
     addCountries: Your plan now covers more countries. Choose the ones to add. Once saved, these choices are final.
     empty: No countries match your filters.
     sortSelected: Move selected countries to the top

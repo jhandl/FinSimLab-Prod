@@ -1116,6 +1116,131 @@ CountryAccessCheckout:
           eyebrow: Activation de votre offre promotionnelle
           message: En attente de la confirmation de l’offre promotionnelle. Cela prend généralement quelques secondes.
   countryList:
+    modelNotes:
+      ar: |-
+        Pour estimer vos cotisations sociales, FinSimLab répartit votre salaire et votre prime annuelle à parts égales sur les douze mois. Si votre salaire varie beaucoup d’un mois à l’autre, vous pourriez cotiser moins que prévu.
+
+        FinSimLab déduit de votre pension 6 % pour l’assurance maladie, comme si vous aviez travaillé à votre compte. Si vous occupiez un emploi salarié, votre pension nette pourrait être plus élevée.
+      at: |-
+        Par défaut, FinSimLab répartit votre salaire annuel en 12 mensualités et deux primes du même montant qu’une mensualité. Vous pouvez choisir 12 versements seulement. Ce choix modifie l’impôt prélevé sur votre salaire.
+
+        Le même choix vaut pour les deux membres du couple. Si l’un reçoit 14 versements et l’autre 12, le calcul ne reflétera le rythme de paiement que de l’un des deux.
+      be: |-
+        Pour l’impôt communal sur le revenu, vous avez le choix entre Louvain et Malines. Même si vous habitez ailleurs, FinSimLab applique le taux de la ville choisie.
+
+        Pour estimer vos cotisations sociales, FinSimLab suppose que vous recevez 12 salaires mensuels identiques, un treizième mois et un double pécule de vacances. Vos cotisations peuvent différer si vous ne recevez pas ces deux suppléments.
+      bg: |-
+        FinSimLab réduit votre impôt sur le revenu pour deux enfants au maximum. Si un troisième enfant vous donne aussi droit à cette réduction, l’impôt estimé risque d’être trop élevé.
+
+        Si vous êtes propriétaire, FinSimLab ne compte ni l’impôt foncier communal ni la taxe de collecte des déchets. Vous pouvez ajouter les deux montants à vos dépenses annuelles.
+      br: |-
+        FinSimLab suppose que chaque membre du couple déclare ses revenus séparément. Si une déclaration commune vous permet de payer moins d’impôt, cette économie n’apparaîtra pas dans les résultats.
+
+        La simulation ne tient pas compte de l’impôt minimum sur les hauts revenus. Si vos revenus proviennent en grande partie de dividendes, vous pourriez payer plus d’impôt que prévu.
+      ch: |-
+        Pour l’impôt communal sur le revenu, FinSimLab utilise par défaut la ville de Zurich. Vous pouvez aussi choisir Kilchberg ou Winterthour. Même si vous habitez dans un autre canton, le calcul suit les règles du canton de Zurich.
+
+        Le choix de la commune ne change que l’impôt sur le revenu. FinSimLab applique toujours les taux de la ville de Zurich pour estimer l’impôt sur la fortune.
+      cy: |-
+        Si vous donnez un logement en location, FinSimLab estime vos frais à 20 % des loyers. Pour 1 000 € de loyer perçu, le calcul déduit 200 € de frais avant de déterminer l’impôt sur le revenu.
+
+        FinSimLab suppose aussi que les dividendes proviennent de bénéfices récents. S’ils proviennent de bénéfices plus anciens, l’impôt estimé peut être trop faible.
+      cz: |-
+        Si vous louez un bien, FinSimLab déduit 30 % des loyers perçus au titre des frais, dans la limite de 600 000 CZK par an. Si vos frais déductibles sont supérieurs, l’impôt estimé peut être trop élevé.
+
+        Si vous avez des enfants, FinSimLab suppose que le parent qui gagne le plus demande le crédit d’impôt. Le calcul tient compte de deux enfants de moins de 18 ans au maximum.
+      de: |-
+        À partir de 24 ans, FinSimLab calcule votre cotisation à l’assurance dépendance comme si vous n’aviez pas d’enfants. Si vous avez des enfants, votre salaire net pourrait être plus élevé que prévu.
+
+        FinSimLab compte 84,5 % de votre retraite publique dans votre revenu imposable. Ce pourcentage reste le même si vous commencez à la percevoir avant ou après 2027.
+      dk: |-
+        Par défaut, FinSimLab applique le taux d’imposition de Copenhague sans l’impôt religieux. Si vous payez cet impôt, choisissez une option locale qui l’inclut.
+
+        Si vous êtes mariés, FinSimLab additionne vos revenus d’actions mais applique le taux supérieur dès que le total dépasse le seuil prévu pour une seule personne. L’impôt estimé peut donc être trop élevé.
+      ee: |-
+        Par défaut, FinSimLab affecte 2 % de votre salaire au deuxième pilier de votre retraite. Vous pouvez choisir 0 %, 4 % ou 6 %. Le même taux vaut pour les deux membres du couple.
+
+        Si vous vendez une action à perte et une autre avec un bénéfice sur un compte ordinaire, FinSimLab impose le bénéfice sans déduire la perte. La perte ne sera pas déduite les années suivantes non plus.
+      es: |-
+        Par défaut, FinSimLab calcule votre impôt sur le revenu pour Madrid et pour la Catalogne, puis fait la moyenne des deux montants. Vous pouvez aussi choisir l’une de ces deux régions. Les autres régions n’ont pas d’option propre.
+
+        FinSimLab impose séparément les revenus de chaque membre du couple. Si une déclaration commune vous permet de payer moins d’impôt, cette économie n’apparaîtra pas dans les résultats.
+      fi: |-
+        FinSimLab applique le taux d’imposition communal d’Helsinki sauf si vous en choisissez un autre. Le choix est limité et vous devrez peut-être retenir le taux le plus proche de celui de votre commune.
+
+        Si vous pouvez déduire vos frais de trajet entre votre domicile et votre travail, votre impôt pourrait être inférieur à l’estimation. FinSimLab ne tient pas compte de cette déduction.
+      fr: |-
+        FinSimLab ne compte qu’un seul enfant mineur pour calculer l’impôt sur le revenu de votre foyer. Si vous en avez plusieurs, l’économie d’impôt liée à vos enfants risque d’être sous-estimée.
+
+        Si vous avez un plan d’épargne en actions (PEA), FinSimLab suppose que vous attendez cinq ans avant de retirer de l’argent. Un retrait plus tôt peut vous coûter plus d’impôt que prévu.
+      gr: |-
+        FinSimLab suppose que vos paiements par carte ou par d’autres moyens électroniques atteignent le montant exigé par le fisc. Si vous payez surtout en espèces, le calcul peut omettre un supplément d’impôt.
+
+        Si vous êtes propriétaire, l’estimation ne comprend ni l’impôt foncier annuel (ENFIA) ni les taxes municipales. Vous pouvez les ajouter à vos dépenses annuelles.
+      hr: |-
+        FinSimLab applique les taux d’imposition de Zagreb sauf si vous choisissez une autre option. Si les taux de votre commune ne figurent pas dans la liste, vous pouvez choisir les plus proches.
+
+        Si vous continuez à travailler tout en percevant une retraite publique, FinSimLab calcule la réduction d’impôt liée à votre retraite comme si c’était votre seul revenu. L’impôt total estimé risque alors d’être trop élevé.
+      hu: |-
+        FinSimLab calcule l’avantage fiscal familial pour deux enfants au maximum. Si vous en avez trois ou plus, l’estimation peut omettre une partie des économies d’impôt auxquelles vous avez droit.
+
+        Pour un compte d’investissement à long terme (TBSZ), FinSimLab suppose que vous laissez votre argent investi pendant cinq années complètes après l’année du versement. Le calcul exclut tout impôt sur un retrait anticipé.
+      ie: |-
+        FinSimLab estime vos cotisations sociales (PRSI) comme si vous gagniez la même somme chaque semaine. Si vous ne travaillez qu’une partie de l’année, le total peut différer de celui de vos fiches de paie.
+
+        Si vous êtes propriétaire, FinSimLab ne compte pas l’impôt foncier local (Local Property Tax) dans vos frais de logement. Vous pouvez l’ajouter à vos dépenses annuelles.
+      it: |-
+        FinSimLab calcule les impôts locaux sur le revenu comme si vous habitiez à Milan, en Lombardie. Si vous vivez ailleurs en Italie, votre commune et votre région peuvent appliquer d’autres taux.
+
+        FinSimLab suppose aussi que vous travaillez dans une grande entreprise et que vous avez commencé à cotiser à la retraite publique après 1995. Si vous avez commencé plus tôt et que votre salaire est élevé, les retenues estimées peuvent être trop faibles.
+      lt: |-
+        FinSimLab suppose que vous ne cotisez pas au régime de retraite complémentaire lituanien, appelé deuxième pilier. Si vous y cotisez, le salaire net affiché peut dépasser ce que vous touchez.
+
+        Si vous possédez un terrain ou un bâtiment, la simulation exclut les impôts fonciers, y compris la taxe sur les résidences secondaires. Vous pouvez les ajouter à vos dépenses annuelles.
+      lu: |-
+        Si vous vendez une résidence secondaire après six années complètes de détention, FinSimLab ne compte aucun impôt sur la plus-value. Si le gain est important, le montant qui vous reste après la vente risque d’être largement surestimé.
+
+        FinSimLab suppose aussi que vous travaillez à temps plein avec un salaire régulier. Si vous travaillez à temps partiel, les cotisations sociales déduites peuvent être trop élevées.
+      lv: |-
+        Si votre compte d’investissement contient déjà de l’argent au début de la simulation, FinSimLab considère que tout le solde provient de vos versements. S’il comprend des gains, le montant que vous pouvez retirer sans impôt risque d’être surestimé.
+
+        Si vous louez un bien, FinSimLab suppose que vous avez déclaré le bail pour bénéficier du régime simplifié à 10 % sur les loyers et que vos frais sont très faibles.
+      mt: |-
+        Si vous vivez en couple sans être mariés, FinSimLab additionne vos revenus et les impose comme si une seule personne gagnait la totalité. L’impôt estimé risque d’être trop élevé.
+
+        Si vous êtes mariés et percevez une pension, vous devez saisir vous-même l’exonération et la réduction d’impôt auxquelles elle vous donne droit. Si vous laissez les champs vides, FinSimLab n’applique ni l’une ni l’autre.
+      nl: |-
+        Pour calculer l’impôt néerlandais sur les placements (Box 3), FinSimLab utilise la valeur de vos actions, obligations et fonds en début d’année. Le calcul suppose un rendement de 6 % sur la part qui dépasse le montant exonéré, même si vous perdez de l’argent cette année-là.
+
+        Ce calcul exclut vos liquidités, votre épargne bancaire, vos dettes et les biens que vous mettez en location.
+      pl: |-
+        Si vous êtes mariés, FinSimLab suppose que vous faites une déclaration commune. Le calcul exclut le crédit d’impôt pour enfants des couples mariés. Si vous y avez droit, l’impôt estimé peut être trop élevé.
+
+        FinSimLab suppose aussi que vous gardez le même emploi près de chez vous toute l’année. Si vous changez d’emploi ou ne travaillez que quelques mois, vos frais professionnels déductibles peuvent être différents.
+      pt: |-
+        Si vous vendez un logement avec une plus-value, FinSimLab calcule l’impôt sur la moitié de ce gain sans tenir compte de vos autres revenus. Si vous touchez aussi un salaire élevé, l’impôt estimé sur la vente peut être trop faible.
+
+        FinSimLab calcule la réduction d’impôt communale comme si vous habitiez à Viseu et déposiez votre déclaration dans les délais. Votre commune peut accorder une réduction différente.
+      ro: |-
+        Pour estimer vos cotisations d’assurance maladie, FinSimLab attribue tous les loyers et revenus de placement du foyer à une seule personne. Si vous partagez ces revenus avec votre partenaire, l’estimation peut être trop élevée.
+
+        FinSimLab suppose aussi que vous percevez le même salaire chaque mois pour un seul emploi principal. Si vous changez d’emploi ou recevez une prime importante, les retenues sur vos fiches de paie peuvent différer.
+      se: |-
+        Si vous travaillez encore à 66 ans ou plus, FinSimLab calcule l’impôt sur votre salaire comme si vous étiez plus jeune. Votre salaire net pourrait être plus élevé que prévu.
+
+        Si vous percevez des loyers, FinSimLab suppose que vous louez une seule maison dont vous êtes propriétaire, toute l’année. Vos déductions peuvent varier si vous louez un appartement ou si la location ne dure que quelques mois.
+      si: |-
+        FinSimLab déduit une année entière de cotisation fixe à l’assurance maladie pour chaque salarié assuré. Si votre couverture n’a duré qu’une partie de l’année, la retenue peut être trop élevée.
+
+        À la vente de votre résidence principale, FinSimLab suppose que vous y avez habité sans interruption pendant les trois ans nécessaires à l’exonération totale. Si vous avez déménagé temporairement, l’impôt sur la vente peut être sous-estimé.
+      sk: |-
+        FinSimLab suppose que le parent qui gagne le plus demande le bonus fiscal pour deux enfants au maximum. Si votre famille pouvait recevoir davantage en faisant la demande au nom de l’autre parent, la différence n’apparaîtrait pas dans les résultats.
+
+        FinSimLab suppose que vous achetez et vendez vos actions et obligations sur un marché réglementé. Après deux années complètes de détention, le calcul exonère le gain à la vente.
+      us: |-
+        Par défaut, FinSimLab utilise la Californie. Quel que soit l’État choisi, le calcul des impôts locaux suppose que vous vivez et travaillez toute l’année dans sa ville la plus peuplée. Votre commune peut appliquer d’autres impôts.
+
+        Si vous vivez en couple sans être mariés, FinSimLab impose vos salaires séparément mais additionne vos gains de placement et vos dividendes. L’impôt fédéral estimé peut donc être trop élevé.
     addCountries: Votre formule couvre désormais plus de pays. Choisissez ceux que vous souhaitez ajouter. Une fois enregistré, votre choix est définitif.
     empty: Aucun pays ne correspond à vos filtres.
     sortSelected: Placer les pays sélectionnés en tête
