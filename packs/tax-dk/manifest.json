@@ -1,0 +1,9 @@
+{
+  "packId": "tax-dk",
+  "country": "dk",
+  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "algorithm": "AES-256-GCM",
+  "payload": "payload.enc",
+  "nonce": "ta-vAFfhHnLjw3lj",
+  "payloadSha256": "01c8ce5e0da2d25422fe1518c69f8eb995e7b8bf25605b6ff2617475cf45f41e"
+}

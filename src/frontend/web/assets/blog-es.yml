@@ -4,9 +4,12 @@ LanguageSelector:
 LanguageNames:
   en: Inglés
   es: Español
+  fr: Francés
+  de: Alemán
+  it: Italiano
 site:
   brand: FinSimLab
-  tagline: Laboratorio de Simulación Financiera
+  tagline: Laboratorio de simulación financiera
   titleSeparator: ' | '
 blog:
   index:
@@ -17,71 +20,67 @@ blog:
       body: |
 
 
-        Cuando empecé a pensar en invertir, no quería entregarle mis finanzas a una compañía de seguros cuyo asesor me iba a querer vender sus productos con comisiones altísimas; quería aprender a manejar mis propias finanzas. Pero saber cómo hacer eso no es trivial, y menos en Irlanda, que es donde vivo.
+        Cuando empecé a invertir, no quería entregarle mis finanzas a una compañía de seguros cuyo asesor me iba a querer vender sus productos con comisiones altísimas. Quería aprender a manejar mis propias finanzas. Pero saber cómo hacer eso no es trivial, y menos en Irlanda, que es donde vivo.
 
-        Así que contraté a un asesor financiero por una tarifa fija, quien me dio muy buenos consejos y una proyección de mi futuro financiero acompañada de gráficos y datos muy interesantes. Cuando vi el informe, enseguida quise hacer todo tipo de cambios, experimentar con cientos de escenarios distintos y ver cómo impactaban el resultado, para poder contestar preguntas como *¿qué pasa si demoramos la compra de la casa un año?*, *¿qué pasa si gastamos 5% menos?*, *¿qué pasa si invierto un poco más?*, *¿qué pasa si sube la inflación?*, *¿qué pasa si...?*, 	*¿qué pasa si...?*, *¿qué pasa si...?*.
+        Así que contraté a un asesor financiero por una tarifa fija, quien me dio muy buenos consejos y una proyección de mi futuro financiero con gráficos y datos muy interesantes. Cuando vi el informe, enseguida quise hacer todo tipo de cambios, experimentar con mil escenarios distintos y ver cómo afectaban al resultado para poder contestar preguntas como *¿qué pasa si demoramos la compra de la casa un año?*, *¿qué pasa si gastamos un 5% menos?*, *¿qué pasa si invertimos un poco más?*, *¿qué pasa si aumenta la inflación?*, *¿qué pasa si...?*, *¿qué pasa si...?*, *¿qué pasa si...?*.
 
-        ### La planilla
+        ### La hoja de cálculo
 
-        Lo primero que probé fué la planilla de cálculo Google Sheets. Pero las fórmulas se me quedaron cortas, y dado que tengo experiencia desarrollando software, usé el lenguaje de scripting de Google Sheets (javascript), y escribí el motor de un simulador financiero. La planilla me daba la interfaz de usuario.
+        Lo primero que probé fue Google Sheets. Pero con fórmulas solamente no alcanzaba, asi que puse en práctica mi experiencia en desarrollo de software para escribir el motor de un simulador financiero usando el lenguaje de programación de Google Sheets (JavaScript). La hoja de cálculo servía de interfaz de usuario.
 
-        Corrí muchos experimentos con la planilla. Aprender lo que era posible hizo que las reuniones con mi asesor financiero sean más productivas. Iba con un una idea más clara de la situación y con hipótesis e ideas que quería revisar con él.
+        Pude hacer muchos experimentos con la hoja de cálculo. Aprender lo que era posible hizo que las reuniones con mi asesor financiero fueran más productivas. Llegaba con una idea más clara de la situación y algunas conclusiones que quería consultar con él.
 
-        Me di cuenta de que era una herramienta muy útil, así que la [compartí](https://www.reddit.com/r/irishpersonalfinance/comments/hl59bt/im_sharing_my_ireland_retirement_simulator/) en un subreddit de finanzas personales de Irlanda y tuvo muy buena respuesta. Pero cada vez que yo hacía un cambio los usuarios se veían forzados a hacer una nueva copia y re-ingresar todos sus datos, así que empecé a pensar en convertirla en una página web. Pero tenía un trabajo estresante y una familia, y nunca parecía el momento adecuado.
+        Me di cuenta de que era una herramienta muy útil, así que la [compartí](https://www.reddit.com/r/irishpersonalfinance/comments/hl59bt/im_sharing_my_ireland_retirement_simulator/) en un subreddit de finanzas personales de Irlanda y tuvo muy buena respuesta. Pero cada vez que hacía un cambio, la gente tenía que hacer una nueva copia y volver a poner todos sus datos, así que consideré convertirla en una página web. Pero tenía un trabajo estresante y una familia, y nunca parecía el momento adecuado.
 
 
         ### FinSim.ie
 
-        Pero sucedió que perdí mi trabajo, y para ese entonces ya habían aparecidos las herramientas de programación con IA. Así que pasé de trabajar para otros a trabajar para mi, a mi propio ritmo, y disfrutando de experimentar con estas nuevas herramientas. Usé IA para ayudarme a crear una página web reproduciendo la planilla, le inserté el código y el modelo fiscal que la hacían funcionar, y la publiqué en [finsim.ie](https://finsim.ie), de uso gratis y para sólo para Irlanda. También tuve buena respuesta y feedback valioso.
+        Pero entonces perdí mi trabajo. Para ese entonces ya habían aparecido las herramientas de programación con IA. Así que pasé de trabajar para otros a trabajar para mí, a mi propio ritmo, y la verdad que me resultó fascinante experimentar con estas nuevas herramientas. Con ayuda de la IA creé una página web que reproducía fielmente la hoja de cálculo. Le agregué el código y el modelo fiscal de Irlanda que hacían funcionar la hoja de cálculo, y la publiqué en [finsim.ie](https://finsim.ie). Una vez más, fue bien recibido y hubo buen feedback.
 
-        Después empecé a considerar la posibilidad de modelar otros países, lo que abriría la puerta a experimentar con escenarios que incluyeran la relocación a otro país y contestar preguntas como "¿qué pasaría si me jubilo antes y me mudo a un país con impuestos y costo de vida más bajos?" Me pareció una idea muy interesante y con un alcance global. Así fue que compré el dominio finsimlab.com y puse manos a la obra.
+        Habiendo vivido la experiencia de mudarme de Argentina a Irlanda, empecé a considerar la posibilidad de modelar otros países y la posibilidad de traslado a otro país, para responder a preguntas como *¿qué pasa si me retiro antes y nos mudamos a un país con impuestos más bajos y un menor costo de vida?* Eso sería muy útil y abriría la puerta al mundo entero. Así fue que compré el dominio finsimlab.com y puse manos a la obra.
 
         ### FinSimLab.com
 
-        Me llevó bastante más tiempo desarrollarlo de lo esperado, y mientras tanto las herramientas evolucionaron a un ritmo increíble. Pude probar muchos modelos de IA y diferentes técnicas para usarlos, aprendí lo que funciona y lo que no, que muchas de las técnicas que usaba como desarrollador profesional también funcionan acá, y a eso se suman muchas otras técnicas nuevas que también son necesarias.
+        Me llevó bastante más tiempo desarrollarlo de lo esperado, y mientras tanto las herramientas evolucionaron a un ritmo increíble. Pude probar muchos modelos y técnicas de IA. Aprendí qué funciona y qué no. Descubrí que muchas de las técnicas que usaba como desarrollador profesional también se aplican acá y que hacía falta aprender muchas otras.
 
-        Pero no usé IA sólo porque soy perezoso, que lo soy, o porque me atraen los chiches nuevos, que si, lo hacen. También la usé porque me permitió expandir en dos dimensiones: agregando modelos fiscales de diferentes países, y traduciendo el sitio a idiomas que no domino.
+        Pero no usé la IA solo porque soy perezoso (que lo soy), o porque me atraen los chiches nuevos (claro que si). También la usé porque me permitió agregar modelos fiscales de distintos países y traducir el sitio a idiomas que no domino.
 
         ### Cómo sigue la historia
 
-        Ahora que lo llevé a un punto en el que creo que está listo para publicar, mi foco pasa al marqueting, que definitivamente no es mi fuerte. No voy a usar IA para mis comunicaciones con ustedes, como este blog o al responder al feedback, salvo para traducir a un idioma que no hablo. El contacto humano genuino es mucho más importante para mi que los números.
+        Ahora que creo que el simulador está listo para el público, me tendría que ocupar del marketing, que definitivamente no es mi fuerte. No voy a usar IA para comunicarme con ustedes en este blog ni para responder a los comentarios, salvo para traducir a un idioma que no hablo. El contacto humano genuino es mucho más importante para mí que los números.
 
-        Te invito a probarlo. Espero tener la oportunidad de conversar con vos, conocer tu opinión y ayudarte a sacar partido de este proyecto, que nació de mi pasión por el desarrollo de software y la educación financiera.
-
-
-
-
+        Te invito a probarlo. Espero tener la oportunidad de conversar con vos, conocer tu opinión y ayudarte a sacar partido de este proyecto.
     - id: tax-models-authoring
-      title: Cómo uso la IA para generar modelos fiscales
+      title: Cómo crea FinSimLab los modelos fiscales de cada país
       body: |
 
-        Te preguntarás cómo armé los modelos fiscales de todos estos países. Tengo un conocimiento razonable del sistema impositivo de Irelanda y de Argentina, habiendo vivido en ambos países. Pero si otros países son tan diferentes entre sí como esos dos, no hay forma de que yo pueda modelar a mano más que un par de países. Simplemente no escala.
+        Te preguntarás cómo armé los modelos fiscales de todos estos países. Conozco bastante bien los sistemas fiscales de Irlanda y Argentina porque viví en ambos países. Pero si otros países son tan diferentes entre sí como estos dos, no hay forma de que yo pueda modelar a mano más que un par de países. Es inviable a gran escala.
 
-        Siendo este un proyecto personal, mi única opción era IA. Todo sabemos que las LLM alucinan cada palabra que generan, y que a veces lo que dicen resulta corresponder con la realidad. Pedirle a una IA "genera el modelo fiscal del país X para el simulador" no funcionaría. Pero de la misma forma que hay técnicas para desarrollar software complejo con IA, también hay maneras de lograr objetivos complejos como este. Veamos entonces el proceso de agregar un nuevo país al simulador:
+        Como soy yo solo trabajando en el desarrollo del simulador, mi única opción era la IA. Ya sé que los LLM «alucinan» cada palabra que generan, y que a veces lo que dicen resulta corresponder con la realidad. Pedirle a una IA "genera el modelo fiscal del país X para el simulador" no funcionaría (creéme, lo probé). Pero de la misma forma que hay técnicas para desarrollar software complejo con IA, también hay técnicas de lograr objetivos complejos sin sufir los problemas de las alucinaciones. Veamos entonces el proceso de agregar un nuevo país al simulador.
 
         1. **Paquete de investigación independiente**
 
-           El primer paso es hacer que una IA investigue el sistema fiscal de un país y que escriba un informe con citas oficiales siguiendo un modelo que tiene una sección para cada aspecto del sistema impositivo, incluyendo frases exactas extraídas de los documentos citados. Esto lo hace sin tener acceso al código fuente ni conocimiento del simualdor, para evitar cualquier sesgo. Las frases citadas son fundamentales porque si se corresponden con el texto de las fuentes, demuestra que la IA tuvo que leer el documento. Es bien sabido que las LLMs inventan fuentes, incluso con URLs que parecen creíbles.
+           El primer paso es hacer que un agente de IA investigue el sistema fiscal del país y escriba un informe basado en fuentes oficiales. El informe dedica una sección a cada aspecto del sistema fiscal que nos interesa e incluye citas textuales de los documentos consultados. Para evitar sesgos, el agente trabaja sin tener acceso al código del simulador ni saber nada de él. Las frases citadas son fundamentales porque, si coinciden con el texto de las fuentes, eso demuestra que la IA tuvo que leer el documento. Es bien sabido que los LLM pueden inventar fuentes, incluso con direcciones URL que parecen creíbles.
 
         2. **Verificación mecánica de las citas**
 
-           El siguiente paso es la verificación mecánica de la presencia efectiva del texto citado en el material de referencia. Un script recorre la lista de citas, descarga los documentos referenciados, y verifica que la cita esté presente. Un script no puede alucinar. Si este chequeo pasa, entonces el agente que hizo la investigación realmente leyó las fuentes que citó.
+           El siguiente paso es comprobar si el texto citado aparece en la fuente indicada. Un script recorre la lista de citas, descarga los documentos citados y verifica que cada cita esté presente. Un script no puede alucinar. Si pasa esta prueba, el agente que hizo la investigación realmente leyó el documento.
 
         3. **Revisión semántica**
 
-           Una cita válida no garantiza que la regla fiscal que supuestamente procedede del documento citado esté realmente en ese documento. Por eso, otro agente de IA recorre todas las reglas fiscales y sus fuente citadas, una por una, y trata de encontrar casos en que la regla no se corresponde con lo que dice el documento. Las LLMs quieren complacer al usuario. En este caso, el usuario estará encantado si la IA encuentra un error. Este tipo de revisión crítica (casi diría que hostil), si bien no es perfecta, funciona bastante bien.
+           Una cita válida no garantiza que la regla fiscal extraida del documento citado esté realmente en ese documento. Por eso, otro agente de IA recorre todas las reglas fiscales y sus fuentes citadas, una por una, y trata de encontrar casos en que la regla no se corresponde con lo que dice el documento. Los LLM quieren complacer al usuario. En este caso, el usuario pidió encontrar errores y cada error encontrado hace feliz al usuario. Aunque este tipo de revisión no es perfecto, funciona bastante bien y se usa mucho en desarrollo de software.
 
-        4. **Pedido de revisión**
+        4. **Anexo específico**
 
-           Si cualquiera de los dos pasos anteriores encontró problemas (citas inválidas o reglas fiscales no justificadas), se crea un pedido de revisión para corregir el error. Este pedido vuelve al paso 1, que produce un anexo de investigación, que pasa por los pasos 2 y 3 nuevamente. Y si todavía hay errores, se hace otra ronda. El proceso continúa hasta que no queden errores. En la mayoría de los casos con una o dos pasadas alcanza.
+           Si se detectan problemas en alguno de los dos pasos anteriores (citas inválidas o reglas fiscales inventadas), se preparan nuevas instrucciones de investigación para corregirlos. Se vuelve al paso 1 para redactar un anexo de investigación que pasa de nuevo por los mismos controles. Y si todavía hay errores, se hace otra ronda. El proceso continúa hasta que no queden errores. En la mayoría de los casos bastan una o dos vueltas. Usar un modelo más inteligente ayuda también.
 
         5. **Especificación del modelo**
 
-           Ahora tenemos un conjunto de reglas fiscales para cada aspecto del simulador que ha sido verificado. Es tiempo de introducir el conocimiento del simulador: qué puede modelar y qué no. Un agente de IA toma el informe de investigación y decide qué se puede representar directamente, qué se tiene que aproximar, y qué cosas no se pueden representar en el motor del simulador. Esta última parte se convierte en un reporte de limitaciones, que incluye una lista de recomendaciones para expandir las capacidades del motor del simulador.
+           Ahora tenemos un conjunto de reglas fiscales verificadas para cada aspecto del simulador. Es el momento de tener en cuenta qué puede modelar el simulador y qué no. Un agente de IA toma el informe de investigación y decide qué se puede representar directamente, qué conviene aproximar y qué cae fuera de las capacidades del simulador. Esta última parte se convierte en un reporte de limitaciones, que incluye una lista de recomendaciones para ampliar las capacidades en el futuro.
 
         6. **Implementación de las reglas**
 
-           Otro agente de IA toma la especificación del modelo y codifica las normas fiscales del país en un archivo de configuración. Parte del trabajo de investigación era recopilar ejemplos resueltos y calculadoras fiscales. Estos se transforman en pruebas automatizadas y se usan para validar la implementación.
+           Otro agente de IA toma la especificación del modelo generada en el paso anterior y codifica las normas fiscales del país en un archivo de configuración. Parte del trabajo de investigación era recopilar ejemplos resueltos y calculadoras fiscales. Estos se transforman en pruebas y se usan para validar la implementación.
 
         7. **Datos económicos**
 
@@ -89,6 +88,6 @@ blog:
 
         8. **Auditoría**
 
-           La última etapa audita toda la cadena desde los paquetes de investigación hasta las reglas implementadas, buscando omisiones, reglas modeladas sin justificación, aproximaciones no documentadas, problemas de etiquetado, pruebas ausentes y otras carencias, y cualquier hallazgo produce un pedido de revisión que repite todos los pasos necesarios.
-  
-        ¿Confío ciegamente en el resultado de este proceso? Por supuesto que no. Necesito que personas reales revisen el resultado. Como no puedo contratar un experto de cada país, doy acceso gratis a quienes se comprometan a darme feedback. Si lo hacen, tienen un código de acceso (promo code).
+           En la última etapa se audita todo el proceso, desde el paquete de investigación hasta el modelo fiscal implementado. Se buscan reglas omitidas, aproximaciones sin documentar, problemas de etiquetado, pruebas omitidas y otras carencias. Cada hallazgo da lugar a una nueva solicitud de revisión y se repiten todos los pasos necesarios.
+
+        ¿Confío ciegamente en el resultado de este proceso? Por supuesto que no. Necesito que personas reales revisen el resultado. Como no puedo contratar a expertos, doy accesso gratis a quienes se comprometan a darme su opinión. Si lo hacen, reciben un código promocional.

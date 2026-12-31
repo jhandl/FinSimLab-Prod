@@ -1252,20 +1252,30 @@ body {
 
 [data-site-panels] {
   position: relative;
-  overflow-x: clip;
+  left: 0;
+}
+
+[data-site-transition-from] [data-site-panels] {
+  /* Move both panels in one layout update so WebKit keeps their edges aligned. */
+  transition: left 600ms cubic-bezier(.65, 0, .35, 1);
+}
+
+[data-site-transition="to-blog"] [data-site-panels] {
+  left: -100%;
+}
+
+[data-site-transition="to-home"] [data-site-panels] {
+  left: 100%;
 }
 
 [data-site-panel] {
   width: 100%;
-  will-change: transform;
-  transition: transform 600ms cubic-bezier(.65, 0, .35, 1), visibility 0s linear 600ms;
 }
 
 [data-site-shell][data-site-view="home"] [data-site-panel="home"],
 [data-site-shell][data-site-view="blog"] [data-site-panel="blog"] {
   position: relative;
   z-index: 1;
-  transform: translateX(0);
 }
 
 [data-site-shell][data-site-view="home"] [data-site-panel="blog"],
@@ -1284,37 +1294,18 @@ body {
   overflow: hidden;
 }
 
-[data-site-shell][data-site-view="home"] [data-site-panel="blog"] {
-  transform: translateX(100%);
-}
-
-[data-site-shell][data-site-view="blog"] [data-site-panel="home"] {
-  transform: translateX(-100%);
-}
-
 [data-site-shell][data-site-transition="to-home"] [data-site-panel="home"],
 [data-site-shell][data-site-transition="to-blog"] [data-site-panel="blog"] {
+  top: var(--site-incoming-offset, 0px);
   visibility: visible;
-  transition-delay: 0s;
-}
-
-[data-site-shell][data-site-transition="to-blog"] [data-site-panel="home"] {
-  transform: translateX(-100%);
 }
 
 [data-site-shell][data-site-transition="to-blog"] [data-site-panel="blog"] {
-  top: var(--site-incoming-offset, 0px);
-  transform: translateX(0);
-}
-
-[data-site-shell][data-site-transition="to-home"] [data-site-panel="blog"],
-[data-site-shell][data-site-transition="to-home"] [data-site-panel="blog"] {
-  transform: translateX(100%);
+  left: 100%;
 }
 
 [data-site-shell][data-site-transition="to-home"] [data-site-panel="home"] {
-  top: var(--site-incoming-offset, 0px);
-  transform: translateX(0);
+  left: -100%;
 }
 
 /* View headings receive programmatic focus after SPA navigation so screen
@@ -1331,7 +1322,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  [data-site-panel] {
+  [data-site-transition-from] [data-site-panels] {
     transition: none;
   }
 }

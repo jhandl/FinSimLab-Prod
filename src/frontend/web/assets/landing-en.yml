@@ -5,7 +5,34 @@ LanguageSelector:
 LanguageNames:
   en: English
   es: Spanish
+  fr: French
+  de: German
+  it: Italian
 CountryNames:
+  si: Slovenia
+  sk: Slovakia
+  lt: Lithuania
+  hu: Hungary
+  gr: Greece
+  br: Brazil
+  ro: Romania
+  mt: Malta
+  lv: Latvia
+  cz: Czechia
+  cy: Cyprus
+  lu: Luxembourg
+  hr: Croatia
+  us: United States
+  pl: Poland
+  ee: Estonia
+  nl: Netherlands
+  fi: Finland
+  dk: Denmark
+  se: Sweden
+  it: Italy
+  fr: France
+  de: Germany
+  es: Spain
   xx: Sandbox
   at: Austria
   be: Belgium

@@ -8,7 +8,10 @@
       "taxLabels": [ "Income Tax", "Social Insurance", "Capital Gains Tax" ],
       "investmentLabels": [ "Index Funds", "Shares" ],
       "translations": {
-        "es": { "Income Tax": "Impuesto sobre la renta", "Social Insurance": "Seguro social", "Capital Gains Tax": "Impuesto sobre ganancias de capital", "Index Funds": "Fondos indexados", "Shares": "Acciones" }
+        "es": { "Income Tax": "Impuesto sobre la renta", "Social Insurance": "Seguro social", "Capital Gains Tax": "Impuesto sobre ganancias de capital", "Index Funds": "Fondos indexados", "Shares": "Acciones" },
+        "fr": { "Income Tax": "Impôt sur le revenu", "Social Insurance": "Assurance sociale", "Capital Gains Tax": "Impôt sur les plus-values", "Index Funds": "Fonds indiciels", "Shares": "Actions" },
+        "de": { "Income Tax": "Einkommensteuer", "Social Insurance": "Sozialversicherung", "Capital Gains Tax": "Steuer auf Veräußerungsgewinne", "Index Funds": "Indexfonds", "Shares": "Aktien" },
+        "it": { "Income Tax": "Imposta sul reddito", "Social Insurance": "Assicurazione sociale", "Capital Gains Tax": "Imposta sulle plusvalenze", "Index Funds": "Fondi indicizzati", "Shares": "Azioni" }
       },
       "currencyCode": "XXX",
       "economicData": {
@@ -18,33 +21,38 @@
       "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
     },
     "at": {
-      "name": "Austria",
+      "name": "Österreich",
       "language": "de",
-      "taxLabels": [ "Einkommensteuer", "Sozialversicherung", "Kapitalertragsteuer" ],
-      "investmentLabels": [ "Depot/ETFs", "Krypto", "Fondspolizze" ],
+      "taxLabels": [ "Pensionsabzüge", "Sozialversicherung", "Einkommensteuer", "Kapitalertragsteuer" ],
+      "investmentLabels": [ "Wertpapiere" ],
       "translations": {
-        "en": { "Einkommensteuer": "Income tax", "Sozialversicherung": "Social insurance", "Kapitalertragsteuer": "Capital gains tax (KESt)", "Depot/ETFs": "Brokerage/ETF", "Krypto": "Crypto", "Fondspolizze": "Fund policy" },
-        "es": { "Einkommensteuer": "Impuesto sobre la renta", "Sozialversicherung": "Seguridad social", "Kapitalertragsteuer": "Impuesto sobre rendimientos del capital (KESt)", "Depot/ETFs": "Depósito/ETFs", "Krypto": "Cripto", "Fondspolizze": "Póliza fondos" }
+        "en": { "Pensionsabzüge": "Pension deductions", "Sozialversicherung": "Social insurance", "Einkommensteuer": "Income tax", "Kapitalertragsteuer": "Investment income tax", "Wertpapiere": "Securities" },
+        "es": { "Pensionsabzüge": "Deducciones de pensión", "Sozialversicherung": "Seguridad social", "Einkommensteuer": "Impuesto sobre la renta", "Kapitalertragsteuer": "Impuesto sobre rendimientos del capital", "Wertpapiere": "Valores" },
+        "fr": { "Pensionsabzüge": "Retenues sur la pension de retraite", "Sozialversicherung": "Assurance sociale", "Einkommensteuer": "Impôt sur le revenu", "Kapitalertragsteuer": "Impôt sur les revenus du capital", "Wertpapiere": "Titres" },
+        "it": { "Pensionsabzüge": "Trattenute sulla pensione", "Sozialversicherung": "Assicurazione sociale", "Einkommensteuer": "Imposta sul reddito", "Kapitalertragsteuer": "Imposta sui redditi di capitale", "Wertpapiere": "Titoli" }
       },
       "currencyCode": "EUR",
       "economicData": {
-        "inflation": 2.8238,
+        "inflation": 2.9138,
         "exchangeRate": { "perEur": 1 }
       },
       "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
     },
     "be": {
-      "name": "Belgium",
+      "name": "België",
       "language": "nl",
-      "taxLabels": [ "Personenbelasting", "RSZ", "Meerwaarden", "Dividenden", "Roerende inkomsten" ],
-      "investmentLabels": [ "Securities" ],
+      "taxLabels": [ "ONSS", "AMI", "Personenbelasting", "Meerwaardebelasting" ],
+      "investmentLabels": [ "Aandelen", "Obligaties", "Fondsen/ETF’s" ],
       "translations": {
-        "en": { "Personenbelasting": "Personal income tax", "RSZ": "Employee social security contributions", "Meerwaarden": "Capital gains", "Dividenden": "Dividends", "Roerende inkomsten": "Income from movable property", "Securities": "Securities" },
-        "es": { "Personenbelasting": "Impuesto sobre la renta de personas físicas", "RSZ": "Cotizaciones sociales de empleados", "Meerwaarden": "Ganancias de capital", "Dividenden": "Dividendos", "Roerende inkomsten": "Rendimientos del capital mobiliario", "Securities": "Valores" }
+        "en": { "Personenbelasting": "Personal income tax", "Meerwaardebelasting": "Capital gains tax", "Aandelen": "Shares", "Obligaties": "Bonds", "Fondsen/ETF’s": "Funds/ETFs" },
+        "es": { "Personenbelasting": "Impuesto sobre la renta de las personas físicas", "Meerwaardebelasting": "Impuesto sobre ganancias de capital", "Aandelen": "Acciones", "Obligaties": "Bonos", "Fondsen/ETF’s": "Fondos/ETF" },
+        "fr": { "Personenbelasting": "Impôt des personnes physiques", "Meerwaardebelasting": "Impôt sur les plus-values", "Aandelen": "Actions", "Obligaties": "Obligations", "Fondsen/ETF’s": "Fonds/ETF" },
+        "de": { "Personenbelasting": "Steuer der natürlichen Personen", "Meerwaardebelasting": "Steuer auf Veräußerungsgewinne", "Aandelen": "Aktien", "Obligaties": "Anleihen", "Fondsen/ETF’s": "Fonds/ETFs" },
+        "it": { "Personenbelasting": "Imposta sul reddito delle persone fisiche", "Meerwaardebelasting": "Imposta sulle plusvalenze", "Aandelen": "Azioni", "Obligaties": "Obbligazioni", "Fondsen/ETF’s": "Fondi/ETF" }
       },
       "currencyCode": "EUR",
       "economicData": {
-        "inflation": 2.6159,
+        "inflation": 2.7375,
         "exchangeRate": { "perEur": 1 }
       },
       "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
@@ -52,78 +60,541 @@
     "bg": {
       "name": "Bulgaria",
       "language": "bg",
-      "taxLabels": [ "Данък доход", "Осигуровки", "Капиталови", "Дивиденти" ],
-      "investmentLabels": [ "Рег. пазар" ],
+      "taxLabels": [ "Данък доход", "Осигуровки", "Данък наем", "Капиталови", "Дивиденти" ],
+      "investmentLabels": [ "Рег. пазар", "Облагаеми", "Крипто" ],
       "translations": {
-        "en": { "Данък доход": "Income tax", "Осигуровки": "Social security and health insurance contributions", "Капиталови": "Capital gains", "Дивиденти": "Dividends", "Рег. пазар": "Reg. market" },
-        "es": { "Данък доход": "impuesto sobre la renta", "Осигуровки": "cotizaciones sociales y sanitarias", "Капиталови": "ganancias de capital", "Дивиденти": "dividendos", "Рег. пазар": "merc. reg." }
+        "en": { "Данък доход": "Income tax", "Осигуровки": "Social and health insurance contributions", "Данък наем": "Rental income tax", "Капиталови": "Capital gains tax", "Дивиденти": "Dividend tax", "Рег. пазар": "Reg. market", "Облагаеми": "Taxable", "Крипто": "Crypto" },
+        "es": { "Данък доход": "Impuesto sobre la renta", "Осигуровки": "Aportes sociales y de salud", "Данък наем": "Impuesto sobre los ingresos por alquiler", "Капиталови": "Impuesto sobre ganancias de capital", "Дивиденти": "Impuesto sobre dividendos", "Рег. пазар": "Mercado reg.", "Облагаеми": "Gravados", "Крипто": "Cripto" },
+        "fr": { "Данък доход": "Impôt sur le revenu", "Осигуровки": "Cotisations sociales et d’assurance maladie", "Данък наем": "Impôt sur les revenus locatifs", "Капиталови": "Impôt sur les plus-values", "Дивиденти": "Impôt sur les dividendes", "Рег. пазар": "Marché réglem.", "Облагаеми": "Imposables", "Крипто": "Crypto" },
+        "de": { "Данък доход": "Einkommensteuer", "Осигуровки": "Sozialbeiträge", "Данък наем": "Steuer auf Mieteinnahmen", "Капиталови": "Steuer auf Veräußerungsgewinne", "Дивиденти": "Dividendensteuer", "Рег. пазар": "Regul. Markt", "Облагаеми": "Steuerpfl.", "Крипто": "Krypto" },
+        "it": { "Данък доход": "Imposta sul reddito", "Осигуровки": "Contributi sociali e sanitari", "Данък наем": "Imposta sul reddito da locazione", "Капиталови": "Imposta sulle plusvalenze", "Дивиденти": "Imposta sui dividendi", "Рег. пазар": "Mercato reg.", "Облагаеми": "Imponibili", "Крипто": "Cripto" }
       },
       "currencyCode": "EUR",
       "economicData": {
-        "inflation": 3.4814,
+        "inflation": 3.6342,
         "exchangeRate": { "perEur": 1 }
       },
-      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
-    },
-    "ie": {
-      "name": "Ireland",
-      "language": "en",
-      "taxLabels": [ "Income Tax", "PRSI", "USC", "CGT" ],
-      "investmentLabels": [ "Funds / ETFs", "Shares" ],
-      "translations": {
-        "es": { "Income Tax": "Impuesto sobre la renta", "Funds / ETFs": "Fondos/ETF", "Shares": "Acciones" }
-      },
-      "currencyCode": "EUR",
-      "economicData": {
-        "inflation": 1.8201,
-        "exchangeRate": { "perEur": 1 }
-      },
-      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+      "investmentWithholdingTaxes": { "dividend": 0.05, "interest": 0, "capitalGains": 0 }
     },
     "ch": {
-      "name": "Switzerland",
+      "name": "Schweiz",
       "language": "de",
-      "taxLabels": [ "Bundessteuer", "Sozialabgaben", "Kapitalgewinn" ],
-      "investmentLabels": [ "Wertschriften", "Lebensversicherung" ],
+      "taxLabels": [ "AHV/IV/EO und ALV", "Personalsteuer", "Direkte Bundessteuer", "Staats- und Gemeindesteuern", "Grundstückgewinnsteuer", "Vermögenssteuer" ],
+      "investmentLabels": [ "Wertschriften", "Edelmetalle", "Bitcoin" ],
       "translations": {
-        "en": { "Bundessteuer": "Direct federal tax", "Sozialabgaben": "Social contributions", "Kapitalgewinn": "Capital gains", "Wertschriften": "Securities", "Lebensversicherung": "Life insurance" },
-        "es": { "Bundessteuer": "Impuesto federal directo", "Sozialabgaben": "Cotizaciones sociales", "Kapitalgewinn": "Ganancias de capital", "Wertschriften": "Valores", "Lebensversicherung": "Seguro de vida" }
+        "en": { "AHV/IV/EO und ALV": "AHV/IV/EO and ALV", "Personalsteuer": "Personal tax", "Direkte Bundessteuer": "Direct federal tax", "Staats- und Gemeindesteuern": "Cantonal and municipal taxes", "Grundstückgewinnsteuer": "Real estate capital gains tax", "Vermögenssteuer": "Wealth tax", "Wertschriften": "Securities", "Edelmetalle": "Precious metal" },
+        "es": { "AHV/IV/EO und ALV": "AHV/IV/EO y ALV", "Personalsteuer": "Impuesto personal", "Direkte Bundessteuer": "Impuesto federal directo", "Staats- und Gemeindesteuern": "Impuestos cantonales y municipales", "Grundstückgewinnsteuer": "Impuesto sobre ganancias de capital inmobiliarias", "Vermögenssteuer": "Impuesto sobre el patrimonio", "Wertschriften": "Valores", "Edelmetalle": "Metales prec." },
+        "fr": { "AHV/IV/EO und ALV": "AHV/IV/EO et ALV", "Personalsteuer": "Impôt personnel", "Direkte Bundessteuer": "Impôt fédéral direct", "Staats- und Gemeindesteuern": "Impôts cantonaux et communaux", "Grundstückgewinnsteuer": "Impôt sur les gains immobiliers", "Vermögenssteuer": "Impôt sur la fortune", "Wertschriften": "Titres", "Edelmetalle": "Métaux préc." },
+        "it": { "AHV/IV/EO und ALV": "AHV/IV/EO e ALV", "Personalsteuer": "Imposta personale", "Direkte Bundessteuer": "Imposta federale diretta", "Staats- und Gemeindesteuern": "Imposte cantonali e comunali", "Grundstückgewinnsteuer": "Imposta sugli utili immobiliari", "Vermögenssteuer": "Imposta sulla sostanza", "Wertschriften": "Titoli", "Edelmetalle": "Metalli prez." }
       },
       "currencyCode": "CHF",
       "economicData": {
-        "inflation": 0.5438,
-        "exchangeRate": { "perEur": 0.922 }
+        "inflation": 0.5858,
+        "exchangeRate": { "perEur": 0.924 }
       },
       "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
     },
     "pt": {
       "name": "Portugal",
       "language": "pt",
-      "taxLabels": [ "IRS", "Segurança Social", "Taxa solidariedade", "Mais-valias" ],
-      "investmentLabels": [ "Ações/ETF", "Seguros", "Cripto" ],
+      "taxLabels": [ "IRS", "Segurança Social", "IRS sobre rendas", "Mais-valias", "IRS sobre dividendos", "IRS sobre juros" ],
+      "investmentLabels": [ "Bolsa e fundos", "Cripto ≥365d" ],
       "translations": {
-        "en": { "Segurança Social": "Social Security", "Taxa solidariedade": "Solidarity surcharge", "Mais-valias": "Capital gains", "Ações/ETF": "Shares/ETF", "Seguros": "Insurance", "Cripto": "Crypto" },
-        "es": { "Segurança Social": "Seguridad Social", "Taxa solidariedade": "Recargo de solidaridad", "Mais-valias": "Ganancias patrimoniales", "Ações/ETF": "Acciones/ETF", "Seguros": "Seguros", "Cripto": "Cripto" }
+        "en": { "Segurança Social": "Social Security", "IRS sobre rendas": "IRS on rental income", "Mais-valias": "Capital gains", "IRS sobre dividendos": "IRS on dividends", "IRS sobre juros": "IRS on interest", "Bolsa e fundos": "Stocks & funds", "Cripto ≥365d": "Crypto ≥365d" },
+        "es": { "Segurança Social": "Seguridad Social", "IRS sobre rendas": "IRS sobre ingresos por alquiler", "Mais-valias": "Ganancias de capital", "IRS sobre juros": "IRS sobre intereses", "Bolsa e fundos": "Bolsa y fondos" },
+        "fr": { "Segurança Social": "Sécurité sociale", "IRS sobre rendas": "IRS sur les revenus locatifs", "Mais-valias": "Plus-values", "IRS sobre dividendos": "IRS sur les dividendes", "IRS sobre juros": "IRS sur les intérêts", "Bolsa e fundos": "Bourse & fonds", "Cripto ≥365d": "Crypto ≥ 365 j" },
+        "de": { "Segurança Social": "Sozialversicherung", "IRS sobre rendas": "IRS auf Mieteinnahmen", "Mais-valias": "Veräußerungsgewinne", "IRS sobre dividendos": "IRS auf Dividenden", "IRS sobre juros": "IRS auf Zinsen", "Bolsa e fundos": "Börse & Fonds", "Cripto ≥365d": "Krypto ≥365 T." },
+        "it": { "Segurança Social": "Contributi sociali", "IRS sobre rendas": "IRS sul reddito da locazione", "Mais-valias": "Plusvalenze", "IRS sobre dividendos": "IRS sui dividendi", "IRS sobre juros": "IRS sugli interessi", "Bolsa e fundos": "Titoli e fondi", "Cripto ≥365d": "Cripto ≥365 gg" }
       },
       "currencyCode": "EUR",
       "economicData": {
-        "inflation": 2.1488,
+        "inflation": 2.1845,
         "exchangeRate": { "perEur": 1 }
       },
-      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+      "investmentWithholdingTaxes": { "dividend": 0.28, "interest": 0.28, "capitalGains": 0 }
     },
     "ar": {
       "name": "Argentina",
       "language": "es",
-      "taxLabels": [ "Ganancias", "Aportes", "Cedular", "Dividendos", "Intereses" ],
-      "investmentLabels": [ "Valores CNV", "CEDEARs", "Cripto" ],
+      "taxLabels": [ "Ganancias", "Aportes personales", "PAMI", "Ganancias de capital", "Dividendos" ],
+      "investmentLabels": [ "Acciones", "CEDEARs", "Bonos y ONs" ],
       "translations": {
-        "en": { "Ganancias": "Income tax", "Aportes": "Employee contributions", "Cedular": "Schedular tax", "Dividendos": "Dividends", "Intereses": "Interest", "Valores CNV": "CNV securities", "Cripto": "Crypto" }
+        "en": { "Ganancias": "Income tax", "Aportes personales": "Employee contributions", "Ganancias de capital": "Capital gains tax", "Dividendos": "Dividend tax", "Acciones": "Shares", "Bonos y ONs": "Bonds" },
+        "fr": { "Ganancias": "Impôt sur le revenu", "Aportes personales": "Cotisations salariales", "Ganancias de capital": "Impôt sur les plus-values", "Dividendos": "Impôt sur les dividendes", "Acciones": "Actions", "Bonos y ONs": "Oblig. et ONs" },
+        "de": { "Ganancias": "Einkommensteuer", "Aportes personales": "Arbeitnehmerbeiträge", "Ganancias de capital": "Steuer auf Veräußerungsgewinne", "Dividendos": "Dividendensteuer", "Acciones": "Aktien", "Bonos y ONs": "Anleihen & ONs" },
+        "it": { "Ganancias": "Imposta sul reddito", "Aportes personales": "Contributi a carico del lavoratore", "Ganancias de capital": "Imposta sulle plusvalenze", "Dividendos": "Imposta sui dividendi", "Acciones": "Azioni", "Bonos y ONs": "Obblig. e ONs" }
       },
       "currencyCode": "ARS",
       "economicData": {
-        "inflation": 36.5161,
-        "exchangeRate": { "perEur": 1679.16 }
+        "inflation": 37.3796,
+        "exchangeRate": { "perEur": 1739.7 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "ie": {
+      "name": "Ireland",
+      "language": "en",
+      "taxLabels": [ "Income Tax", "PRSI", "USC", "CGT", "IAT" ],
+      "investmentLabels": [ "Shares", "Index Funds", "IIA" ],
+      "translations": {
+        "fr": { "Income Tax": "Impôt sur le revenu", "Shares": "Actions", "Index Funds": "Fonds indiciel" },
+        "es": { "Income Tax": "Impuesto sobre la renta", "Shares": "Acciones", "Index Funds": "Fondos índice" },
+        "de": { "Income Tax": "Einkommensteuer", "Shares": "Aktien", "Index Funds": "Indexfonds" },
+        "it": { "Income Tax": "Imposta sul reddito", "Shares": "Azioni", "Index Funds": "Fondi indice" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 1.8676,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0.25, "interest": 0, "capitalGains": 0 }
+    },
+    "es": {
+      "name": "España",
+      "language": "es",
+      "taxLabels": [ "IRPF", "Ajuste autonómico", "Seguridad Social", "IRPF del ahorro" ],
+      "investmentLabels": [ "Fondos", "Acciones y ETF" ],
+      "translations": {
+        "en": { "IRPF": "Income tax", "Ajuste autonómico": "Regional adjustment", "Seguridad Social": "Social Security", "IRPF del ahorro": "Tax on savings income", "Fondos": "Funds", "Acciones y ETF": "Shares & ETFs" },
+        "fr": { "Ajuste autonómico": "Ajustement régional", "Seguridad Social": "Sécurité sociale", "IRPF del ahorro": "IRPF sur les revenus de l’épargne", "Fondos": "Fonds", "Acciones y ETF": "Actions et ETF" },
+        "de": { "IRPF": "Einkommensteuer (IRPF)", "Ajuste autonómico": "Regionale Anpassung", "Seguridad Social": "Sozialversicherung", "IRPF del ahorro": "IRPF auf Kapitalerträge", "Fondos": "Fonds", "Acciones y ETF": "Aktien & ETFs" },
+        "it": { "Ajuste autonómico": "Adeguamento regionale", "Seguridad Social": "Previdenza sociale", "IRPF del ahorro": "IRPF sui redditi da risparmio", "Fondos": "Fondi", "Acciones y ETF": "Azioni ed ETF" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.3524,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0.19, "interest": 0.19, "capitalGains": 0.19 }
+    },
+    "de": {
+      "name": "Deutschland",
+      "language": "de",
+      "taxLabels": [ "Einkommensteuer", "Sozialversicherung", "Kapitalertragsteuer" ],
+      "investmentLabels": [ "Aktien", "Aktienfonds" ],
+      "translations": {
+        "en": { "Einkommensteuer": "Income tax", "Sozialversicherung": "Social insurance", "Kapitalertragsteuer": "Capital income tax", "Aktien": "Shares", "Aktienfonds": "Equity funds" },
+        "es": { "Einkommensteuer": "Impuesto sobre la renta", "Sozialversicherung": "Seguridad social", "Kapitalertragsteuer": "Impuesto sobre rendimientos del capital", "Aktien": "Acciones", "Aktienfonds": "Renta variable" },
+        "fr": { "Einkommensteuer": "Impôt sur le revenu", "Sozialversicherung": "Cotisations sociales", "Kapitalertragsteuer": "Impôt sur les revenus du capital", "Aktien": "Actions", "Aktienfonds": "Fonds actions" },
+        "it": { "Einkommensteuer": "Imposta sul reddito", "Sozialversicherung": "Contributi sociali", "Kapitalertragsteuer": "Imposta sui redditi di capitale", "Aktien": "Azioni", "Aktienfonds": "Fondi azionari" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.4657,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0.25, "interest": 0.25, "capitalGains": 0 }
+    },
+    "fr": {
+      "name": "France",
+      "language": "fr",
+      "taxLabels": [ "IR", "Cotisations et CSG déductible", "Autres prélèvements", "Plus-values" ],
+      "investmentLabels": [ "CTO", "PEA / PEE", "Assurance-vie" ],
+      "translations": {
+        "en": { "IR": "Income tax (IR)", "Cotisations et CSG déductible": "Contributions and deductible CSG", "Autres prélèvements": "Other levies", "Plus-values": "Capital gains", "Assurance-vie": "Life insurance" },
+        "es": { "IR": "Impuesto sobre la renta (IR)", "Cotisations et CSG déductible": "Aportes y CSG deducible", "Autres prélèvements": "Otros gravámenes", "Plus-values": "Ganancias de capital", "Assurance-vie": "Seguro de vida" },
+        "de": { "IR": "Einkommensteuer (IR)", "Cotisations et CSG déductible": "Beiträge und abzugsfähige CSG", "Autres prélèvements": "Sonstige Abgaben", "Plus-values": "Veräußerungsgewinne", "Assurance-vie": "Lebensvers." },
+        "it": { "IR": "Imposta sul reddito (IR)", "Cotisations et CSG déductible": "Contributi sociali e CSG deducibile", "Autres prélèvements": "Altri prelievi", "Plus-values": "Plusvalenze", "Assurance-vie": "Polizza vita" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.0069,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "it": {
+      "name": "Italia",
+      "language": "it",
+      "taxLabels": [ "INPS", "Addizionali e imposte sostitutive", "IRPEF", "Plusvalenze" ],
+      "investmentLabels": [ "Conto titoli", "ETF e fondi", "BTP" ],
+      "translations": {
+        "en": { "Addizionali e imposte sostitutive": "Surtaxes and substitute taxes", "Plusvalenze": "Capital gains", "Conto titoli": "Securities", "ETF e fondi": "ETFs and funds" },
+        "es": { "Addizionali e imposte sostitutive": "Recargos e impuestos sustitutivos", "Plusvalenze": "Ganancias de capital", "Conto titoli": "Cuenta valores", "ETF e fondi": "ETF y fondos" },
+        "fr": { "Addizionali e imposte sostitutive": "Surtaxes et impôts de substitution", "Plusvalenze": "Plus-values", "Conto titoli": "Compte-titres", "ETF e fondi": "ETF et fonds" },
+        "de": { "Addizionali e imposte sostitutive": "Zuschläge und Ersatzsteuern", "Plusvalenze": "Veräußerungsgewinne", "Conto titoli": "Depot", "ETF e fondi": "ETFs und Fonds" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.2275,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "se": {
+      "name": "Sweden",
+      "language": "sv",
+      "taxLabels": [ "Inkomstskatt", "Pensionsavgift", "Pension och hyra", "Kapitalvinst", "Utdelning", "Ränta", "Schablonskatt" ],
+      "investmentLabels": [ "ISK", "KF", "Aktier i depå", "Fonder i depå" ],
+      "translations": {
+        "en": { "Inkomstskatt": "Income tax", "Pensionsavgift": "Pension contribution", "Pension och hyra": "Pensions and rent", "Kapitalvinst": "Capital gains", "Utdelning": "Dividends", "Ränta": "Interest", "Schablonskatt": "Tax on deemed income", "Aktier i depå": "Taxable shares", "Fonder i depå": "Taxable funds" },
+        "es": { "Inkomstskatt": "Impuesto sobre la renta", "Pensionsavgift": "Aporte a la pensión", "Pension och hyra": "Pensiones y alquileres", "Kapitalvinst": "Ganancias de capital", "Utdelning": "Dividendos", "Ränta": "Intereses", "Schablonskatt": "Impuesto sobre la renta imputada", "Aktier i depå": "Acciones", "Fonder i depå": "Fondos" },
+        "fr": { "Inkomstskatt": "Impôt sur le revenu", "Pensionsavgift": "Cotisation de retraite", "Pension och hyra": "Pensions de retraite et loyers", "Kapitalvinst": "Plus-values", "Utdelning": "Dividendes", "Ränta": "Intérêts", "Schablonskatt": "Impôt sur le rendement forfaitaire", "Aktier i depå": "Actions", "Fonder i depå": "Fonds" },
+        "de": { "Inkomstskatt": "Einkommensteuer", "Pensionsavgift": "Rentenbeitrag", "Pension och hyra": "Renten und Mieteinnahmen", "Kapitalvinst": "Veräußerungsgewinne", "Utdelning": "Dividenden", "Ränta": "Zinsen", "Schablonskatt": "Steuer auf pauschal ermittelte Erträge", "Aktier i depå": "Depotaktien", "Fonder i depå": "Depotfonds" },
+        "it": { "Inkomstskatt": "Imposta sul reddito", "Pensionsavgift": "Contributo pensionistico", "Pension och hyra": "Pensioni e affitti", "Kapitalvinst": "Plusvalenze", "Utdelning": "Dividendi", "Ränta": "Interessi", "Schablonskatt": "Imposta sul reddito figurativo", "Aktier i depå": "Azioni in dep.", "Fonder i depå": "Fondi in dep." }
+      },
+      "currencyCode": "SEK",
+      "economicData": {
+        "inflation": 2.2137,
+        "exchangeRate": { "perEur": 11.23 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "dk": {
+      "name": "Denmark",
+      "language": "da",
+      "taxLabels": [ "Indkomstskat", "AM og ATP", "Aktieindkomst", "Aktieskat", "Aktiesparekontoskat", "Pensionsafkastskat" ],
+      "investmentLabels": [ "ASK", "Aktier/fonde", "Aktie-ETF’er", "Obligationer" ],
+      "translations": {
+        "en": { "Indkomstskat": "Income tax", "AM og ATP": "Labour market contributions and ATP", "Aktieindkomst": "Income from shares", "Aktieskat": "Share gains tax", "Aktiesparekontoskat": "Share savings account tax", "Pensionsafkastskat": "Tax on pension returns", "Aktier/fonde": "Shares/funds", "Aktie-ETF’er": "Equity ETFs", "Obligationer": "Bonds" },
+        "es": { "Indkomstskat": "Impuesto sobre la renta", "AM og ATP": "Aportes AM y ATP", "Aktieindkomst": "Ingresos por acciones", "Aktieskat": "Impuesto sobre ganancias de capital en acciones", "Aktiesparekontoskat": "Impuesto sobre la cuenta de ahorro en acciones", "Pensionsafkastskat": "Impuesto sobre los rendimientos del fondo de pensión", "Aktier/fonde": "Acc./fondos", "Aktie-ETF’er": "ETF acciones", "Obligationer": "Bonos" },
+        "fr": { "Indkomstskat": "Impôt sur le revenu", "AM og ATP": "Cotisations AM et ATP", "Aktieindkomst": "Revenus d’actions", "Aktieskat": "Impôt sur les plus-values sur actions", "Aktiesparekontoskat": "Impôt sur le compte d’épargne en actions", "Pensionsafkastskat": "Impôt sur les rendements du capital retraite", "Aktier/fonde": "Actions/fonds", "Aktie-ETF’er": "ETF d’actions", "Obligationer": "Obligations" },
+        "de": { "Indkomstskat": "Einkommensteuer", "AM og ATP": "AM-Beitrag und ATP", "Aktieindkomst": "Aktieneinkünfte", "Aktieskat": "Steuer auf Aktiengewinne", "Aktiesparekontoskat": "Steuer auf das Aktiensparkonto", "Pensionsafkastskat": "Steuer auf Erträge aus Vorsorgekapital", "Aktier/fonde": "Aktien/Fonds", "Aktie-ETF’er": "Aktien-ETFs", "Obligationer": "Anleihen" },
+        "it": { "Indkomstskat": "Imposta sul reddito", "AM og ATP": "Contributi AM e ATP", "Aktieindkomst": "Reddito da azioni", "Aktieskat": "Imposta sulle plusvalenze azionarie", "Aktiesparekontoskat": "Imposta sul conto di risparmio azionario", "Pensionsafkastskat": "Imposta sui rendimenti previdenziali", "Aktier/fonde": "Azioni/fondi", "Aktie-ETF’er": "ETF azionari", "Obligationer": "Obbligazioni" }
+      },
+      "currencyCode": "DKK",
+      "economicData": {
+        "inflation": 1.9054,
+        "exchangeRate": { "perEur": 7.48 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "fi": {
+      "name": "Finland",
+      "language": "fi",
+      "taxLabels": [ "Ansiotulovero", "Palkansaajamaksut", "Muut verot ja maksut", "Luovutusvoitto" ],
+      "investmentLabels": [ "Pörssiosakkeet", "Rahastot", "OST" ],
+      "translations": {
+        "en": { "Ansiotulovero": "Tax on earned income", "Palkansaajamaksut": "Employee contributions", "Muut verot ja maksut": "Other taxes and contributions", "Luovutusvoitto": "Capital gains", "Pörssiosakkeet": "Listed shares", "Rahastot": "Funds" },
+        "es": { "Ansiotulovero": "Impuesto sobre las rentas del trabajo", "Palkansaajamaksut": "Aportes del empleado", "Muut verot ja maksut": "Otros impuestos y aportes", "Luovutusvoitto": "Ganancias de capital", "Pörssiosakkeet": "Acciones", "Rahastot": "Fondos" },
+        "fr": { "Ansiotulovero": "Impôt sur les revenus du travail", "Palkansaajamaksut": "Cotisations salariales", "Muut verot ja maksut": "Autres impôts et cotisations", "Luovutusvoitto": "Plus-values", "Pörssiosakkeet": "Actions cotées", "Rahastot": "Fonds" },
+        "de": { "Ansiotulovero": "Steuer auf Erwerbseinkommen", "Palkansaajamaksut": "Arbeitnehmerbeiträge", "Muut verot ja maksut": "Sonstige Steuern und Beiträge", "Luovutusvoitto": "Veräußerungsgewinne", "Pörssiosakkeet": "Börsenaktien", "Rahastot": "Fonds" },
+        "it": { "Ansiotulovero": "Imposta sul reddito da lavoro", "Palkansaajamaksut": "Contributi a carico del lavoratore", "Muut verot ja maksut": "Altre imposte e contributi", "Luovutusvoitto": "Plusvalenze", "Pörssiosakkeet": "Azioni quotate", "Rahastot": "Fondi" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.0294,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "nl": {
+      "name": "Netherlands",
+      "language": "nl",
+      "taxLabels": [ "Inkomstenbelasting en volksverzekeringen", "Zvw", "Vermogenswinst", "Box 3" ],
+      "investmentLabels": [ "Effecten" ],
+      "translations": {
+        "en": { "Inkomstenbelasting en volksverzekeringen": "Income tax and national insurance contributions", "Vermogenswinst": "Capital gains", "Effecten": "Securities" },
+        "es": { "Inkomstenbelasting en volksverzekeringen": "Impuesto sobre la renta y aportes a los seguros nacionales", "Vermogenswinst": "Ganancias de capital", "Effecten": "Valores" },
+        "fr": { "Inkomstenbelasting en volksverzekeringen": "Impôt sur le revenu et cotisations aux assurances sociales nationales", "Vermogenswinst": "Plus-value", "Effecten": "Titres" },
+        "de": { "Inkomstenbelasting en volksverzekeringen": "Einkommensteuer und Beiträge zur Volksversicherung", "Vermogenswinst": "Veräußerungsgewinne", "Effecten": "Wertpapiere" },
+        "it": { "Inkomstenbelasting en volksverzekeringen": "Imposta sul reddito e contributi alle assicurazioni sociali nazionali", "Vermogenswinst": "Plusvalenze", "Effecten": "Titoli" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.6432,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "ee": {
+      "name": "Eesti",
+      "language": "et",
+      "taxLabels": [ "Tulumaks", "Kindlustus ja II sammas" ],
+      "investmentLabels": [ "Aktsiad/fondid", "Inv.konto" ],
+      "translations": {
+        "en": { "Tulumaks": "Income tax", "Kindlustus ja II sammas": "Unemployment insurance and second pillar", "Aktsiad/fondid": "Shares/funds", "Inv.konto": "Inv. account" },
+        "es": { "Tulumaks": "Impuesto sobre la renta", "Kindlustus ja II sammas": "Seguro de desempleo y segundo pilar", "Aktsiad/fondid": "Acciones/fond.", "Inv.konto": "Cuenta de inv." },
+        "fr": { "Tulumaks": "Impôt sur le revenu", "Kindlustus ja II sammas": "Assurance chômage et deuxième pilier", "Aktsiad/fondid": "Actions/fonds", "Inv.konto": "Compte d’inv." },
+        "de": { "Tulumaks": "Einkommensteuer", "Kindlustus ja II sammas": "Arbeitslosenversicherung und zweite Säule", "Aktsiad/fondid": "Aktien/Fonds", "Inv.konto": "Anlagekonto" },
+        "it": { "Tulumaks": "Imposta sul reddito", "Kindlustus ja II sammas": "Assicurazione contro la disoccupazione e secondo pilastro", "Aktsiad/fondid": "Azioni/fondi", "Inv.konto": "Conto inv." }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 4.205,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "pl": {
+      "name": "Polska",
+      "language": "pl",
+      "taxLabels": [ "PIT", "Składki społeczne ZUS", "Zdrowotne i pozostałe daniny", "Zyski kapitałowe", "Dywidendy", "Odsetki" ],
+      "investmentLabels": [ "Akcje i ETF-y", "Kryptowaluty", "Złoto i srebro" ],
+      "translations": {
+        "en": { "Składki społeczne ZUS": "ZUS social insurance contributions", "Zdrowotne i pozostałe daniny": "Health insurance and other levies", "Zyski kapitałowe": "Capital gains", "Dywidendy": "Dividends", "Odsetki": "Interest", "Akcje i ETF-y": "Shares & ETFs", "Kryptowaluty": "Cryptocurrency", "Złoto i srebro": "Gold & silver" },
+        "es": { "Składki społeczne ZUS": "Aportes sociales al ZUS", "Zdrowotne i pozostałe daniny": "Seguro de salud y otros gravámenes", "Zyski kapitałowe": "Ganancias de capital", "Dywidendy": "Dividendos", "Odsetki": "Intereses", "Akcje i ETF-y": "Acciones y ETF", "Kryptowaluty": "Criptomonedas", "Złoto i srebro": "Oro y plata" },
+        "fr": { "Składki społeczne ZUS": "Cotisations sociales ZUS", "Zdrowotne i pozostałe daniny": "Assurance santé et autres prélèvements", "Zyski kapitałowe": "Plus-values", "Dywidendy": "Dividendes", "Odsetki": "Intérêts", "Akcje i ETF-y": "Actions et ETF", "Kryptowaluty": "Cryptomonnaies", "Złoto i srebro": "Or et argent" },
+        "de": { "Składki społeczne ZUS": "ZUS-Sozialbeiträge", "Zdrowotne i pozostałe daniny": "Krankenversicherung und sonstige Abgaben", "Zyski kapitałowe": "Veräußerungsgewinne", "Dywidendy": "Dividenden", "Odsetki": "Zinsen", "Akcje i ETF-y": "Aktien & ETFs", "Kryptowaluty": "Kryptowährung", "Złoto i srebro": "Gold & Silber" },
+        "it": { "Składki społeczne ZUS": "Contributi sociali ZUS", "Zdrowotne i pozostałe daniny": "Contributi sanitari e altri tributi", "Zyski kapitałowe": "Plusvalenze", "Dywidendy": "Dividendi", "Odsetki": "Interessi", "Akcje i ETF-y": "Azioni ed ETF", "Kryptowaluty": "Criptovalute", "Złoto i srebro": "Oro e argento" }
+      },
+      "currencyCode": "PLN",
+      "economicData": {
+        "inflation": 3.6742,
+        "exchangeRate": { "perEur": 4.42 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "us": {
+      "name": "United States",
+      "language": "en",
+      "taxLabels": [ "Federal income tax", "Social Security and Medicare", "State and local income tax", "City Wage Taxes", "Capital gains tax" ],
+      "investmentLabels": [ "Brokerage", "529" ],
+      "translations": {
+        "es": { "Federal income tax": "Impuesto federal sobre la renta", "Social Security and Medicare": "Seguro Social y Medicare", "State and local income tax": "Impuesto estatal y local sobre la renta", "City Wage Taxes": "Impuestos municipales sobre los salarios", "Capital gains tax": "Impuesto sobre ganancias de capital", "Brokerage": "Corretaje" },
+        "fr": { "Federal income tax": "Impôt fédéral sur le revenu", "Social Security and Medicare": "Social Security et Medicare", "State and local income tax": "Impôts sur le revenu des États et des collectivités locales", "City Wage Taxes": "Impôts municipaux sur les salaires", "Capital gains tax": "Impôt sur les plus-values", "Brokerage": "Courtage" },
+        "de": { "Federal income tax": "Einkommensteuer des Bundes", "Social Security and Medicare": "Social Security und Medicare", "State and local income tax": "Einkommensteuer der Bundesstaaten und Gemeinden", "City Wage Taxes": "Städtische Lohnsteuern", "Capital gains tax": "Steuer auf Veräußerungsgewinne", "Brokerage": "Depot" },
+        "it": { "Federal income tax": "Imposta federale sul reddito", "Social Security and Medicare": "Social Security e Medicare", "State and local income tax": "Imposta statale e locale sul reddito", "City Wage Taxes": "Imposte comunali sugli stipendi", "Capital gains tax": "Imposta sulle plusvalenze", "Brokerage": "Conto titoli" }
+      },
+      "currencyCode": "USD",
+      "economicData": {
+        "inflation": 2.7387,
+        "exchangeRate": { "perEur": 1.07 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "hr": {
+      "name": "Hrvatska",
+      "language": "hr",
+      "taxLabels": [ "Dohodak", "Mirovinsko", "Najam", "Kapitalni dobici", "Dividende" ],
+      "investmentLabels": [ "Fondovi i ETF", "Dionice", "Obveznice" ],
+      "translations": {
+        "en": { "Dohodak": "Income tax", "Mirovinsko": "Pension contributions", "Najam": "Rental income tax", "Kapitalni dobici": "Capital gains tax", "Dividende": "Dividend tax", "Fondovi i ETF": "Funds & ETFs", "Dionice": "Shares", "Obveznice": "Bonds" },
+        "es": { "Dohodak": "Impuesto sobre la renta", "Mirovinsko": "Aportes a la pensión", "Najam": "Impuesto sobre los ingresos por alquiler", "Kapitalni dobici": "Impuesto sobre ganancias de capital", "Dividende": "Impuesto sobre dividendos", "Fondovi i ETF": "Fondos y ETF", "Dionice": "Acciones", "Obveznice": "Bonos" },
+        "fr": { "Dohodak": "Impôt sur le revenu", "Mirovinsko": "Cotisations de retraite", "Najam": "Impôt sur les revenus locatifs", "Kapitalni dobici": "Impôt sur les plus-values", "Dividende": "Impôt sur les dividendes", "Fondovi i ETF": "Fonds et ETF", "Dionice": "Actions", "Obveznice": "Obligations" },
+        "de": { "Dohodak": "Einkommensteuer", "Mirovinsko": "Rentenbeiträge", "Najam": "Steuer auf Mieteinnahmen", "Kapitalni dobici": "Steuer auf Veräußerungsgewinne", "Dividende": "Dividendensteuer", "Fondovi i ETF": "Fonds & ETFs", "Dionice": "Aktien", "Obveznice": "Anleihen" },
+        "it": { "Dohodak": "Imposta sul reddito", "Mirovinsko": "Contributi previdenziali", "Najam": "Imposta sul reddito da locazione", "Kapitalni dobici": "Imposta sulle plusvalenze", "Dividende": "Imposta sui dividendi", "Fondovi i ETF": "Fondi ed ETF", "Dionice": "Azioni", "Obveznice": "Obbligazioni" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 3.1203,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "lu": {
+      "name": "Luxembourg",
+      "language": "fr",
+      "taxLabels": [ "Revenu", "Cotisations sociales salariales", "Plus-values", "Intérêts" ],
+      "investmentLabels": [ "Fonds et ETF", "Actions", "Obligations" ],
+      "translations": {
+        "en": { "Revenu": "Income tax", "Cotisations sociales salariales": "Employee social security contributions", "Plus-values": "Capital gains", "Intérêts": "Interest", "Fonds et ETF": "Funds and ETFs", "Actions": "Shares", "Obligations": "Bonds" },
+        "es": { "Revenu": "Impuesto sobre la renta", "Cotisations sociales salariales": "Aportes sociales del empleado", "Plus-values": "Ganancias de capital", "Intérêts": "Intereses", "Fonds et ETF": "Fondos y ETF", "Actions": "Acciones", "Obligations": "Bonos" },
+        "de": { "Revenu": "Einkommensteuer", "Cotisations sociales salariales": "Sozialbeiträge der Arbeitnehmer", "Plus-values": "Veräußerungsgewinne", "Intérêts": "Zinsen", "Fonds et ETF": "Fonds und ETFs", "Actions": "Aktien", "Obligations": "Anleihen" },
+        "it": { "Revenu": "Imposta sul reddito", "Cotisations sociales salariales": "Contributi sociali a carico del lavoratore", "Plus-values": "Plusvalenze", "Intérêts": "Interessi", "Fonds et ETF": "Fondi ed ETF", "Actions": "Azioni", "Obligations": "Obbligazioni" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.4182,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "cy": {
+      "name": "Cyprus",
+      "language": "el",
+      "taxLabels": [ "Φόρος εισοδήματος", "Ασφάλιση και υγεία", "Κεφαλαιουχικά κέρδη", "ΕΑΕ μερισμάτων", "ΕΑΕ τόκων" ],
+      "investmentLabels": [ "Μετοχές", "Ομόλογα", "Κρύπτο" ],
+      "translations": {
+        "en": { "Φόρος εισοδήματος": "Income tax", "Ασφάλιση και υγεία": "Social insurance and healthcare", "Κεφαλαιουχικά κέρδη": "Capital gains", "ΕΑΕ μερισμάτων": "SDC on dividends", "ΕΑΕ τόκων": "SDC on interest", "Μετοχές": "Shares", "Ομόλογα": "Bonds", "Κρύπτο": "Crypto" },
+        "es": { "Φόρος εισοδήματος": "Impuesto sobre la renta", "Ασφάλιση και υγεία": "Seguro social y atención médica", "Κεφαλαιουχικά κέρδη": "Ganancias de capital", "ΕΑΕ μερισμάτων": "ΕΑΕ sobre dividendos", "ΕΑΕ τόκων": "ΕΑΕ sobre intereses", "Μετοχές": "Acciones", "Ομόλογα": "Bonos", "Κρύπτο": "Cripto" },
+        "fr": { "Φόρος εισοδήματος": "Impôt sur le revenu", "Ασφάλιση και υγεία": "Assurances sociales et santé", "Κεφαλαιουχικά κέρδη": "Plus-values", "ΕΑΕ μερισμάτων": "ΕΑΕ sur les dividendes", "ΕΑΕ τόκων": "ΕΑΕ sur les intérêts", "Μετοχές": "Actions", "Ομόλογα": "Obligations", "Κρύπτο": "Crypto" },
+        "de": { "Φόρος εισοδήματος": "Einkommensteuer", "Ασφάλιση και υγεία": "Sozialversicherung und Gesundheit", "Κεφαλαιουχικά κέρδη": "Veräußerungsgewinne", "ΕΑΕ μερισμάτων": "ΕΑΕ auf Dividenden", "ΕΑΕ τόκων": "ΕΑΕ auf Zinsen", "Μετοχές": "Aktien", "Ομόλογα": "Anleihen", "Κρύπτο": "Krypto" },
+        "it": { "Φόρος εισοδήματος": "Imposta sul reddito", "Ασφάλιση και υγεία": "Contributi sociali e sanitari", "Κεφαλαιουχικά κέρδη": "Plusvalenze", "ΕΑΕ μερισμάτων": "ΕΑΕ sui dividendi", "ΕΑΕ τόκων": "ΕΑΕ sugli interessi", "Μετοχές": "Azioni", "Ομόλογα": "Obbligazioni", "Κρύπτο": "Cripto" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 1.8763,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "cz": {
+      "name": "Česko",
+      "language": "cs",
+      "taxLabels": [ "Daň z příjmů", "Sociální a zdravotní pojištění", "Kapitálové zisky", "Dividendy", "Úroky" ],
+      "investmentLabels": [ "Cenné papíry", "Kryptoměny" ],
+      "translations": {
+        "en": { "Daň z příjmů": "Income tax", "Sociální a zdravotní pojištění": "Social and health insurance", "Kapitálové zisky": "Capital gains", "Dividendy": "Dividends", "Úroky": "Interest", "Cenné papíry": "Securities", "Kryptoměny": "Crypto" },
+        "es": { "Daň z příjmů": "Impuesto sobre la renta", "Sociální a zdravotní pojištění": "Seguro social y de salud", "Kapitálové zisky": "Ganancias de capital", "Dividendy": "Dividendos", "Úroky": "Intereses", "Cenné papíry": "Valores", "Kryptoměny": "Criptomonedas" },
+        "fr": { "Daň z příjmů": "Impôt sur le revenu", "Sociální a zdravotní pojištění": "Assurance sociale et assurance maladie", "Kapitálové zisky": "Plus-values", "Dividendy": "Dividendes", "Úroky": "Intérêts", "Cenné papíry": "Titres", "Kryptoměny": "Cryptomonnaies" },
+        "de": { "Daň z příjmů": "Einkommensteuer", "Sociální a zdravotní pojištění": "Sozial- und Krankenversicherung", "Kapitálové zisky": "Veräußerungsgewinne", "Dividendy": "Dividenden", "Úroky": "Zinsen", "Cenné papíry": "Wertpapiere", "Kryptoměny": "Krypto" },
+        "it": { "Daň z příjmů": "Imposta sul reddito", "Sociální a zdravotní pojištění": "Assicurazione sociale e sanitaria", "Kapitálové zisky": "Plusvalenze", "Dividendy": "Dividendi", "Úroky": "Interessi", "Cenné papíry": "Titoli", "Kryptoměny": "Criptovalute" }
+      },
+      "currencyCode": "CZK",
+      "economicData": {
+        "inflation": 3.4193,
+        "exchangeRate": { "perEur": 24.46 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "lv": {
+      "name": "Latvija",
+      "language": "lv",
+      "taxLabels": [ "IIN", "VSAOI", "IIN piemaksas", "Kapitāla pieaugums", "Papildu IIN" ],
+      "investmentLabels": [ "Vērtsp. konts", "Ieguld. konts" ],
+      "translations": {
+        "en": { "IIN": "Personal income tax", "VSAOI": "Mandatory social insurance contributions", "IIN piemaksas": "Other income tax charges", "Kapitāla pieaugums": "Capital gains tax", "Papildu IIN": "High-income surtax", "Vērtsp. konts": "Securities", "Ieguld. konts": "Invest. acct." },
+        "es": { "IIN piemaksas": "Cargos adicionales del IIN", "Kapitāla pieaugums": "Impuesto sobre ganancias de capital", "Papildu IIN": "IIN adicional", "Vērtsp. konts": "Cta. valores", "Ieguld. konts": "Cta. inversión" },
+        "fr": { "IIN piemaksas": "Compléments d’IIN", "Kapitāla pieaugums": "Impôt sur les plus-values", "Papildu IIN": "Majoration de l’IIN sur les hauts revenus", "Vērtsp. konts": "Titres", "Ieguld. konts": "Cpte d’invest." },
+        "de": { "IIN piemaksas": "Zusätzliche IIN-Beträge", "Kapitāla pieaugums": "Steuer auf Veräußerungsgewinne", "Papildu IIN": "IIN-Zuschlag für hohe Einkommen", "Vērtsp. konts": "Depot", "Ieguld. konts": "Anlagekonto" },
+        "it": { "IIN piemaksas": "Altri importi dovuti per l’IIN", "Kapitāla pieaugums": "Imposta sulle plusvalenze", "Papildu IIN": "Addizionale IIN sui redditi elevati", "Vērtsp. konts": "Conto titoli", "Ieguld. konts": "Conto invest." }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 3.9116,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "mt": {
+      "name": "Malta",
+      "language": "en",
+      "taxLabels": [ "Income tax", "SSC", "Rent", "Capital gains", "Interest" ],
+      "investmentLabels": [ "Stocks", "Bonds", "ETFs and funds", "Mutual funds" ],
+      "translations": {
+        "es": { "Income tax": "Impuesto sobre la renta", "Rent": "Alquiler", "Capital gains": "Ganancias de capital", "Interest": "Intereses", "Stocks": "Acciones", "Bonds": "Bonos", "ETFs and funds": "ETF y fondos", "Mutual funds": "Fondos mutuos" },
+        "fr": { "Income tax": "Impôt sur le revenu", "Rent": "Revenus locatifs", "Capital gains": "Plus-values", "Interest": "Intérêts", "Stocks": "Actions", "Bonds": "Obligations", "ETFs and funds": "ETF et fonds", "Mutual funds": "Fonds communs" },
+        "de": { "Income tax": "Einkommensteuer", "Rent": "Mieteinnahmen", "Capital gains": "Veräußerungsgewinne", "Interest": "Zinsen", "Stocks": "Aktien", "Bonds": "Anleihen", "ETFs and funds": "ETFs und Fonds", "Mutual funds": "Publikumsfonds" },
+        "it": { "Income tax": "Imposta sul reddito", "Rent": "Locazioni", "Capital gains": "Plusvalenze", "Interest": "Interessi", "Stocks": "Azioni", "Bonds": "Obbligazioni", "ETFs and funds": "ETF e fondi", "Mutual funds": "Fondi comuni" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.25,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "ro": {
+      "name": "România",
+      "language": "ro",
+      "taxLabels": [ "Impozit pe venit", "Contribuții sociale", "Impozit pe chirii", "Câștiguri de capital", "Dividende", "Dobânzi", "CASS chirii și investiții" ],
+      "investmentLabels": [ "Cu reținere", "Fără reținere" ],
+      "translations": {
+        "en": { "Impozit pe venit": "Income tax", "Contribuții sociale": "Social contributions", "Impozit pe chirii": "Tax on rental income", "Câștiguri de capital": "Capital gains", "Dividende": "Dividends", "Dobânzi": "Interest", "CASS chirii și investiții": "CASS on rental and investment income", "Cu reținere": "Withholding", "Fără reținere": "No withholding" },
+        "es": { "Impozit pe venit": "Impuesto sobre la renta", "Contribuții sociale": "Aportes sociales", "Impozit pe chirii": "Impuesto sobre los ingresos por alquiler", "Câștiguri de capital": "Ganancias de capital", "Dividende": "Dividendos", "Dobânzi": "Intereses", "CASS chirii și investiții": "CASS sobre ingresos por alquiler e inversiones", "Cu reținere": "Con retención", "Fără reținere": "Sin retención" },
+        "fr": { "Impozit pe venit": "Impôt sur le revenu", "Contribuții sociale": "Cotisations sociales", "Impozit pe chirii": "Impôt sur les revenus locatifs", "Câștiguri de capital": "Plus-values", "Dividende": "Dividendes", "Dobânzi": "Intérêts", "CASS chirii și investiții": "CASS sur les revenus locatifs et les revenus d’investissement", "Cu reținere": "Avec retenue", "Fără reținere": "Sans retenue" },
+        "de": { "Impozit pe venit": "Einkommensteuer", "Contribuții sociale": "Sozialbeiträge", "Impozit pe chirii": "Steuer auf Mieteinnahmen", "Câștiguri de capital": "Veräußerungsgewinne", "Dividende": "Dividenden", "Dobânzi": "Zinsen", "CASS chirii și investiții": "CASS auf Mieteinnahmen und Kapitalerträge", "Cu reținere": "Mit Abzug", "Fără reținere": "Ohne Abzug" },
+        "it": { "Impozit pe venit": "Imposta sul reddito", "Contribuții sociale": "Contributi sociali", "Impozit pe chirii": "Imposta sul reddito da locazione", "Câștiguri de capital": "Plusvalenze", "Dividende": "Dividendi", "Dobânzi": "Interessi", "CASS chirii și investiții": "CASS sui redditi da locazione e da investimento", "Cu reținere": "Con ritenuta", "Fără reținere": "Senza ritenuta" }
+      },
+      "currencyCode": "RON",
+      "economicData": {
+        "inflation": 5.1123,
+        "exchangeRate": { "perEur": 5.35 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "gr": {
+      "name": "Greece",
+      "language": "el",
+      "taxLabels": [ "Φόρος εισοδήματος", "Ασφάλιση", "Λοιποί φόροι", "Υπεραξία τίτλων", "Μερίσματα", "Τόκοι" ],
+      "investmentLabels": [ "Α/Κ και ETF", "Μετοχές ΧΑ", "Ομόλογα" ],
+      "translations": {
+        "en": { "Φόρος εισοδήματος": "Income tax", "Ασφάλιση": "Social insurance", "Λοιποί φόροι": "Other taxes", "Υπεραξία τίτλων": "Capital gains on securities", "Μερίσματα": "Dividends", "Τόκοι": "Interest", "Α/Κ και ETF": "Funds & ETFs", "Μετοχές ΧΑ": "ATHEX shares", "Ομόλογα": "Bonds" },
+        "es": { "Φόρος εισοδήματος": "Impuesto sobre la renta", "Ασφάλιση": "Seguro social", "Λοιποί φόροι": "Otros impuestos", "Υπεραξία τίτλων": "Ganancias de capital por la venta de valores", "Μερίσματα": "Dividendos", "Τόκοι": "Intereses", "Α/Κ και ETF": "Fondos y ETF", "Μετοχές ΧΑ": "Acciones ATHEX", "Ομόλογα": "Bonos" },
+        "fr": { "Φόρος εισοδήματος": "Impôt sur le revenu", "Ασφάλιση": "Assurance sociale", "Λοιποί φόροι": "Autres impôts", "Υπεραξία τίτλων": "Plus-values sur titres", "Μερίσματα": "Dividendes", "Τόκοι": "Intérêts", "Α/Κ και ETF": "Fonds et ETF", "Μετοχές ΧΑ": "Actions ATHEX", "Ομόλογα": "Obligations" },
+        "de": { "Φόρος εισοδήματος": "Einkommensteuer", "Ασφάλιση": "Sozialversicherung", "Λοιποί φόροι": "Sonstige Steuern", "Υπεραξία τίτλων": "Veräußerungsgewinne aus Wertpapieren", "Μερίσματα": "Dividenden", "Τόκοι": "Zinsen", "Α/Κ και ETF": "Fonds und ETFs", "Μετοχές ΧΑ": "ATHEX-Aktien", "Ομόλογα": "Anleihen" },
+        "it": { "Φόρος εισοδήματος": "Imposta sul reddito", "Ασφάλιση": "Previdenza sociale", "Λοιποί φόροι": "Altre imposte", "Υπεραξία τίτλων": "Plusvalenze su titoli", "Μερίσματα": "Dividendi", "Τόκοι": "Interessi", "Α/Κ και ETF": "Fondi ed ETF", "Μετοχές ΧΑ": "Azioni ATHEX", "Ομόλογα": "Obbligazioni" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.2103,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0.05, "interest": 0, "capitalGains": 0 }
+    },
+    "hu": {
+      "name": "Hungary",
+      "language": "hu",
+      "taxLabels": [ "SZJA", "Tb-járulék", "Árfolyamnyereség", "Osztalékadó", "Kamatadó" ],
+      "investmentLabels": [ "Részvény / ETF", "Alap / kötvény", "Ingatlanalap", "TBSZ" ],
+      "translations": {
+        "en": { "SZJA": "Personal income tax", "Tb-járulék": "Social security contribution", "Árfolyamnyereség": "Capital gains tax", "Osztalékadó": "Dividend tax", "Kamatadó": "Interest tax", "Részvény / ETF": "Shares / ETF", "Alap / kötvény": "Fund / bond", "Ingatlanalap": "Property fund" },
+        "es": { "SZJA": "Impuesto sobre la renta", "Tb-járulék": "Aporte a la seguridad social", "Árfolyamnyereség": "Impuesto sobre ganancias de capital", "Osztalékadó": "Impuesto sobre dividendos", "Kamatadó": "Impuesto sobre intereses", "Részvény / ETF": "Acciones / ETF", "Alap / kötvény": "Fondo / bono", "Ingatlanalap": "Fondo inmob." },
+        "fr": { "SZJA": "Impôt sur le revenu (SZJA)", "Tb-járulék": "Cotisation de sécurité sociale", "Árfolyamnyereség": "Impôt sur les plus-values", "Osztalékadó": "Impôt sur les dividendes", "Kamatadó": "Impôt sur les intérêts", "Részvény / ETF": "Actions / ETF", "Alap / kötvény": "Fonds / oblig.", "Ingatlanalap": "Fonds immo." },
+        "de": { "SZJA": "Einkommensteuer (SZJA)", "Tb-járulék": "Sozialversicherungsbeitrag (Tb)", "Árfolyamnyereség": "Steuer auf Veräußerungsgewinne", "Osztalékadó": "Dividendensteuer", "Kamatadó": "Zinssteuer", "Részvény / ETF": "Aktie / ETF", "Alap / kötvény": "Fonds/Anleihe", "Ingatlanalap": "Immo-Fonds" },
+        "it": { "SZJA": "Imposta sul reddito delle persone fisiche (SZJA)", "Tb-járulék": "Contributo di sicurezza sociale (Tb)", "Árfolyamnyereség": "Imposta sulle plusvalenze", "Osztalékadó": "Imposta sui dividendi", "Kamatadó": "Imposta sugli interessi", "Részvény / ETF": "Azioni / ETF", "Alap / kötvény": "Fondi / obbl.", "Ingatlanalap": "Fondo immob." }
+      },
+      "currencyCode": "HUF",
+      "economicData": {
+        "inflation": 4.4701,
+        "exchangeRate": { "perEur": 365.76 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "lt": {
+      "name": "Lietuva",
+      "language": "lt",
+      "taxLabels": [ "GPM", "Sodros įmokos", "Kitos GPM pajamos", "Vertybinių popierių GPM", "Dividendų GPM", "Palūkanų GPM" ],
+      "investmentLabels": [ "VP be IS", "IS" ],
+      "translations": {
+        "en": { "GPM": "Personal income tax", "Sodros įmokos": "Social insurance contributions", "Kitos GPM pajamos": "Other personal income tax", "Vertybinių popierių GPM": "Securities income tax", "Dividendų GPM": "Dividend income tax", "Palūkanų GPM": "Interest income tax", "VP be IS": "Securities", "IS": "IA" },
+        "es": { "GPM": "Impuesto sobre la renta", "Sodros įmokos": "Aportes sociales", "Kitos GPM pajamos": "Otros ingresos sujetos al impuesto sobre la renta", "Vertybinių popierių GPM": "Impuesto sobre la renta de valores", "Dividendų GPM": "Impuesto sobre la renta de dividendos", "Palūkanų GPM": "Impuesto sobre la renta de intereses", "VP be IS": "Valores" },
+        "fr": { "GPM": "Impôt sur le revenu (GPM)", "Sodros įmokos": "Cotisations sociales à Sodra", "Kitos GPM pajamos": "Autres revenus soumis au GPM", "Vertybinių popierių GPM": "GPM sur les plus-values mobilières", "Dividendų GPM": "GPM sur les dividendes", "Palūkanų GPM": "GPM sur les intérêts", "VP be IS": "Titres hors IS" },
+        "de": { "GPM": "Einkommensteuer (GPM)", "Sodros įmokos": "Sozialbeiträge an Sodra", "Kitos GPM pajamos": "Sonstige GPM-pflichtige Einkünfte", "Vertybinių popierių GPM": "GPM auf Gewinne aus Wertpapierverkäufen", "Dividendų GPM": "GPM auf Dividenden", "Palūkanų GPM": "GPM auf Zinsen", "VP be IS": "VP ohne IS" },
+        "it": { "Sodros įmokos": "Contributi sociali Sodra", "Kitos GPM pajamos": "GPM su altri redditi", "Vertybinių popierių GPM": "GPM sulle plusvalenze da titoli", "Dividendų GPM": "GPM sui dividendi", "Palūkanų GPM": "GPM sugli interessi", "VP be IS": "VP fuori IS" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 4.0514,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "sk": {
+      "name": "Slovensko",
+      "language": "sk",
+      "taxLabels": [ "Daň z príjmov", "Sociálne a zdravotné poistenie", "Zisky z predaja cenných papierov", "Dividendy", "Úroky" ],
+      "investmentLabels": [ "Cenné papiere", "Fondy" ],
+      "translations": {
+        "en": { "Daň z príjmov": "Income Tax", "Sociálne a zdravotné poistenie": "Social and health insurance", "Zisky z predaja cenných papierov": "Capital gains on securities", "Dividendy": "Dividends", "Úroky": "Interest", "Cenné papiere": "Securities", "Fondy": "Funds" },
+        "es": { "Daň z príjmov": "Impuesto sobre la renta", "Sociálne a zdravotné poistenie": "Aportes sociales y seguro de salud", "Zisky z predaja cenných papierov": "Ganancias por la venta de valores", "Dividendy": "Dividendos", "Úroky": "Intereses", "Cenné papiere": "Valores", "Fondy": "Fondos" },
+        "fr": { "Daň z príjmov": "Impôt sur le revenu", "Sociálne a zdravotné poistenie": "Assurance sociale et assurance maladie", "Zisky z predaja cenných papierov": "Plus-values de cession de titres", "Dividendy": "Dividendes", "Úroky": "Intérêts", "Cenné papiere": "Titres", "Fondy": "Fonds" },
+        "de": { "Daň z príjmov": "Einkommensteuer", "Sociálne a zdravotné poistenie": "Sozial- und Krankenversicherung", "Zisky z predaja cenných papierov": "Gewinne aus dem Verkauf von Wertpapieren", "Dividendy": "Dividenden", "Úroky": "Zinsen", "Cenné papiere": "Wertpapiere", "Fondy": "Fonds" },
+        "it": { "Daň z príjmov": "Imposta sul reddito", "Sociálne a zdravotné poistenie": "Assicurazione sociale e sanitaria", "Zisky z predaja cenných papierov": "Plusvalenze da vendita di titoli", "Dividendy": "Dividendi", "Úroky": "Interessi", "Cenné papiere": "Titoli", "Fondy": "Fondi" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 3.3918,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "si": {
+      "name": "Slovenija",
+      "language": "sl",
+      "taxLabels": [ "Dohodnina", "Prispevki", "Najemnina", "Dobiček iz kapitala", "Dividende", "Obresti" ],
+      "investmentLabels": [ "Delnice, ETF", "INR" ],
+      "translations": {
+        "en": { "Dohodnina": "Personal income tax", "Prispevki": "Social contributions", "Najemnina": "Rental income", "Dobiček iz kapitala": "Capital gains", "Dividende": "Dividends", "Obresti": "Interest", "Delnice, ETF": "Shares, ETFs" },
+        "es": { "Dohodnina": "Impuesto sobre la renta", "Prispevki": "Aportes sociales", "Najemnina": "Ingresos por alquiler", "Dobiček iz kapitala": "Ganancias de capital", "Dividende": "Dividendos", "Obresti": "Intereses", "Delnice, ETF": "Acciones y ETF" },
+        "fr": { "Dohodnina": "Impôt sur le revenu", "Prispevki": "Cotisations sociales", "Najemnina": "Revenus locatifs", "Dobiček iz kapitala": "Plus-values", "Dividende": "Dividendes", "Obresti": "Intérêts", "Delnice, ETF": "Actions et ETF" },
+        "de": { "Dohodnina": "Einkommensteuer", "Prispevki": "Sozialbeiträge", "Najemnina": "Mieteinnahmen", "Dobiček iz kapitala": "Veräußerungsgewinne", "Dividende": "Dividenden", "Obresti": "Zinsen", "Delnice, ETF": "Aktien, ETFs" },
+        "it": { "Dohodnina": "Imposta sul reddito", "Prispevki": "Contributi sociali", "Najemnina": "Reddito da locazione", "Dobiček iz kapitala": "Plusvalenze", "Dividende": "Dividendi", "Obresti": "Interessi", "Delnice, ETF": "Azioni, ETF" }
+      },
+      "currencyCode": "EUR",
+      "economicData": {
+        "inflation": 2.5736,
+        "exchangeRate": { "perEur": 1 }
+      },
+      "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
+    },
+    "br": {
+      "name": "Brazil",
+      "language": "pt",
+      "taxLabels": [ "IRPF", "INSS", "IRPF 13º INSS", "Ganho de capital" ],
+      "investmentLabels": [ "ETFs de ações", "ETF renda fixa", "FIIs" ],
+      "translations": {
+        "en": { "IRPF 13º INSS": "IRPF on 13th INSS payment", "Ganho de capital": "Capital gains", "ETFs de ações": "Equity ETFs", "ETF renda fixa": "Bond ETF" },
+        "es": { "IRPF 13º INSS": "IRPF sobre el 13.er pago del INSS", "Ganho de capital": "Ganancias de capital", "ETFs de ações": "ETF acciones", "ETF renda fixa": "ETF renta fija" },
+        "fr": { "IRPF 13º INSS": "IRPF sur le 13ᵉ versement de l’INSS", "Ganho de capital": "Plus-values", "ETFs de ações": "ETF actions", "ETF renda fixa": "ETF obligat." },
+        "de": { "IRPF 13º INSS": "IRPF auf die 13. INSS-Rentenzahlung", "Ganho de capital": "Veräußerungsgewinne", "ETFs de ações": "Aktien-ETFs", "ETF renda fixa": "Anleihen-ETFs" },
+        "it": { "IRPF 13º INSS": "IRPF sulla tredicesima INSS", "Ganho de capital": "Plusvalenze", "ETFs de ações": "ETF azionari", "ETF renda fixa": "ETF obblig." }
+      },
+      "currencyCode": "BRL",
+      "economicData": {
+        "inflation": 5.2567,
+        "exchangeRate": { "perEur": 6.04 }
       },
       "investmentWithholdingTaxes": { "dividend": 0, "interest": 0, "capitalGains": 0 }
     }

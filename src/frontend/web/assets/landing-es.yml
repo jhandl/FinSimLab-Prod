@@ -1,11 +1,38 @@
 LanguageSelector:
   label: Idioma
-  auto: Automático
+  auto: Auto
   loadError: No se pudo cargar el idioma seleccionado. Tu idioma actual no ha cambiado.
 LanguageNames:
   en: Inglés
   es: Español
+  fr: Francés
+  de: Alemán
+  it: Italiano
 CountryNames:
+  si: Eslovenia
+  sk: Eslovaquia
+  lt: Lituania
+  hu: Hungría
+  gr: Grecia
+  br: Brasil
+  ro: Rumanía
+  mt: Malta
+  lv: Letonia
+  cz: Chequia
+  cy: Chipre
+  lu: Luxemburgo
+  hr: Croacia
+  us: Estados Unidos
+  pl: Polonia
+  ee: Estonia
+  nl: Países Bajos
+  fi: Finlandia
+  dk: Dinamarca
+  se: Suecia
+  it: Italia
+  fr: Francia
+  de: Alemania
+  es: España
   xx: Entorno de pruebas
   at: Austria
   be: Bélgica
@@ -21,20 +48,20 @@ page:
     separator: ' - '
     tagline: Laboratorio de simulación financiera
   navigation:
-    features: Prestaciones
-    howItWorks: Cómo usar
+    features: Funciones
+    howItWorks: Cómo funciona
     about: Autor
     blog: Blog
   hero:
     eyebrow: ¿Qué pasa si...
     title: Tu laboratorio de finanzas personales
-    description: Un entorno privado para explorar escenarios de vida, inversión y jubilación en distintos países, todo en tu navegador. Empieza gratis y desbloquea modelos fiscales de países reales cuando los necesites.
+    description: Un entorno de pruebas privado para explorar escenarios de vida, inversión y retiro en distintos países, todo en tu navegador. Empieza gratis y desbloquea modelos fiscales de países reales cuando los necesites.
     action: Empezar a planificar
-    imageAlt: Planifica tu vida y tu jubilación con FinSim
+    imageAlt: Planifica tu vida y tu retiro con FinSim
     prompts:
       - aumenta la inflación
-      - me jubilo antes
-      - me jubilo más tarde
+      - me retiro antes
+      - me retiro más tarde
       - nos mudamos a <country>
       - el mercado se desploma
       - aporto más al fondo de pensión
@@ -51,17 +78,17 @@ page:
       - contratamos una hipoteca mayor
       - mi pareja se retira antes
       - vivo hasta los 100 años
-      - maximizo las aportaciones al fondo de pensión
-      - el mercado queda plano durante 5 años
+      - aporto el máximo al fondo de pensión
+      - el mercado se mantiene estable durante 5 años
       - guardamos más efectivo
       - reducimos el gasto
       - tenemos un hijo
       - tenemos otro hijo
-      - suben los intereses hipotecarios
+      - suben las tasas de interés hipotecarias
       - alquilamos de forma permanente
-      - nos mudamos a una vivienda más pequeña durante la jubilación
+      - nos mudamos a una vivienda más pequeña durante el retiro
   features:
-    title: Prestaciones
+    title: Funciones principales
     scenario:
       title: Planificación de escenarios
       description: Modela tu futuro financiero con eventos de vida y condiciones económicas personalizables.
@@ -79,13 +106,13 @@ page:
       description: Comprende la probabilidad de éxito con simulaciones basadas en volatilidad.
     data:
       title: Análisis detallado de datos
-      description: Explora en detalle las cifras año por año. Analiza de dónde viene cada número.
+      description: Explora en detalle las cifras año por año. Pasa el cursor sobre cada cifra para ver de dónde proviene.
   howItWorks:
-    title: Cómo usarlo
+    title: Cómo funciona
     input:
       number: '1'
       title: Introduce tus datos financieros
-      description: Introduce tu situación financiera actual, tus objetivos y las tu estimación de las condiciones económicas futuras. Recibe ayuda detallada para cada campo. Todo permanece en tu navegador. Una guía interactiva te ayuda a empezar.
+      description: Introduce tu situación financiera actual, tus objetivos y las condiciones económicas previstas. Recibe ayuda detallada para cada campo. Todo permanece en tu navegador. La configuración guiada te ayuda a empezar.
     events:
       number: '2'
       title: Añade eventos de vida
@@ -103,7 +130,7 @@ page:
     developer: Soy desarrollador de software, con pasión por la educación financiera y una inquietud personal que necesitaba resolver.
     motivation: Cuando empecé mi camino como inversor, contraté a un asesor financiero que me dio buenos consejos y una visión de mi futuro financiero con buenos gráficos y datos. Pero el ingeniero que llevo dentro quería jugar con los números y ver cómo afectaban al resultado.
     historyBeforeLink: Primero creé una hoja de cálculo de Google y
-    historyLink: la compartí en reddit
+    historyLink: la compartí en Reddit
     historyAfterLink: ', pero cada vez que hacía un cambio obligaba a los usuarios a crear una copia nueva y volver a introducir sus datos. Así que la convertí en este sitio web.'
     access: Creo que todo el mundo debería tener acceso a herramientas que le ayuden a mejorar su comprensión financiera para mantener conversaciones más productivas con asesores profesionales.
     hope: Espero que esta herramienta te ayude tanto como me ayudó a mí.
@@ -112,5 +139,5 @@ page:
     action: Abrir simulador
   disclaimer:
     label: 'Solo con fines educativos:'
-    text: Esto no es una herramienta de presupuesto ni asesoramiento financiero, de inversión, fiscal o legal. No tomes decisiones importantes de vida basándote en esto. No sustituye a un buen asesor financiero.
+    text: Esto no es una herramienta de presupuesto ni asesoramiento financiero, de inversión, fiscal o legal. No tomes decisiones importantes en tu vida basándote en esto. No sustituye a un buen asesor financiero.
   footer: © 2026 FinSimLab

@@ -1,0 +1,9 @@
+{
+  "packId": "tax-hr",
+  "country": "hr",
+  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "algorithm": "AES-256-GCM",
+  "payload": "payload.enc",
+  "nonce": "hfghkjO_a8SL2ign",
+  "payloadSha256": "7add4a96ab3d3bd19110338bb8ce4b52cf400f9befdb700683f5b2aca318a312"
+}

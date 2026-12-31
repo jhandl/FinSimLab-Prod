@@ -1,0 +1,9 @@
+{
+  "packId": "tax-hu",
+  "country": "hu",
+  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "algorithm": "AES-256-GCM",
+  "payload": "payload.enc",
+  "nonce": "q8-4PmH80o43ZPSM",
+  "payloadSha256": "72f0c96f4c9260996ab86376082011c5ff93b0e0f35653be5e2e99f423d970c3"
+}

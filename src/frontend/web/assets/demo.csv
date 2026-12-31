@@ -7,8 +7,6 @@ InitialSavings,14000
 InitialPension,0
 RetirementAge,65
 EmergencyStash,20000
-PensionGrowth_xx,6%
-PensionVolatility_xx,12%
 MarriageYear,2025
 YoungestChildBorn,0
 OldestChildBorn,2027
@@ -18,6 +16,8 @@ InitialPensionP2,0
 simulation_mode,couple
 economy_mode,montecarlo
 Inflation_xx,3%
+PensionGrowth_xx,6%
+PensionVolatility_xx,12%
 Priority_cash,4
 Priority_pension,3
 Priority_indexFunds,1
@@ -32,19 +32,21 @@ LocalAssetGrowth_xx_shares,9%
 LocalAssetVolatility_xx_shares,22%
 InvestmentAllocation_xx_indexFunds,50%
 InvestmentAllocation_xx_shares,50%
+InvestmentAllocation_ie_shares,
+InvestmentAllocation_ie_indexFunds,
 StatePension_xx,1000
 StatePension_ie,0
 P2StatePension_xx,900
 P2StatePension_ie,0
-P1PensionContrib_xx,5
+P1PensionContrib_xx,5%
 P2PensionContrib_xx,8%
 PensionCapped_xx,Yes
 TaxCredit_personal_xx,1500
-MixConfig_xx_indexFunds_asset1,globalEquity
 MixConfig_xx_pensionP1_asset1,globalEquity
+MixConfig_xx_pensionP2_asset1,globalEquity
+MixConfig_xx_indexFunds_asset1,globalEquity
 MixConfig_xx_pensionP1_asset2,globalBonds
 MixConfig_xx_pensionP1_type,fixed
-MixConfig_xx_pensionP2_asset1,globalEquity
 MixConfig_xx_pensionP2_asset2,globalBonds
 MixConfig_xx_pensionP2_type,fixed
 MixConfig_xx_pensionP1_startAsset1Pct,50%
@@ -64,5 +66,5 @@ E,Life,32000,30,100,,
 E,Kid,6000,32,52,,
 R,Family House,40000,35,65,,
 M,Family House,18000,35,60,0.035,
-R,Downsize,265000,65,100,,
+R,Downsize,275000,65,100,,
 SM,Crash,,70,72,-0.25,

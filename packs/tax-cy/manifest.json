@@ -1,0 +1,9 @@
+{
+  "packId": "tax-cy",
+  "country": "cy",
+  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "algorithm": "AES-256-GCM",
+  "payload": "payload.enc",
+  "nonce": "XtpNsg5-PlhgAu13",
+  "payloadSha256": "1307368d765e730ac0943820fedbb247ea7b94bbac6754af62757b04395d5b04"
+}

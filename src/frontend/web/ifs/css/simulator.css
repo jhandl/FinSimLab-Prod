@@ -1,4 +1,4 @@
-/* cache-version: 20260720-tour-button-type5 */
+/* cache-version: 20261230-percent-align */
 @import '../../common.css';
 @import 'wizard.css';
 
@@ -2187,13 +2187,7 @@ th {
   font-weight: 500;
   text-align: right;
   padding-right: 0.25rem;
-}
-
-/* Only truncate dynamic investment rows (avoid affecting Inflation/Pension/etc). */
-.growth-rates-table tr[data-dynamic-investment-param="true"] td:first-child {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
 
 .growth-rates-table input,
@@ -2594,6 +2588,81 @@ th {
   font-size: 0.81rem;
   opacity: var(--show-percentage, 0);
   transition: opacity 0.2s;
+}
+
+#personalCircumstances .percent-selector {
+  --picker-width: 1.6rem;
+  position: relative;
+  display: grid;
+  font-size: 0.9rem;
+  color: FieldText;
+}
+
+#personalCircumstances .percent-selector :is(select, input, .percent-editor) {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  padding-block: 0;
+  padding-left: 0.7rem;
+}
+
+#personalCircumstances .percent-selector select {
+  appearance: none;
+  padding-right: var(--picker-width);
+}
+
+#personalCircumstances .percent-selector::after {
+  content: "";
+  position: absolute;
+  right: 0.35rem;
+  top: 50%;
+  width: 0.42rem;
+  height: 0.42rem;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+
+#personalCircumstances .percent-editor {
+  position: absolute;
+  inset: var(--input-field-border) var(--picker-width) var(--input-field-border) var(--input-field-border);
+  display: flex;
+  align-items: center;
+}
+
+/* Size the gap before the suffix with the actual digits, including any decimal separator. */
+#personalCircumstances .percent-editor::before {
+  content: attr(data-number);
+  visibility: hidden;
+  white-space: pre;
+  min-width: 0;
+}
+
+#personalCircumstances .percent-editor::after {
+  content: "%";
+  position: relative;
+  pointer-events: none;
+}
+
+#personalCircumstances .percent-selector .percent-editor input {
+  position: absolute;
+  inset: 0;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  padding-right: 1em;
+  border: 0;
+  box-shadow: none;
+}
+
+#personalCircumstances .percent-selector:focus-within select {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px var(--primary-100);
+}
+
+#personalCircumstances .percent-selector:has(input:enabled:invalid) select {
+  border-color: var(--error-color);
 }
 
 /* Pension contribution MAX affix button */
@@ -3106,6 +3175,10 @@ footer {
 
 #errorModal {
   z-index: 10100;
+}
+
+#errorModal .modal-footer {
+  flex-wrap: wrap;
 }
 
 .modal-content {

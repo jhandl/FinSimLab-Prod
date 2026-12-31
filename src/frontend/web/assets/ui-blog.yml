@@ -2,6 +2,7 @@ LanguageSelector: {}
 LanguageNames: {}
 site: {}
 blog:
+  manualPostLanguages: [en, es]
   index: {}
   posts:
     - id: origin-story

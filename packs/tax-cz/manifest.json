@@ -1,0 +1,9 @@
+{
+  "packId": "tax-cz",
+  "country": "cz",
+  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "algorithm": "AES-256-GCM",
+  "payload": "payload.enc",
+  "nonce": "czuqDsWO0k41GscT",
+  "payloadSha256": "0eef4b9614e01908b8390fd402f7a1d8d6d672cd78fe96d85a143ef07fe27af4"
+}

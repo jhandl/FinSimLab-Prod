@@ -4,6 +4,9 @@ LanguageSelector:
 LanguageNames:
   en: English
   es: Spanish
+  fr: French
+  de: German
+  it: Italian
 site:
   brand: FinSimLab
   tagline: Finance Simulation Lab
@@ -46,9 +49,6 @@ blog:
         And now that I got it to where I think it’s ready for prime time, my focus turns to marketing, which is definitely not my forte. I will not use AI in my communications with you, like this blog or answering to feedback. Genuine human contact is much more important to me than numbers. 
 
         Give it a try. I look forward to talking to you, hearing your feedback and helping you get value from this, my passion project.
-
-
-
     - id: tax-models-authoring
       title: How FinSimLab Authors Country Tax Models
       body: |

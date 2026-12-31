@@ -144,11 +144,7 @@
     },
     "taxAdvantaged": true,
     "helpText": {
-      "label": "Private Pension",
-      "contributionDescriptionP1": "How much of your age-dependent maximum you want to pay out of your gross salary into a private pension scheme.",
-      "contributionDescriptionP2": "How much of your partner's age-dependent maximum they want to pay out of their gross salary into their private pension scheme.",
-      "statePensionDescriptionP1": "Enter your expected monthly state pension amount.",
-      "statePensionDescriptionP2": "Enter your partner's expected monthly state pension amount."
+      "label": "Private Pension"
     },
     "definedBenefit": {
       "treatment": "privatePension"
@@ -197,18 +193,53 @@
       "Income Tax": "Impuesto sobre la renta",
       "The tax paid on taxable income.": "El impuesto pagado sobre los ingresos imponibles.",
       "Social Insurance": "Seguro social",
-      "The social insurance contribution paid on taxable income.": "La cotización al seguro social pagada sobre los ingresos imponibles.",
+      "The social insurance contribution paid on taxable income.": "El aporte al seguro social pagado sobre los ingresos imponibles.",
       "Capital Gains Tax": "Impuesto sobre ganancias de capital",
       "The tax paid on capital gains from investments.": "El impuesto pagado sobre las ganancias de capital de inversiones.",
       "Index Funds": "Fondos indexados",
       "Shares": "Acciones",
       "This is a wrapper for index funds (they hold many investments to spread the risk), with gains taxed at 20%.": "Este es un vehículo para fondos indexados (mantienen muchas inversiones para repartir el riesgo), con ganancias gravadas al 20%.",
-      "These are individual company shares, with gains taxed at 25% with a 1000 annual exemption and loss offset.": "Estas son acciones de empresas individuales, con ganancias gravadas al 25%, una exención anual de 1000 y compensación de pérdidas.",
-      "Private Pension": "Pensión privada",
-      "How much of your age-dependent maximum you want to pay out of your gross salary into a private pension scheme.": "Qué parte de tu máximo dependiente de la edad quieres aportar desde tu salario bruto a un plan de pensión privada.",
-      "How much of your partner's age-dependent maximum they want to pay out of their gross salary into their private pension scheme.": "Qué parte del máximo dependiente de la edad de tu pareja quiere aportar desde su salario bruto a su plan de pensión privada.",
-      "Enter your expected monthly state pension amount.": "Introduce el importe mensual esperado de tu pensión estatal.",
-      "Enter your partner's expected monthly state pension amount.": "Introduce el importe mensual esperado de la pensión estatal de tu pareja."
+      "These are individual company shares, with gains taxed at 25% with a 1000 annual exemption and loss offset.": "Son acciones de empresas concretas. Las ganancias se gravan al 25%, con una exención anual de 1000 y la posibilidad de compensar pérdidas.",
+      "Private Pension": "Pensión privada"
+    },
+    "fr": {
+      "Income Tax": "Impôt sur le revenu",
+      "The tax paid on taxable income.": "L’impôt payé sur les revenus imposables.",
+      "Social Insurance": "Assurance sociale",
+      "The social insurance contribution paid on taxable income.": "La cotisation d’assurance sociale versée sur les revenus imposables.",
+      "Capital Gains Tax": "Impôt sur les plus-values",
+      "The tax paid on capital gains from investments.": "L’impôt payé sur les plus-values réalisées sur les investissements.",
+      "Index Funds": "Fonds indiciels",
+      "Shares": "Actions",
+      "This is a wrapper for index funds (they hold many investments to spread the risk), with gains taxed at 20%.": "Cette enveloppe permet d’investir dans des fonds indiciels (ces fonds diversifient leurs investissements pour répartir les risques). Les plus-values sont imposées à 20 %.",
+      "These are individual company shares, with gains taxed at 25% with a 1000 annual exemption and loss offset.": "Il s’agit d’actions de sociétés prises individuellement. Les plus-values sont imposées à 25 %, avec une exonération annuelle de 1 000 et la possibilité de déduire les moins-values des plus-values.",
+      "Private Pension": "Pension de retraite privée"
+    },
+    "de": {
+      "Income Tax": "Einkommensteuer",
+      "The tax paid on taxable income.": "Die Steuer, die du auf dein zu versteuerndes Einkommen zahlst.",
+      "Social Insurance": "Sozialversicherung",
+      "The social insurance contribution paid on taxable income.": "Der Beitrag zur Sozialversicherung, den du auf dein zu versteuerndes Einkommen zahlst.",
+      "Capital Gains Tax": "Steuer auf Veräußerungsgewinne",
+      "The tax paid on capital gains from investments.": "Die Steuer, die du auf Gewinne aus dem Verkauf von Geldanlagen zahlst.",
+      "Index Funds": "Indexfonds",
+      "Shares": "Aktien",
+      "This is a wrapper for index funds (they hold many investments to spread the risk), with gains taxed at 20%.": "Über dieses Anlageprodukt investierst du in Indexfonds (sie verteilen das Risiko auf viele verschiedene Geldanlagen). Gewinne werden mit 20 % besteuert.",
+      "These are individual company shares, with gains taxed at 25% with a 1000 annual exemption and loss offset.": "Hier investierst du in Aktien einzelner Unternehmen. Gewinne werden mit 25 % besteuert. Es gilt ein jährlicher Freibetrag von 1.000. Verluste kannst du mit Gewinnen verrechnen.",
+      "Private Pension": "Private Rente"
+    },
+    "it": {
+      "Income Tax": "Imposta sul reddito",
+      "The tax paid on taxable income.": "L’imposta che paghi sul reddito imponibile.",
+      "Social Insurance": "Assicurazione sociale",
+      "The social insurance contribution paid on taxable income.": "Il contributo che versi per l’assicurazione sociale sul reddito imponibile.",
+      "Capital Gains Tax": "Imposta sulle plusvalenze",
+      "The tax paid on capital gains from investments.": "L’imposta che paghi sulle plusvalenze derivanti dagli investimenti.",
+      "Index Funds": "Fondi indicizzati",
+      "Shares": "Azioni",
+      "This is a wrapper for index funds (they hold many investments to spread the risk), with gains taxed at 20%.": "Questo prodotto ti permette di investire in fondi indicizzati (che distribuiscono il rischio tra molti investimenti). Le plusvalenze sono tassate al 20%.",
+      "These are individual company shares, with gains taxed at 25% with a 1000 annual exemption and loss offset.": "Si tratta di azioni di singole società. Le plusvalenze sono tassate al 25%, con un’esenzione annua di 1.000 e la possibilità di compensare le plusvalenze con le minusvalenze.",
+      "Private Pension": "Pensione privata"
     }
   }
 }

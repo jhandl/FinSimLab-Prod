@@ -1,0 +1,2499 @@
+LanguageSelector:
+  label: Sprache
+  auto: Auto
+  loadError: Die ausgewählte Sprache konnte nicht geladen werden. Deine aktuelle Sprache bleibt unverändert.
+LanguageNames:
+  en: Englisch
+  es: Spanisch
+  fr: Französisch
+  de: Deutsch
+  it: Italienisch
+CountryNames:
+  si: Slowenien
+  sk: Slowakei
+  lt: Litauen
+  hu: Ungarn
+  gr: Griechenland
+  br: Brasilien
+  ro: Rumänien
+  mt: Malta
+  lv: Lettland
+  cz: Tschechien
+  cy: Zypern
+  lu: Luxemburg
+  hr: Kroatien
+  us: Vereinigte Staaten
+  pl: Polen
+  ee: Estland
+  nl: Niederlande
+  fi: Finnland
+  dk: Dänemark
+  se: Schweden
+  it: Italien
+  fr: Frankreich
+  de: Deutschland
+  es: Spanien
+  xx: Testumgebung
+  at: Österreich
+  be: Belgien
+  bg: Bulgarien
+  ie: Irland
+  ch: Schweiz
+  pt: Portugal
+  ar: Argentinien
+AppShell:
+  localTaxTerms: Lokale Begriffe
+Simulator:
+  common:
+    'true': Ja
+    'false': Nein
+    max: Max
+    maxButton: MAX
+    maxContributionLabel: Höchstbeitrag leisten
+    inflation: Inflation
+    version: Version {version}
+    warningTitle: Warnung
+    information: Information
+  pageTitle: Finanzsimulator
+  accessibility:
+    toggleMobileMenu: Mobiles Menü ein- oder ausblenden
+    coffeeButton: Spendiere mir einen Kaffee
+  status:
+    ready: Bereit
+    running: Läuft …
+    successPrefix: 'Erfolgreich '
+    runs: '{runs} Simulationsläufe'
+  actions:
+    runSimulation: Simulation starten
+    save: Speichern
+    load: Laden
+    new: Neu
+    saveScenario: Szenario speichern
+    loadScenario: Szenario laden
+    newScenario: Neues Szenario
+    help: Hilfe
+    changeLog: Änderungsprotokoll
+    feedback: Feedback
+    countryPlans: Ländertarife
+    recoverLicense: Lizenz wiederherstellen
+    demo: Demo
+    addEvent: Ereignis hinzufügen
+    showAnyway: Trotzdem anzeigen
+    cancel: Abbrechen
+    apply: Übernehmen
+    ok: OK
+  options:
+    'Yes': Ja
+    'No': Nein
+    Match: Arbeitgeberanteil
+    'on': Ein
+    'off': Aus
+  shell:
+    tooltipsLabel: 'Tooltips:'
+    runSimulationShort: Starten
+    eventWizard: Ereignisassistent
+    introWindow: Einführung
+    presentValue: Wert in heutiger Kaufkraft
+    customFees: Individuelle Gebühren
+  sections:
+    startingPosition: Ausgangslage
+    personalCircumstances: Persönliche Verhältnisse
+    targets: Ziele
+    allocations: Anlageaufteilung
+    drawdownPriorities: Reihenfolge der Entnahmen
+    economy: Wirtschaft
+    events: Ereignisse
+    simulationData: Simulationsdaten
+  parameters:
+    currentCountry: Aktuelles Land
+    selectCountry: Land auswählen
+    theirCurrentAge: Aktuelles Alter (P2)
+    theirPensionFund: Vorsorgekapital (P2)
+    theirRetirementAge: Renteneintrittsalter (P2)
+    marriageYear: Heiratsjahr
+    oldestChildBirthYear: Geburtsjahr (ältestes Kind)
+    youngestChildBirthYear: Geburtsjahr (jüngstes Kind)
+    finalAge: Endalter
+    emergencyFund: Notfallreserve
+    labels:
+      startingAge:
+        neutral: Aktuelles Alter
+        your: Dein aktuelles Alter
+      initialPension:
+        neutral: Vorsorgekapital
+        your: Dein Vorsorgekapital
+      retirementAge:
+        neutral: Renteneintrittsalter
+        your: Dein Renteneintrittsalter
+      initialSavings:
+        neutral: Aktuelle Ersparnisse
+        your: Aktuelle Ersparnisse (gemeinsam)
+    ageTooltips:
+      bornIn: Geboren im Jahr {year}
+      retireIn: Renteneintritt im Jahr {year}
+      targetYear: Jahr {year}
+  allocations:
+    columns:
+      allocation: Anteil
+      holding: Bestand
+      fees: Gebühren
+    feeTooltip: 'Die jährliche Gebühr verringert das erwartete Wachstum. Standardwert: {default}.'
+    wrapperFeeLabel: Gebühr für {label}
+    mix:
+      optionLabel: Mix...
+      optionDescription: Lege einen festen Anlagemix oder einen Anlagemix mit Umschichtungsplan fest.
+      title: Anlagemix
+      fixed: Fest
+      glidePath: Umschichtungsplan
+      asset1: 'Vermögenswert 1:'
+      asset2: 'Vermögenswert 2:'
+      agePlaceholder: Alter
+  economy:
+    growthRate: Wachstumsrate
+    volatility: Volatilität
+    bondGrowthHint: Erwartete jährliche Anleiherendite
+    equityGrowthHint: Erwartetes jährliches Aktienwachstum
+    growthHint: Erwartetes jährliches Wachstum
+    inflation: Inflation
+    inflationCountry: Inflation ({country})
+  pensions:
+    pension: Private Rente
+    yourPension: Deine private Rente
+    theirPension: Private Rente von P2
+    yourWorkplace: '{scheme} (P1)'
+    theirWorkplace: '{scheme} (P2)'
+    contributionCapped: Rentenbeiträge begrenzt
+    statePension: Staatliche Rente ({period})
+    yourStatePension: Deine staatliche Rente ({period})
+    theirStatePension: Staatliche Rente (P2, {period})
+    periods:
+      weekly: wöchentlich
+      monthly: monatlich
+      annual: jährlich
+    guidance:
+      state:
+        primary: Gib den erwarteten Bruttobetrag deiner staatlichen Rente für den ausgewählten Zeitraum ({period}) ein.
+        partner: Gib den erwarteten Bruttobetrag der staatlichen Rente deines Partners oder deiner Partnerin für den ausgewählten Zeitraum ({period}) ein.
+      contribution:
+        primary: Gib an, wie viel Prozent deines Bruttogehalts du voraussichtlich in deine private Rente einzahlst.
+        partner: Gib an, wie viel Prozent des eigenen Bruttogehalts dein Partner oder deine Partnerin voraussichtlich in die private Rente einzahlt.
+        household: Gib für jede Person den Beitrag als Prozentsatz des eigenen Bruttogehalts ein.
+      banded: Der maximale Beitragssatz hängt vom Alter ab.
+      fixed: Der maximale Beitragssatz beträgt {rate}.
+      max: Wähle „Max“, um den jeweils geltenden maximalen Beitragssatz anzuwenden.
+      annualCap: Wenn die Beitragsbegrenzung aktiviert ist, wendet das Modell den Beitragssatz auf den Jahresverdienst bis zu einem Betrag von {amount} an.
+    capOptions:
+      'Yes': Die Beiträge sind auf den festgelegten jährlichen Höchstbetrag begrenzt.
+      'No': Die Beiträge sind nicht auf den festgelegten jährlichen Höchstbetrag begrenzt.
+      Match: Übernimm die Einstellung zur Begrenzung der Rentenbeiträge aus dem verknüpften Beitrag.
+  tables:
+    exportDescription: Datentabelle als CSV exportieren
+    rendering: Tabelle wird dargestellt
+    mobileMessage: 📊 Die detaillierte Datentabelle ist auf breiteren Bildschirmen verfügbar.
+    withdrawalRateTooltip: Prozentualer Anteil deines liquiden Vermögens ({assets} + Rente), den du entnimmst, um deine Ausgaben zu decken.
+    groups:
+      grossIncome: Bruttoeinkommen
+      deductions: Abzüge
+      netCashflow: Netto-Cashflow
+      assets: Vermögenswerte
+    columns:
+      age: Alter
+      ageTooltip: Dein Alter in diesem Simulationsjahr
+      year: Jahr
+      yearTooltip: Kalenderjahr der Simulation
+      grossIncome: Bruttoeinkommen
+      grossIncomeTooltip: Spalten für das Bruttoeinkommen (dynamisch)
+      pensionContribution: Rentenbeitr.
+      pensionContributionTooltip: Beiträge zur privaten Rente (ohne Arbeitgeberzuschuss)
+      inflows: Zuflüsse
+      inflowsTooltip: Geldzuflüsse nach Abzug von Steuern und Rentenbeiträgen
+      outflows: Abflüsse
+      outflowsTooltip: Gesamte jährliche Ausgaben
+      realEstate: Immobilien
+      realEstateTooltip: Gesamtwert deiner Immobilien
+      withdrawalRate: "Entnahme\_%"
+      withdrawalRateTooltip: Prozentsatz des liquiden Vermögens, den du zur Deckung deiner Ausgaben entnimmst
+      netWorth: Nettovermögen
+      netWorthTooltip: Dein gesamtes Nettovermögen (Summe aller Vermögenswerte)
+  graphs:
+    graph: Diagramm
+    cashflow: Cashflow
+    assets: Vermögenswerte
+  visualizations:
+    settings: Darstellung
+    default: Standard
+    colorScheme: Farbschema
+  tooltips:
+    simModeSingle: Einzelmodus
+    simModeCouple: Simulation für Paare
+    ageYearModeAge: Alter als Zeitangabe verwenden
+    ageYearModeYear: Kalenderjahr als Zeitangabe verwenden
+    economyModeDeterministic: Lineares Wachstum (ohne Volatilität)
+    economyModeMonteCarlo: Volatilitätsmodus (Monte Carlo)
+    eventWizardToggle: Schalte den Ereignisassistenten zum Erstellen von Ereignissen ein oder aus.
+    introWindowToggle: Wähle, ob das Einführungsfenster bei jedem Start oder nur über die Schaltfläche „Hilfe“ angezeigt wird.
+    presentValueCurrency: Alle Werte in {currency} in heutiger Kaufkraft anzeigen (inflationsbereinigt)
+  navigation:
+    unsavedTitle: Ungespeicherte Änderungen
+    unsavedMessage: Du hast ungespeicherte Änderungen. Möchtest du die Seite wirklich verlassen und diese Änderungen verlieren?
+  checkout:
+    canceled: Der Bezahlvorgang wurde abgebrochen.
+  welcome:
+    title: Willkommen in deinem persönlichen Finanzlabor
+    close: Schließen
+    loadingTitle: Willkommen
+    loadingDescription: Willkommensinformationen werden geladen …
+    renderErrors:
+      missingContent: Der Inhalt ist nicht verfügbar.
+      failed: Inhalte vom Typ „{type}“ konnten nicht angezeigt werden.
+      workflow: Die Inhalte des Arbeitsablaufs sind nicht verfügbar.
+      bullets: Die Inhalte der Aufzählung sind nicht verfügbar.
+      list: Die Listeninhalte sind nicht verfügbar.
+      accordion: Die Inhalte der aufklappbaren Abschnitte sind nicht verfügbar.
+      tutorials: Die Inhalte der Anleitung sind nicht verfügbar.
+      text: Der Textinhalt ist nicht verfügbar.
+  errors:
+    applicationTitle: Anwendungsfehler
+    applicationMessage: Die Anwendungskonfiguration konnte nicht initialisiert werden. Bitte versuche es später erneut.
+    errorTitle: Fehler
+    countryAccess: Der Länderzugang ist vorübergehend nicht verfügbar. Bitte versuche es erneut.
+  titles:
+    countries: Länder
+  validation:
+    validAges: Bitte gib gültige Altersangaben ein
+    endBeforeStart: Das Endalter darf nicht unter dem Anfangsalter liegen
+    required: „{field}“ ist ein Pflichtfeld
+    validNumber: Bitte gib eine gültige Zahl ein
+    minimum: '{field} darf nicht kleiner als {value}{unit} sein'
+    maximum: '{field} darf nicht größer als {value}{unit} sein'
+  wizard:
+    actions:
+      back: Zurück
+      next: Weiter
+      create: Ereignis erstellen
+      cancel: Abbrechen
+    validation:
+      required: Dieses Feld ist erforderlich
+      validAmount: Bitte gib einen gültigen Betrag ein
+      validPercentage: Bitte gib einen gültigen Prozentsatz ein
+      validAge: Bitte gib ein gültiges Alter ein
+      validNumber: Bitte gib eine gültige Zahl ein
+      positive: Der Wert muss positiv sein
+      comparison: Der Wert muss {comparator} {field} sein
+      comparators:
+        lt: kleiner als
+        lte: kleiner oder gleich
+        gt: größer als
+        gte: größer oder gleich
+    progress: Schritt {current} von {total}
+  notifications:
+    simulationFailed: Die Simulation ist fehlgeschlagen. Technische Details findest du in der Browserkonsole.
+    errorStatus: Fehler
+    changeLog:
+      title: Änderungsprotokoll
+      seen: Gesehen
+      new: Neu
+    errorTitle: Fehler
+    warningTitle: Warnung
+    noChanges: Bisher wurden keine Änderungen erfasst.
+    changeLogTitle: Änderungsprotokoll
+    version: ' (v{version})'
+    countryTaxUpdated: 'Steuermodell für {country} aktualisiert{version}: {message}'
+  currencyControls:
+    local: Lokal
+    label: 'Währung '
+  visualizationPresets:
+    default:
+      name: Schlicht
+      description: Keine farbliche Hervorhebung.
+    cashflow:
+      name: Cashflow
+      description: |
+        ### Stabilität des Cashflows
+
+        Zeigt die Cashflow-Engpässe in deinem Plan.
+
+        - **Grün**: Das Einkommen deckt die Ausgaben, ohne dass Vermögenswerte verkauft werden müssen.
+        - **Rot**: Vermögenswerte müssen verkauft werden, um die Ausgaben zu decken.
+        - **Farbintensität**: Höhe des Überschusses oder Defizits.
+    failure:
+      name: Scheitern
+      description: |
+        ### Misserfolgsquote
+
+        Zeigt, wann dein Plan am ehesten scheitert.
+
+        - **Grün**: Dir geht in diesem Jahr wahrscheinlich nicht das Geld aus.
+        - **Rot**: Die Wahrscheinlichkeit, dass dir in diesem Jahr das Geld ausgeht, ist höher.
+    survival:
+      name: Fortbestand
+      description: |
+        ### Erfolgsquote
+
+        Zeigt für jedes Jahr, wie wahrscheinlich dein Plan bis dahin erfolgreich bleibt.
+
+        - **Grün**: Dein Plan hat bis zu diesem Jahr mit höherer Wahrscheinlichkeit Bestand.
+        - **Rot**: Dein Plan ist bis zu diesem Jahr mit höherer Wahrscheinlichkeit bereits gescheitert.
+  charts:
+    datasets:
+      inflows: Zuflüsse
+      outflows: Abflüsse
+      salaries: Gehälter
+      rental: Mieteinnahmen
+      rsus: RSUs
+      privatePension: Priv. Rente
+      statePension: Staatl. Rente
+      definedBenefit: Leistungszusage
+      taxFree: Steuerfrei
+      cash: Barmittel
+      realEstate: Immobilien
+      pension: Rente
+    relocated: 'Umzug: {fromCountry} → {toCountry}'
+  dynamicTable:
+    investmentIncomeTooltip: Einkommen aus {label}
+    investmentCapitalTooltip: Gesamtwert deiner Geldanlagen in der Kategorie „{label}“
+    columns:
+      incomeSalaries:
+        label: Gehälter
+        tooltip: Gesamtes in diesem Jahr erhaltenes Gehalt
+      incomeRentals:
+        label: Mieteinnahmen
+        tooltip: Mieteinnahmen aus Immobilien
+      incomeRsus:
+        label: RSUs
+        tooltip: Einkommen aus dem Vesting von Restricted Stock Units (RSUs)
+      incomePrivatePension:
+        label: Priv. Rente
+        tooltip: Entnahmen aus dem privaten Vorsorgekapital
+      incomeStatePension:
+        label: Staatl. Rente
+        tooltip: Erhaltene Zahlungen aus der staatlichen Rente
+      incomeDefinedBenefit:
+        label: DBI
+        tooltip: Einkommen aus einer leistungsorientierten Rente
+      incomeTaxFree:
+        label: Steuerfrei
+        tooltip: Steuerfreies Einkommen
+      incomeCash:
+        label: Barmittel
+        tooltip: Entnahmen aus liquiden Ersparnissen
+      pensionFund:
+        label: Rente
+        tooltip: Gesamtwert des privaten Vorsorgekapitals
+      cash:
+        label: Barmittel
+        tooltip: Gesamtbetrag der liquiden Ersparnisse
+      realEstate:
+        label: Immobilien
+        tooltip: Gesamtwert deiner Immobilien
+  feedback:
+    title: Feedback
+    messagePlaceholder: Was würde FinSimLab für dich nützlicher machen?
+    messageLabel: Nachricht
+    emailPlaceholder: Gib deine E-Mail-Adresse ein, wenn du eine Antwort möchtest
+    emailLabel: E-Mail für die Antwort (optional)
+    success: Danke. Wir haben dein Feedback erhalten.
+    actions:
+      close: Schließen
+      cancel: Abbrechen
+      submit: Senden
+      submitting: Wird gesendet …
+      ok: OK
+    errors:
+      messageRequired: Gib eine Nachricht ein.
+      submitFailed: Dein Feedback wurde nicht gesendet.
+    verification:
+      success:
+        title: E-Mail-Adresse bestätigt
+        message: Wir können dir jetzt an die angegebene E-Mail-Adresse antworten.
+      failure:
+        title: Bestätigung der E-Mail-Adresse fehlgeschlagen
+        message: Der Bestätigungslink für dein Feedback ist ungültig, abgelaufen oder wurde bereits verwendet.
+  events:
+    invalidEvent: Ungültige Ereignisdaten
+    tableView: Tabellenansicht
+    accordionView: Akkordeonansicht
+    age: Alter
+    year: Jahr
+    selectCountry: Land auswählen
+    selectMortgage: Hypothekendarlehen auswählen
+    selectProperty: Immobilie auswählen
+    emptyState: Noch keine Ereignisse. Füge Ereignisse mit dem Assistenten oder über die Schaltfläche „Ereignis hinzufügen“ hinzu.
+    noDetails: Keine Details
+    inflationPlaceholder: Inflation
+    relocationUnavailableTitle: Umzug ins Ausland nicht verfügbar
+    relocationUnavailableMessage: Ein Umzug ins Ausland ist nicht verfügbar, solange „Testumgebung“ als aktuelles Land ausgewählt ist.
+    sandboxDestination: „Testumgebung“ kann nicht als Zielland für einen Umzug ins Ausland verwendet werden.
+    relocationImpact: Auswirkungen des Umzugs ins Ausland
+    headers:
+      type: Ereignistyp
+      eventType: Ereignistyp
+      name: Name
+      amount: Betrag
+      rate: Satz
+      match: AG-Anteil
+      year: Jahr
+      period: Zeitraum
+      age: Alter
+      fromAge: Ab Alter
+      toAge: Bis Alter
+      fromYear: Ab Jahr
+      toYear: Bis Jahr
+    economicComparison:
+      title: Wirtschaftlicher Kontext
+      metric: Kennzahl
+      from: Von
+      to: Nach
+      currency: Währung
+      inflation: Inflation (%)
+      fxRate: FX-Kurs
+      pppRate: PPP-Kreuzkurs
+      costOfLiving: Lebenshaltungskosten (PPP/FX)
+      unavailable: Nicht verfügbar
+      conversionsFor: 'Umrechnungen für {amount} {currency}:'
+    splitTooltip:
+      latest: aktuell
+      summary: |-
+        {amount} entsprechen in {currency} {fxAmount} (Stand: {date}).
+        Kaufkraftbereinigt sind es ≈ {pppAmount}.
+    actions:
+      add: Ereignis hinzufügen
+      expand: Ausklappen
+      collapse: Einklappen
+      delete: Löschen
+      launchWizard: Ereignisassistent starten
+    view:
+      tableTooltip: Die Tabellenansicht ist ideal für größere Bildschirme und wenn du dich mit diesen Ereignissen bereits auskennst.
+      cardsTooltip: Die Kartenansicht eignet sich am besten für kleinere Bildschirme und für den Einstieg.
+    yearMode:
+      currentAgeTitle: Aktuelles Alter erforderlich
+      currentAgeMessage: Bitte gib dein aktuelles Alter ein, um in den Jahresmodus zu wechseln.
+      currentAgeRequired: Das aktuelle Alter ist erforderlich
+    eventTypes:
+      salary:
+        - code: SI
+          singleLabel: Gehalt
+          jointLabel: Dein Gehalt
+        - code: SInp
+          singleLabel: Gehalt (ohne private Rente)
+          jointLabel: Dein Gehalt (ohne private Rente)
+        - code: SI2
+          jointLabel: Gehalt von Person 2
+        - code: SI2np
+          jointLabel: Gehalt von P2 (ohne private Rente)
+      labels:
+        NOP: Keine Aktion
+        UI: RSU-Einkommen
+        yourRsus: Deine RSUs
+        partnerRsus: RSUs von Person 2
+        RI: Mieteinnahmen
+        DBI: Leistungsorientierte Rente
+        FI: Steuerfreies Einkommen
+        E: Ausgabe
+        R: Immobilien
+        M: Hypothekendarlehen
+        MO: Sondertilgung
+        MP: Vollständige Tilgung
+        MR: Umkehrhypothek
+        SM: Aktienmarkt
+        MV: Umzug ins Ausland
+      relocationDescription: In ein anderes Land umziehen
+    picker:
+      title: Ereignistyp auswählen
+      subtitle: 'Wähle den Ereignistyp aus, den du erstellen möchtest:'
+      property: Immobilie
+      propertyTitle: Immobilienereignisse
+      propertySubtitle: 'Wähle das Immobilienereignis aus, das du erstellen möchtest:'
+      back: Zurück
+      cancel: Abbrechen
+    validation:
+      validAmount: Bitte gib einen gültigen Betrag ein
+      validAge: Bitte gib ein gültiges Alter ein
+      validPercentage: Bitte gib einen gültigen Prozentsatz ein
+    period:
+      from: ab {unit} {value}
+      at: '{unit} {value}'
+      range: '{unit} {from}–{to}'
+      units:
+        age: Alter
+        year: Jahr
+      pluralUnits:
+        age: Alter
+        year: Jahre
+  eventsWizard:
+    sandboxDestination: Die Testumgebung kann nicht als Ziel für einen Umzug ins Ausland verwendet werden.
+    summaryUnavailable: Hier werden die Ereignisdetails angezeigt.
+    unnamedEvent: Unbenanntes Ereignis
+    fields:
+      destinationCountry: Zielland
+      eventName: Ereignisname
+      relocationCost: Umzugskosten (0, wenn keine anfallen)
+      amount: Betrag
+      startAge: Anfangsalter/-jahr
+    validation:
+      relocationCost: Bitte gib einen gültigen Betrag für die Umzugskosten ein (0 eingeben, wenn keine anfallen).
+      amount: Bitte gib einen gültigen Betrag ein
+      startAge: Bitte gib ein gültiges Anfangsalter oder Anfangsjahr ein
+      endAge: Bitte gib ein gültiges Endalter oder Endjahr ein
+      rate: Bitte gib einen gültigen Satz ein
+      marketGrowth: Ein Wert für das Marktwachstum ist erforderlich
+      match: Bitte gib einen gültigen Prozentsatz für den Arbeitgeberzuschuss ein
+      definedBenefitUnsupported: Im Ansässigkeitsstaat werden für das gewählte Anfangsalter keine Einkünfte aus leistungsorientierten Renten unterstützt.
+    mortgage:
+      termYears: Laufzeit (Jahre)
+      interestRate: Zinssatz (%)
+      propertyValue: 'Immobilienwert:'
+      downPayment: 'Anzahlung:'
+      loanAmount: 'Darlehensbetrag:'
+      monthlyPayment: 'Monatliche Rate:'
+      annualPayment: 'Jährliche Rate:'
+    summary:
+      frequencies:
+        oneoff: einmalig
+        weekly: wöchentlich
+        monthly: monatlich
+        yearly: jährlich
+      inflationGrowth:
+        property: ', mit einer Wertsteigerung entsprechend der Inflationsrate'
+        other: ', mit einem Wachstum entsprechend der Inflationsrate'
+      annualGrowth:
+        propertyUp: ", mit einer jährlichen Wertsteigerung von {rate}\_%"
+        propertyDown: ", mit einem jährlichen Wertverlust von {rate}\_%"
+        otherUp: ", mit einem jährlichen Wachstum von {rate}\_%"
+        otherDown: ", mit einem jährlichen Rückgang von {rate}\_%"
+      employerMatch: ", der Arbeitgeber ergänzt deinen Beitrag bis zu {match}\_% in gleicher Höhe"
+      period:
+        from: ab {unit} {from}
+        at: '{unit} {from}'
+        range: von {unit} {from} bis {unit} {to}
+        units:
+          age: Alter
+          year: Jahr
+      labels:
+        startAge: '{prefix} Alter'
+        startYear: '{prefix} Jahr'
+        prefixes:
+          from: Von
+          to: Bis
+  dataTable:
+    defaultScenarioName: Szenario
+    exportFilename: '{scenario}_Simulationsdaten.csv'
+    csvDescription: CSV-Dateien
+    noData: Keine Daten zum Exportieren vorhanden. Führe zuerst eine Simulation durch.
+    exportFailed: Die Datentabelle konnte nicht exportiert werden.
+    errorTitle: Fehler
+  files:
+    defaultScenarioName: Mein Szenario
+    demoScenarioName: Demo
+    autosaveName: Autospeicherung
+    savePrompt: 'Szenario speichern unter (Dateiname):'
+    shareText: FinSimLab-Szenario
+    csvDescription: CSV-Dateien
+    ready: Bereit
+    confirmLoad:
+      title: Laden bestätigen
+      message: Beim Laden eines neuen Szenarios werden alle nicht gespeicherten Änderungen überschrieben. Möchtest du wirklich fortfahren?
+    iosSave:
+      title: Szenario speichern
+      instructions: Wähle einen Dateinamen und tippe dann auf „Speichern“.
+    actions:
+      close: Schließen
+      cancel: Abbrechen
+      save: Speichern
+    errors:
+      title: Fehler
+      save: Das Szenario konnte nicht gespeichert werden.
+      load: 'Fehler beim Laden der Datei: Prüfe, ob die Datei eine gültige gespeicherte Simulation enthält.'
+      demo: Fehler beim Laden des Demoszenarios „{name}“. Weitere Informationen findest du in der Browserkonsole.
+    access:
+      expired: Dein bisheriges Paket für den Länderzugang ist abgelaufen. Verlängere deinen Länderzugang, um dieses Szenario zu laden.
+      expiredTitle: Länderzugang abgelaufen
+      requiredTitle: Ländertarif erforderlich
+      lockedCountries: 'Dieses Szenario erfordert Länder, die nicht freigeschaltet sind: {countries}.'
+    relocation:
+      unresolvedEvent: Dieses Ereignis ist als ungeklärt markiert. Kläre vor dem Simulationslauf die Warnungen zu den Auswirkungen des Umzugs ins Ausland.
+      missingStartCountry: Dieses Szenario enthält einen Umzug ins Ausland, aber StartCountry ist nicht definiert.
+      sandboxStart: Bei Szenarien mit einem Umzug ins Ausland kannst du die Testumgebung nicht als Ausgangsland verwenden.
+      sandboxDestination: Die Testumgebung kann nicht als Zielland für einen Umzug ins Ausland verwendet werden.
+      unlockTwo: Dieses Szenario enthält einen Umzug ins Ausland. Schalte mindestens zwei Länder frei, um Szenarien mit einem Umzug ins Ausland zu laden.
+  relocation:
+    reviewTitle: Ereignisse prüfen
+    reviewMessage: Klicke bei den betroffenen Ereignissen auf die Warnsymbole (⚠️), um die Probleme zu beheben.
+    ageChanged: Das Alter beim Umzug ins Ausland hat sich von {fromAge} auf {toAge} geändert.
+    ageChangedUpdate: Das Alter beim Umzug ins Ausland hat sich von {fromAge} auf {toAge} geändert. Möchtest du die Ereignisse aktualisieren?
+    orphanSplit: Der Zeitpunkt dieser Aufteilung stimmt mit keinem Umzug ins Ausland mehr überein.
+    orphanRental: Diese Mieteinnahmen wurden für einen Umzug ins Ausland angelegt, der nicht mehr existiert.
+    orphanSalePlan: Dieser Plan für den Verkauf oder die vollständige Tilgung war mit einem Umzug ins Ausland verknüpft, der nicht mehr existiert.
+    orphanSaleTiming: Dieser Verkaufszeitpunkt war mit einem Umzug ins Ausland verknüpft, der nicht mehr existiert.
+    part2Suggestion: 'Der Betrag für Teil 1 hat sich geändert. Vorgeschlagener Wert für Teil 2: {value}.'
+    suggestionDrifted: Du hast dich beim letzten Mal dafür entschieden, den ursprünglichen Wert für Teil 2 beizubehalten. Inzwischen weicht der vorgeschlagene Wert noch stärker davon ab.
+    suggestionFormulaChanged: Der vorgeschlagene Wert für Teil 2 hat sich geändert, weil die Formel für den Vorschlag geändert wurde.
+    suggestionEconomicDataChanged: Der vorgeschlagene Wert für Teil 2 hat sich aufgrund aktualisierter Wirtschaftsdaten geändert.
+    pensionConflict: Dieses Gehalt ist {destinationCountry} zugeordnet. Dort gibt es kein privates Rentensystem.
+    dbiConflictWithOrigin: Dieses Einkommen aus einer leistungsorientierten Rentenzusage ist {destinationCountry} zugeordnet. Dort wird DBI nicht unterstützt. Es kann nur fortgeführt werden, wenn es mit dem unmittelbaren Herkunftsland ({originCountry}) verknüpft ist und dieses Land DBI unterstützt.
+    dbiConflict: Dieses Einkommen aus einer leistungsorientierten Rentenzusage ist {destinationCountry} zugeordnet. Dort wird DBI nicht unterstützt.
+    boundaryQuestion: Was soll mit dem Ereignis „{noun}“ nach deinem Umzug nach {destinationCountry} geschehen?
+    jurisdictionChange: Das Ereignis „{noun}“ wurde von {originCountry} nach {destinationCountry} verschoben. {originCurrency} beibehalten oder zu {destinationCurrency} wechseln?
+    nonPensionableSalary: Sollen nach dem Umzug nach {destinationCountry} aus diesem Gehalt keine Beiträge mehr zur privaten Rente gezahlt werden?
+    propertyRelevant: Ist der Eintrag „{noun}“ in {country} noch relevant?
+    eventRelevant: Ist das Ereignis „{noun}“ nach deinem Umzug nach {destinationCountry} noch relevant?
+    impactDetected: Für dieses Ereignis wurden Auswirkungen des Umzugs ins Ausland erkannt.
+    nouns:
+      expense: Ausgabe
+      property: Immobilie
+      mortgage: Hypothekendarlehen
+      income: Einkommen
+  relocationAssistant:
+    beforeMove: Vor dem Umzug
+    afterMove: Nach dem Umzug
+    inCountry: In {country}
+    destinationCountry: Zielland
+    firstHalfAmount: der Betrag für die erste Hälfte
+    impactDetected: Für dieses Ereignis wurden Auswirkungen des Umzugs ins Ausland erkannt.
+    resolutionActionsLabel: Optionen zur Lösung
+    conversion:
+      latest: aktuell
+      detailsTitle: 'Details zur Umrechnung:'
+      fxSeries: '• FX verwendet die Wechselkurse des jeweiligen Jahres (Stufenfunktion). Fehlen die Daten für ein Jahr, dient der FX-Basiskurs als Ersatzwert (Datenstand: {date}).'
+      fxBase: '• FX verwendet den Basiskurs (Datenstand: {date}), weil keine Zeitreihe mit Jahreswerten verfügbar ist.'
+      pppSeries: • PPP verwendet die Werte des jeweiligen Jahres, sofern verfügbar. Andernfalls wird der PPP-Basiswert anhand der CPI-Differenzen fortgeschrieben.
+      pppBase: • PPP verwendet den um die CPI-Differenzen bereinigten Basiswert.
+      projection: • Für Hochrechnungen über den verfügbaren Datenzeitraum hinaus wird ein gewichteter Durchschnitt über {years} Jahre verwendet.
+      summary: |-
+        {amount} in {currency} entsprechen {fxAmount} (Datenstand: {date}).
+        Kaufkraftbereinigt sind es ≈ {pppAmount}.
+    actions:
+      keepProperty:
+        label: Immobilie behalten
+        tooltip: Behalte diese Immobilie nach dem Umzug ins Ausland.
+      rentOut:
+        label: Vermieten
+        tooltip: 'Behalte die Immobilie und vermiete sie ab dem Umzug ins Ausland. Geschätzte Mieteinnahmen: {amount} {currency}.'
+      sellProperty:
+        label: Immobilie verkaufen
+        tooltip: Verkaufe die Immobilie beim Umzug ins Ausland.
+      keepDebt:
+        label: Schulden beibehalten
+        tooltip: Zahle die Hypothekenraten weiterhin in {currency}. Damit bist du Wechselkursschwankungen ausgesetzt.
+      payOff:
+        label: Vollständig tilgen
+        tooltip: Tilge die Restschuld des Hypothekendarlehens zum Zeitpunkt des Umzugs ins Ausland vollständig.
+      splitEvent:
+        label: Ereignis aufteilen
+        tooltip: Teilt dieses Ereignis zum Zeitpunkt des Umzugs auf. Der zweite Teil beginnt mit einem PPP-bereinigten Wert von {amount} {currency}.
+      cutShort:
+        label: Vorzeitig beenden
+        tooltip: Beende dieses Ereignis vor dem Umzug ins Ausland.
+      keepEvent:
+        label: Beibehalten
+        tooltip: Lass dieses Ereignis nach dem Umzug ins Ausland unverändert weiterlaufen (mit dem aktuellen Wert von {amount} {currency}).
+      convertSalary:
+        label: In „Gehalt (ohne private Rente)“ umwandeln
+        tooltip: Für dieses Gehalt entfallen die Beiträge zur privaten Rente. Eine automatische Anmeldung kann weiterhin gelten.
+      removeEvent:
+        label: Entfernen
+        tooltip: Lösche dieses Ereignis.
+      linkOrigin:
+        label: Mit Herkunftsland verknüpfen
+        tooltip: Verknüpft dieses Einkommen aus einer leistungsorientierten Rentenzusage mit {country}, damit es als DBI aus dem Herkunftsland weiterlaufen kann.
+      keepRenting:
+        label: Weiter vermieten
+        tooltip: Behalte dieses Ereignis für Mieteinnahmen unverändert bei.
+      removeRental:
+        label: Entfernen
+        tooltip: Lösche dieses Ereignis für Mieteinnahmen.
+      keepReviewed:
+        label: Beibehalten
+        tooltip: Ignoriere diese Auswirkung und behalte das Ereignis unverändert bei.
+      changePropertyCountry:
+        label: Auf {country} ändern
+        tooltip: Legt {country} als zuständiges Land fest und passt den Wert anhand der durchschnittlichen Quadratmeterpreise für Wohnimmobilien auf {amount} {currency} an.
+      changePropertyCountryNoData:
+        label: Auf {country} ändern
+        tooltip: Legt {country} als zuständiges Land fest. Der Betrag bleibt unverändert, weil keine Preisdaten für Wohnimmobilien verfügbar sind.
+      linkIncome:
+        label: Mit {country} verknüpfen
+        tooltip: Verknüpft diese Einkommensquelle für die Besteuerung im Quellenstaat mit {country}. Der Betrag bleibt unverändert.
+      applySuggested:
+        label: Vorschlag übernehmen
+        tooltip: Passt den Betrag auf {amount} ({currency}) an, damit er die Kaufkraft in {country} widerspiegelt.
+      keepCurrentValue:
+        label: Beibehalten
+        tooltip: Behält den aktuellen Wert ({amount}) in {currency} bei. Es erfolgt keine Umrechnung.
+      keepCurrency:
+        label: '{currency} beibehalten'
+        tooltip: Behält {currency} als Währung für dieses mit {country} verknüpfte Ereignis bei.
+      joinPrevious:
+        label: Mit vorherigem Abschnitt verbinden
+        tooltip: Führt diesen Abschnitt wieder mit dem vorherigen zusammen. Die späteren Abschnitte bleiben verknüpft.
+      changeCurrency:
+        label: Auf {currency} ändern
+        tooltip: Ändert die Währung auf {currency} und verknüpft das Ereignis mit {country}.
+      updateSplitFormula:
+        label: Wert aktualisieren
+        tooltip: Aktualisiert den Wert für Teil 2 anhand der neuesten Formel für den Aufteilungsvorschlag auf {amount} {currency}.
+      updateSplitPpp:
+        label: Wert aktualisieren
+        tooltip: Aktualisiert den Wert für Teil 2 anhand der aktuellen PPP-Daten auf {amount} {currency}.
+      leaveSplitValue:
+        label: Unverändert lassen
+        tooltip: Behalte den aktuellen Wert für Teil 2 bei.
+      adaptSplitAge:
+        label: Alter bei der Aufteilung anpassen
+        tooltip: Passt die Aufteilung so an, dass Teil 1 im Alter von {part1Age} endet und Teil 2 im Alter von {part2Age} beginnt.
+      leaveSplitAge:
+        label: Unverändert lassen
+        tooltip: Behalte die aktuellen Altersangaben für beide Teile bei. Die Teile bleiben verknüpft und die Aufteilung wird als geprüft markiert.
+      adaptSaleAge:
+        label: Alter beim Verkauf anpassen
+        tooltip: Setzt das Endalter auf {age}, sodass der Verkauf mit dem Umzug ins Ausland zusammenfällt.
+      leaveSaleAge:
+        label: Unverändert lassen
+        tooltip: Behalte den bisherigen Verkaufszeitpunkt bei und markiere diese Auswirkung als geprüft.
+      keepSaleTiming:
+        label: Zeitpunkt beibehalten
+        tooltip: Behalte den bisherigen Zeitpunkt bei und löse die Verknüpfung zwischen diesem Immobilienvorgang und dem gelöschten Umzug ins Ausland.
+      restoreMortgage:
+        label: Tilgungsplan wiederherstellen
+        tooltip: Stellt den ursprünglichen Zeitplan für das Hypothekendarlehen wieder her und entfernt nach Möglichkeit die mit dem Umzug ins Ausland verknüpften Zeilen für die vollständige Tilgung.
+      joinHalves:
+        label: Hälften zusammenfügen
+        tooltip: Stellt ein einzelnes Ereignis für das Alter von {fromAge} bis {toAge} mit dem Betrag {amount} wieder her.
+WelcomeTabs:
+  - id: start
+    title: Hier starten
+    content:
+      intro: Sieh dir an, wie sich deine Finanzen im Laufe deines Lebens entwickeln könnten.
+      contextPrefix: ' – mit '
+      contextSuffix: .
+      quick:
+        title: Schnelleinrichtung
+        subtitle: Erstelle einen groben Plan, um ein Gefühl dafür zu bekommen, wie alles funktioniert.
+        badge: Etwa 5 min
+      full:
+        title: Vollständige Einrichtung
+        subtitle: Erstelle einen detaillierten Plan mit Anleitung bei jedem Schritt.
+        badge: Etwa 15 min
+      tours:
+        label: Schau dich erst einmal um.
+        items:
+          - id: quick-tour
+            title: Kurzrundgang
+            subtitle: Die wichtigsten Bereiche · 2 min
+          - id: full-tour
+            title: Vollständiger Rundgang
+            subtitle: Jedes Feld · in deinem Tempo
+      chipFree: beispielhaften Steuerregeln
+      chipSingle: dem Steuermodell für {CountryName}
+      chipMulti: dem Modell für deine freigeschalteten Länder
+  - id: tutorials
+    title: Anleitungen
+    content:
+      progressActionLabel: Fortschritt ändern
+      fullscreenPlayLabel: Im Vollbild abspielen
+      fullscreenCloseLabel: Video schließen
+      fullscreenDialogLabel: Videoanleitung
+      progressLabels:
+        notStarted: Nicht begonnen
+        inProgress: In Bearbeitung
+        completed: Abgeschlossen
+      items:
+        - id: tour
+          title: Rundgang durch den Simulator
+          duration: 4 min
+          videoTitle: Rundgang durch den Simulator
+          description: |
+            - Wozu die einzelnen Hauptbereiche auf dem Bildschirm dienen
+            - Wie du in einem Szenario von den Eingaben zu den Ergebnissen gelangst
+        - id: starting-position
+          title: Deine Ausgangslage eingeben
+          duration: 5 min
+          videoTitle: Deine Ausgangslage eingeben
+          description: |
+            - Welche Felder deine aktuelle finanzielle Situation beschreiben
+            - Wie Altersangaben, Vermögenswerte, Renten und Ziele jeden Simulationslauf beeinflussen
+        - id: adding-events
+          title: Ereignisse hinzufügen
+          duration: 6 min
+          videoTitle: Ereignisse hinzufügen
+          description: |
+            - Wann du die Ereignistabelle verwendest
+            - Wie Gehälter, Ausgaben, unerwartete Geldzuflüsse und finanzielle Schocks den zeitlichen Verlauf beeinflussen
+        - id: property-mortgages
+          title: Immobilienkauf und Hypothekendarlehen
+          duration: 7 min
+          videoTitle: Immobilienkauf und Hypothekendarlehen
+          description: |
+            - Wie die Ereignisse für Immobilienkauf und Hypothekendarlehen zusammenhängen
+            - Wie Immobilienverkäufe und vollständige Tilgungen von Hypothekendarlehen in den Ergebnissen erscheinen
+        - id: investments-pensions
+          title: Geldanlagen, Renten und Anlageaufteilung
+          duration: 6 min
+          videoTitle: Geldanlagen, Renten und Anlageaufteilung
+          description: |
+            - Wie überschüssige Mittel aufgeteilt werden
+            - Worin sich Rentenbeiträge und Anlageformen unterscheiden
+        - id: charts-tables
+          title: Diagramme, Tabellen und Wert in heutiger Kaufkraft
+          duration: 5 min
+          videoTitle: Diagramme, Tabellen und Wert in heutiger Kaufkraft
+          description: |
+            - Wie du die Diagramme und die detaillierte Datentabelle liest
+            - Wann du Nominalwerte oder die Anzeige in heutiger Kaufkraft verwendest
+        - id: monte-carlo
+          title: Monte Carlo und Stresstests
+          duration: 6 min
+          videoTitle: Monte Carlo und Stresstests
+          description: |
+            - Was die Erfolgswahrscheinlichkeit bedeutet
+            - Wie du bei schwankenden Renditen Schwachstellen in einem Plan erkennst
+        - id: relocation
+          title: Umzug ins Ausland und Szenarien mit mehreren Ländern
+          duration: 8 min
+          videoTitle: Umzug ins Ausland und Szenarien mit mehreren Ländern
+          description: |
+            - Wie Umzugsereignisse bestimmen, wann du in welchem Land steuerlich ansässig bist
+            - Wann Verknüpfungen mit Ländern, die Währung und grenzüberschreitende Steuern eine Rolle spielen
+  - id: faq
+    title: FAQ
+    content:
+      items:
+        - question: Wie mache ich mich am schnellsten mit dem Simulator vertraut?
+          answer:
+            - Mach zuerst den <a href="#quick-tour" data-orientation-action="quick-tour">kurzen Rundgang</a>. Dabei wird ein Demoszenario geladen und ausgeführt (falls du noch kein Szenario eingegeben hast) und du lernst die wichtigsten Bereiche der Benutzeroberfläche kennen.
+            - Erkunde das Demoszenario in Ruhe, ändere die Daten und führe es aus, um zu sehen, was passiert. Schau dir auch die Anleitungen an.
+            - Danach empfehle ich dir die <a href="#quick-setup" data-tier="quick">Schnelleinrichtung</a>. Sie führt dich durch die Erstellung eines sehr einfachen Szenarios.
+            - Sobald du bereit bist, kannst du dich mit der <a href="#full-setup" data-tier="full">vollständigen Einrichtung</a> Schritt für Schritt durch die Erstellung eines vollständigen Szenarios führen lassen. Oder gib alle deine Zahlen direkt über die Benutzeroberfläche ein.
+        - question: Ist das eine Finanz-, Anlage-, Steuer- oder Rechtsberatung?
+          answer:
+            - Nein. Dies ist eine Testumgebung zum Lernen, in der du Szenarien erkunden und verstehen kannst, wie sich unterschiedliche Annahmen auf einen langfristigen Plan auswirken können.
+            - Triff keine wichtigen finanziellen, anlagebezogenen, steuerlichen oder rechtlichen Entscheidungen allein auf Grundlage einer Simulation. Besprich wichtige Entscheidungen mit einer entsprechend qualifizierten Fachperson.
+        - question: Sind meine Finanzdaten sicher?
+          answer:
+            - Ja. Die von dir eingegebenen Informationen verlassen niemals dein Gerät. Alle Daten werden in deinem Browser verarbeitet und weder an einen Server gesendet noch online gespeichert.
+            - Du kannst diesen Browser-Tab schließen. Wenn du ihn wieder öffnest, werden deine Daten weiterhin angezeigt, sofern du den Browserspeicher nicht löschst.
+            - Speichere dein Szenario zur Sicherheit am besten als Datei auf deinem Gerät. Verwende dafür die Schaltfläche [Speichern].
+        - question: Was speicherst du auf deinen Servern?
+          answer:
+            - Wenn du nur den kostenlosen Tarif nutzt, erhalte ich lediglich deine öffentliche IP-Adresse.
+            - Wenn du einen Ländertarif kaufst, werden deine Lizenz und die E-Mail-Adresse, die du bei Stripe angegeben hast, auf meinen Servern gespeichert. Ich speichere deine E-Mail-Adresse, damit ich deine Lizenz zuordnen und dir zusenden kann, falls du sie wiederherstellen musst.
+            - Wenn du mir Feedback sendest, speichere ich es auf meinen Servern. Wenn du mir deine E-Mail-Adresse mitteilst, speichere ich sie ebenfalls, damit ich dir antworten kann.
+            - Ich verspreche dir, dass ich dir keinen Spam schicke. Ich empfehle dir, einen kostenlosen Dienst für Wegwerf-E-Mail-Adressen zu nutzen (ich nutze 33mail.com), damit du mich blockieren kannst, falls ich mein Versprechen je breche.
+        - question: Basiert der kostenlose Tarif auf einem realen Land?
+          answer:
+            - Nein. Der kostenlose Tarif verwendet einfache, fiktive Steuerregeln, damit du den Umgang mit dem Simulator lernen oder Finanzwissen vermitteln kannst, ohne einen Ländertarif zu kaufen.
+            - Nur kostenpflichtige Tarife schalten ein Modell der landesspezifischen Steuerregeln und Anlageformen frei. Für einen Umzug ins Ausland müssen mindestens zwei reale Länder freigeschaltet sein.
+        - question: Wie lange gilt ein Ländertarif und was passiert, wenn er abläuft?
+          answer:
+            - Ein Ländertarif gewährt dir ein Jahr lang Zugang und verlängert sich nicht automatisch. Du kannst ihn zum ermäßigten Preis verlängern (Details findest du unter <a href="#country-plans" data-country-plans-action>Ländertarife</a>). Wenn du deinen Zugang während der Laufzeit verlängerst, beginnt die Verlängerung mit dem bisherigen Ablaufdatum.
+            - Wenn dein Zugang abläuft, kannst du die kostenlose Testumgebung weiterhin nutzen. Szenarien, die gesperrte Modelle realer Länder benötigen, kannst du erst wieder laden, wenn du den erforderlichen Zugang verlängert hast.
+        - question: Kann ich die Länder ändern, zu einem höheren Tarif wechseln oder eine Rückerstattung erhalten?
+          answer:
+            - Während der Kulanzfrist deines Tarifs kannst du unter <a href="#country-plans" data-country-plans-action>Ländertarife</a> die ausgewählten Länder ändern oder den Kauf stornieren und eine Rückerstattung beantragen. Danach bleibt die Länderauswahl in den Tarifen „Heimatland“ und „Umzug ins Ausland“ bis zum Ende der Laufzeit unverändert.
+            - Du kannst während der Laufzeit jederzeit zu einem höheren Tarif wechseln. Der Preis für den Wechsel wird anteilig für die verbleibende Laufzeit berechnet. Ein Wechsel zu einem niedrigeren Tarif ist während der Laufzeit nicht möglich. Nach Ablauf deines aktuellen Zugangs kannst du jedoch einen anderen Tarif wählen.
+            - Der Tarif „Welt“ schaltet alle unterstützten Länder frei. Die Länderauswahl bestimmt daher nur, welche Länder im Simulator angezeigt werden, und kann jederzeit geändert werden.
+        - question: Wie genau sind die Hochrechnungen mit den Steuermodellen realer Länder?
+          answer:
+            - Die Steuermodelle realer Länder bilden das tatsächliche Steuersystem des jeweiligen Landes so gut wie möglich ab. Sie enthalten jedoch Vereinfachungen und Näherungen, und es können Fehler auftreten. Sende mir Feedback, wenn du ein Problem entdeckst. Ich werde mein Bestes tun, um es zu beheben.
+            - Die Hochrechnungen sind Schätzungen auf Grundlage deiner Eingaben und deiner Annahmen über die künftigen wirtschaftlichen Rahmenbedingungen. Sie sagen die Zukunft nicht voraus.
+        - question: Verwendet diese App AI?
+          answer:
+            - Die App selbst verwendet für ihren Betrieb keine AI.
+            - Bei der Entwicklung habe ich AI zur Unterstützung eingesetzt und meine Erfahrung als Softwareentwickler sowie bewährte Methoden genutzt, um Fehler zu reduzieren.
+            - Die Ländermodelle wurden mithilfe von AI erstellt. In meinem Blog kannst du nachlesen, wie das ablief. Die Erstellung der Modelle war die größte Herausforderung und hat am meisten Zeit in Anspruch genommen. Trotzdem ist das Ergebnis nicht perfekt.
+        - question: Wie verwende ich die Ereignistabelle?
+          answer:
+            - Alles, was ein Anfangs- und ein Enddatum hat, etwa dein Einkommen, deine Ausgaben oder ein Hypothekendarlehen, trägst du in die Ereignistabelle ein.
+            - Klicke auf [🌟 Ereignis hinzufügen 🌟], um den Ereignisassistenten zu verwenden. Er führt dich Schritt für Schritt durch die Eingabe. Wenn du mit den Ereignissen bereits vertraut bist, kannst du den Assistenten im Menü ☰ deaktivieren.
+            - Du kannst die Ereignisse sortieren, indem du auf eine Spaltenüberschrift klickst. Du kannst sie als Tabelle ({icon:table}) oder als ein- und ausklappbare Karten ({icon:rectangle-list}) anzeigen und die Zeitleiste nach Alter oder Kalenderjahren darstellen.
+        - question: Wie plane ich für ein Paar statt für eine einzelne Person?
+          answer:
+            - Mit dem Personenschalter oben im Bereich „Ausgangslage“ wechselst du zwischen dem Einzelmodus ({icon:user}) und dem Paarmodus ({icon:user-friends}). Im Paarmodus kommen für die zweite Person eigene Altersangaben, Rentenbeiträge und Einstellungen zur staatlichen Rente hinzu. Einkommen und Ausgaben des Haushalts bleiben gemeinsam.
+        - question: Kann ich in der Ereignistabelle mit Kalenderjahren statt mit Altersangaben arbeiten?
+          answer:
+            - Ja. In der Ereignistabelle kannst du mit einem Schalter zwischen der Planung nach Alter und der Planung nach Kalenderjahren wechseln.
+            - Beachte, dass sich die Altersangaben im Paarmodus jeweils auf die einzelne Person beziehen. Dieselbe Altersangabe kann daher je nach Person, zu der das Ereignis gehört, einem anderen Kalenderjahr entsprechen. Wechsle zwischen der Alters- und der Jahresansicht, um die Zuordnung zu klären.
+        - question: Wie bilde ich Immobilienkäufe ab?
+          answer:
+            - Verwende den Ereignistyp „Immobilien“. Du kannst das Ereignis direkt eingeben oder dich vom Ereignisassistenten durch die Eingabe führen lassen.
+            - Wenn du das Ereignis direkt eingibst, gib einen Namen für die Immobilie, den Kaufpreis (bei einem Hypothekendarlehen die Anzahlung), das Kaufdatum (das auch in der Vergangenheit liegen kann), das voraussichtliche Verkaufsdatum (lass das Feld leer, wenn du die Immobilie nicht verkaufen willst) und die erwartete Wertsteigerungsrate an. Anschließend kannst du für die Immobilie ein Ereignis vom Typ „Hypothekendarlehen“ mit demselben Anfangsdatum erstellen und die jährliche Hypothekenrate, das Enddatum und den Zinssatz eingeben.
+            - Du kannst deinem Plan mehrere Immobilien hinzufügen.
+        - question: Warum sind die Zahlen viel höher als erwartet?
+          answer:
+            - Sofern du für die Inflation nicht 0 angibst, steigen die Zahlen Jahr für Jahr mit der Inflationsrate.
+            - Die Werte in den einzelnen Feldern musst du jedoch in heutiger Kaufkraft eingeben. Wenn du beispielsweise in 10 Jahren eine Immobilie kaufen möchtest, solltest du den aktuellen Wert der Immobilie eingeben und nicht den Wert, den du in 10 Jahren erwartest.
+            - Wenn du alle Werte lieber in heutiger Kaufkraft ohne inflationsbedingte Steigerungen sehen und dabei eine realistische Inflation beibehalten möchtest, aktiviere im Menü (☰) den Schalter „Wert in heutiger Kaufkraft“. Dadurch werden alle angezeigten Beträge automatisch inflationsbereinigt, sodass du sie leichter verstehen und vergleichen kannst.
+        - question: Was ist die Anzeige „Wert in heutiger Kaufkraft“ und wie verwende ich sie?
+          answer:
+            - Die Anzeige „Wert in heutiger Kaufkraft“ zeigt alle hochgerechneten Beträge (Einkommen, Ausgaben, Geldanlagen, Steuern usw.) in heutiger Kaufkraft an.
+            - "Statt der inflationsbedingt gestiegenen Nominalbeträge (z. B. 500.000\_€ Gehalt in 30 Jahren) siehst du, wie viel der jeweilige Betrag in heutiger Kaufkraft wert ist. Das hilft dir, Werte aus verschiedenen Jahren zu vergleichen und die tatsächlichen Auswirkungen deiner finanziellen Entscheidungen zu verstehen."
+            - Du kannst die Anzeige „Wert in heutiger Kaufkraft“ mit dem Schalter im Menü ☰ aktivieren. Wenn sie aktiviert ist, werden alle Werte in der Datentabelle und den Diagrammen automatisch inflationsbereinigt und in heutiger Kaufkraft angezeigt. Deaktiviere die Anzeige, um die ursprünglichen Nominalwerte einschließlich der inflationsbedingten Steigerungen zu sehen.
+            - Beachte, dass die Berechnungen der Simulation gleich bleiben. Nur die Anzeige ändert sich. Der CSV-Export der Datentabelle enthält die aktuell angezeigten Werte.
+        - question: Warum werden auch Steuergutschriften und Grenzbeträge an die Inflation angepasst?
+          answer:
+            - Manche steuerlichen Beträge ändern sich nicht jedes Jahr, viele jedoch schon. Das ist von Land zu Land unterschiedlich.
+            - Ich muss von regelmäßigen Anpassungen ausgehen, und die Inflation ist dafür der beste Anhaltspunkt, der mir einfällt. Für Verbesserungsvorschläge bin ich offen.
+        - question: Warum sehe ich in der Datentabelle der Simulation diesen unerwarteten Wert?
+          answer:
+            - In vielen Tabellenzellen siehst du unten rechts ein kleines „i“. Das bedeutet, dass es für die Zelle einen Tooltip gibt.
+            - Um zu sehen, wie der Wert zustande kommt, bewege den Mauszeiger über die Zelle, klicke darauf oder halte sie länger gedrückt.
+        - question: Sind Inflation und Gebühren in den Wachstumsraten der Geldanlagen bereits berücksichtigt?
+          answer:
+            - Die Wachstumsraten für Geldanlagen im Bereich „Wirtschaft“ sind nominal (ohne Inflationsbereinigung) und vor Abzug der Gebühren angegeben.
+            - Die Option „Wert in heutiger Kaufkraft“ ändert nur die Darstellung der Ergebnisse. Die Berechnung von Wachstum, Gebühren und Steuern bleibt unverändert.
+        - question: Was ist der Unterschied zwischen festem und variablem Wachstum und was ist eine Monte-Carlo-Simulation?
+          answer:
+            - Im Modus „Festes Wachstum“ erstellt der Simulator anhand deiner Annahmen zum jährlichen Wachstum eine reproduzierbare Hochrechnung, die zeigt, ob dein Plan aufgeht oder scheitert.
+            - Im Modus „Variables Wachstum“ wird dein Szenario Hunderte Male mit zufällig schwankenden Renditen deiner Geldanlagen durchgespielt.
+            - Anschließend ermittelt der Simulator, in wie vielen Prozent der Simulationsläufe du dein Zielalter erreicht hast, ohne dass dir das Geld ausgegangen ist.
+            - Das Ergebnis zeigt die Erfolgswahrscheinlichkeit deines Szenarios unter den von dir festgelegten Bedingungen.
+        - question: Wie bildet der Simulator Aktien und Anleihen ab?
+          answer:
+            - Im Modus „Variables Wachstum“ gilt für Aktien und Anleihen in jedem simulierten Jahr dieselbe Wirtschaftslage (Wachstum, Rezession oder Stagnation). Sie kann mehrere Jahre anhalten. Das Modell ist so abgestimmt, dass deine Annahmen zum langfristigen Wachstum und zur langfristigen Volatilität erhalten bleiben.
+            - Die Wirtschaftslage wirkt sich unterschiedlich auf beide aus. Aktien entwickeln sich in Wachstumsphasen tendenziell besser und in Rezessionen schlechter, während Anleihen diese Schwankungen meist etwas ausgleichen.
+            - Beide unterliegen zusätzlich eigenen zufälligen Schwankungen und entwickeln sich daher nicht immer gegenläufig.
+        - question: Was passiert mit überschüssigen liquiden Mitteln und was passiert, wenn das Einkommen die Ausgaben nicht deckt?
+          answer:
+            - "Wenn das Einkommen die Ausgaben übersteigt, stockt der Simulator zunächst deine liquiden Mittel bis zum inflationsbereinigten Zielbetrag deiner Notreserve auf. Alles darüber hinaus legt er gemäß den Prozentsätzen im Bereich „Anlageaufteilung“ an. Ergeben diese zusammen weniger als 100\_%, bleibt der Rest liquide."
+            - Wenn das Einkommen die Ausgaben nicht deckt, greift der Simulator in der im Bereich „Reihenfolge der Entnahmen“ festgelegten Reihenfolge auf liquide Mittel und Geldanlagen zurück.
+            - Wenn das verfügbare Einkommen und die Vermögenswerte, auf die du zugreifen kannst, weiterhin nicht ausreichen, um die Ausgaben zu decken, kennzeichnet die Simulation den Plan als gescheitert.
+        - question: Wie kann ich meinen Plan einem Stresstest unterziehen?
+          answer:
+            - Teste ungünstigere wirtschaftliche Annahmen. Erhöhe die Inflation, senke die Wachstumsraten deiner Geldanlagen oder füge der Zeitleiste Marktcrashs als Ereignisse hinzu und sieh dir an, wie robust dein Plan ist.
+        - question: Wie finde ich die Schwachstellen in meinem Plan?
+          answer:
+            - Nutze nach einem Simulationslauf das Auswahlmenü für das Farbschema in der Datentabelle ({icon:palette}), um kritische Zeiträume hervorzuheben. Die Farben zeigen, wann es zu Cashflow-Engpässen kommt oder deine Ersparnisse knapp werden.
+            - • <b>Cashflow:</b>  zeigt die Cashflow-Engpässe in deinem Plan, wenn das Einkommen die Ausgaben nicht deckt und du auf liquide Mittel zurückgreifen oder Geldanlagen verkaufen musst.
+            - • <b>Scheitern:</b> zeigt die Jahre, in denen dein Plan mit höherer Wahrscheinlichkeit scheitert (dir das Geld ausgeht).
+            - • <b>Durchhalten:</b> zeigt, mit welcher Wahrscheinlichkeit dein Plan bis zu diesem Zeitpunkt erfolgreich ist.
+        - question: Wie funktionieren Ereignisse vom Typ „Umzug ins Ausland“?
+          answer:
+            - Ein Ereignis vom Typ „Umzug ins Ausland“ ändert ab einem bestimmten Zeitpunkt deinen Ansässigkeitsstaat, sodass der Simulator das Steuermodell und die wirtschaftlichen Bedingungen des neuen Landes anwenden kann.
+            - Nachdem du ein Ereignis vom Typ „Umzug ins Ausland“ hinzugefügt hast, können einige Ereignisse davon betroffen sein und Warnsymbole anzeigen ({icon:triangle-exclamation}). Nutze die Vorschläge direkt bei den Ereignissen, um die Probleme zu beheben. Du kannst zum Beispiel Ereignisse aufteilen, ursprüngliche Währungen beibehalten, Ereignisse mit einem Land verknüpfen oder Werte umrechnen.
+            - Bei Szenarien mit mehreren Ländern werden in den Eingabebereichen für länderspezifische Angaben Länderflaggen angezeigt. Für die Diagramme und die Datentabelle können zusätzlich Auswahlmenüs für die Währung erscheinen.
+        - question: Wie funktioniert die Währungsumrechnung in Diagrammen und Tabellen?
+          answer:
+            - Bei Szenarien mit mehreren Währungen kannst du wählen, ob Diagramme und Tabellen die jeweiligen Landeswährungen anzeigen oder alle Beträge in eine einheitliche Berichtswährung umrechnen sollen.
+            - „Der Simulator geht von monatlich aktualisierten Referenzwechselkursen aus und rechnet sie anhand der Inflationsunterschiede zwischen den Ländern in die Zukunft hoch.“
+            - Wenn du Ereignisse anpasst, die von einem Umzug ins Ausland betroffen sind, schlägt dir der Simulator anhand der Kaufkraftparität (PPP) gleichwertige Beträge vor.
+        - question: Warum kann es nötig sein, meine Lizenz wiederherzustellen?
+          answer:
+            - Eine Kopie deiner Lizenz ist im lokalen Speicher deines Browsers abgelegt.
+            - Wenn du den Speicher deines Browsers leerst, verlierst du den Zugriff auf deine Lizenz.
+            - Auch wenn du diese Website über einen anderen Browser oder ein anderes Gerät aufrufst, ist dort keine Kopie deiner Lizenz vorhanden.
+            - Nutze in diesen Fällen die Schaltfläche [Lizenz wiederherstellen] im Menü (☰). Das System sucht dann auf meinen Servern nach deiner E-Mail-Adresse und stellt deine Lizenz wieder her.
+        - question: Kann ich meine Lizenz auf mehreren Geräten verwenden?
+          answer:
+            - Ja. Wähle im Menü (☰) die Schaltfläche [Lizenz wiederherstellen] und gib die E-Mail-Adresse ein, die du bei Stripe verwendest. Du erhältst dann eine E-Mail mit einem Link zur Wiederherstellung.
+        - question: Kann ich von einem anderen Gerät aus auf meine gespeicherten Szenarien zugreifen?
+          answer:
+            - Ja, aber du musst die Szenariodateien auf das andere Gerät kopieren.
+            - Deine gespeicherten Szenarien befinden sich nur auf den Geräten, auf denen du sie gespeichert hast. Wenn du sie verlierst, sind sie weg. Ich habe keine Kopie.
+CountryAccessCheckout:
+  modal:
+    title: Ländertarife für Steuermodelle
+    active: Aktiv
+    disclaimer: '**HAFTUNGSAUSSCHLUSS:** Nur zu Bildungszwecken. Die Steuerregeln sind vereinfacht. Keine Finanz-, Steuer-, Anlage- oder Rechtsberatung.'
+    normalPricingBanner: "Kostenpflichtige Pläne bieten ein Jahr Zugang ohne automatische Verlängerung. Du kannst jederzeit mit {renewalDiscountPercent}\_% Rabatt verlängern."
+    normalPricingWhyLabel: Warum?
+    normalPricingWhyTitle: 'Andere Optionen:'
+    normalPricingWhyDescription: |
+      <ol class="annual-access-options">
+        <li><b>Abonnement:</b> Das will niemand.</li>
+        <li><b>Lebenslanger Zugang:</b> Steuermodelle müssen gepflegt werden.</li>
+        <li><b>Für Updates bezahlen:</b> Die App muss mit neuen <i>und</i> alten Steuermodellen funktionieren.</li>
+      </ol>
+      <p>Keine dieser Optionen erscheint fair.</p>
+    foundingPricingBanner: 'Gründungsangebot: Einmal zahlen und lebenslang Zugang erhalten. Alle Updates inklusive.'
+    pricing:
+      oneTimeSuffix: ' einmalig'
+    billing:
+      paused: 'Käufe sind pausiert. Sie können Ihr Konto weiterhin verwalten.'
+      pending: 'Rückerstattung beantragt. Ihr Zugang bleibt während der Bearbeitung durch Stripe aktiv.'
+      refundFailed: 'Rückerstattung fehlgeschlagen.'
+      refundCanceled: 'Rückerstattung storniert.'
+      refundAction: 'Stripe benötigt weitere Angaben für Ihre Rückerstattung.'
+      refundReview: 'Ihre Rückerstattung wird geprüft.'
+      refundHelp: 'Der Support meldet sich per E-Mail, sobald er die Zahlung mit Stripe geprüft hat.'
+      review: 'In Prüfung. Bei Fragen zur Zahlung hilft Ihnen der Support.'
+      purchase: 'Tarif kaufen'
+      renew: 'Tarif verlängern'
+      tier_upgrade: 'Tarif erweitern'
+      changed: 'Die Bedingungen haben sich geändert.'
+      price: 'Preis {full} · Rabatt {discount} · Zahlbetrag {due}'
+      annual: '12 Monate ab Zahlung'
+      grace: '{days} Tage Kulanzfrist'
+      promo: 'Die Zahlung ersetzt den kostenlosen Zugang sofort. Die restliche Aktionszeit wird nicht angerechnet.'
+      adjustments: 'Stripe zeigt Steuern und Währungsumrechnung vor der Zahlung an. Weiter zur Kasse?'
+      recheck: 'Zahlung erneut prüfen'
+      support: 'Prüfen Sie die Zahlung vor einem weiteren Versuch oder [schreiben Sie dem Support](mailto:admin@finsimlab.com).'
+      lapsed: 'Lizenz wiederhergestellt. Wählen Sie einen Tarif für den erneuten Zugang.'
+    recoveryNudgeTitle: Lizenz wiederherstellen
+    recoveryNudge: Schon gekauft? Stelle deine Lizenz vor dem Bezahlvorgang wieder her, damit auf einem neuen Gerät keine doppelte Lizenz erstellt wird.
+    confirmCancelRefundTitle: Kauf stornieren und Rückerstattung beantragen?
+    confirmCancelRefund: 'Erstattung dieser Zahlung beantragen? Ihr Zugang ändert sich erst bei vollständiger Rückbuchung.'
+    actions:
+      close: Schließen
+      recoverLicense: Lizenz wiederherstellen
+      manageBilling: Rechnungsdetails
+      cancelRefund: Stornieren und Rückerstattung beantragen
+      canceling: Wird storniert …
+      saveCountries: Änderungen speichern
+      upgradeTier: Zum höheren Tarif wechseln
+      changeTier: Zum höheren Tarif wechseln
+      continueToStripe: Zum Bezahlvorgang
+      renewWithStripe: Mit Stripe verlängern
+      extendOneYearUntil: Um 1 Jahr verlängern → bis {date}
+      continuePromoWithStripe: Mit Stripe fortfahren
+      openingStripe: Stripe wird geöffnet …
+      disabledCheckoutTitle: Wähle einen kostenpflichtigen Tarif und die erforderlichen Länder aus, um fortzufahren.
+    promo:
+      expired:
+        title: Dein Aktionszugang für Ländertarife ist abgelaufen
+        messageAllCountries: Dein Aktionszugang für Ländertarife ist am {date} abgelaufen. Fahre mit Stripe fort, um deinen bisherigen Plan „{planName}“ zu behalten.
+        messageWithCountries: 'Dein Aktionszugang für Ländertarife ist am {date} abgelaufen. Fahre mit Stripe fort, um deinen bisherigen Plan „{planName}“ und dieselben Länder beizubehalten: {countries}.'
+        errorTitle: Bezahlvorgang nicht verfügbar
+        actions:
+          close: Schließen
+          continueWithStripe: Mit Stripe fortfahren
+          openCountryPlans: Ländertarife öffnen
+          openingStripe: Stripe wird geöffnet …
+    accessExpired:
+      title: Dein Ländertarif ist abgelaufen
+      message: Dein Ländertarif „{planName}“ ist am {date} abgelaufen. Verlängere ihn, um wieder Zugriff auf deine ausgewählten Länder und Szenarien zu erhalten.
+      actions:
+        close: Schließen
+        openCountryPlans: Ländertarife öffnen
+    recovery:
+      title: Lizenz wiederherstellen
+      errorTitle: Wiederherstellung der Lizenz fehlgeschlagen
+      copy: Gib dieselbe E-Mail-Adresse ein, die du bei Stripe verwendet hast. Wenn sie einer gültigen Lizenz zugeordnet ist, senden wir dir einen Link zur Wiederherstellung.
+      emailLabel: E-Mail-Adresse bei Stripe
+      emailPlaceholder: name@example.com
+      validationError: Gib die E-Mail-Adresse ein, die du beim Bezahlvorgang verwendet hast.
+      sentToast: 'Bei einer Übereinstimmung senden wir einen Link. Nach Änderung der Rechnungs-E-Mail warten Sie einige Minuten, versuchen es mit der neuen Adresse und kontaktieren bei Bedarf den Support.'
+      rateLimited: Vor Kurzem wurde ein Link zur Wiederherstellung gesendet. Bitte warte einige Minuten, bevor du einen weiteren anforderst.
+      requestFailed: Die Anfrage zur Wiederherstellung konnte nicht abgeschlossen werden. Bitte versuche es erneut.
+      tokenExpired: Dieser Link zur Wiederherstellung ist abgelaufen. Öffne das Menü (☰) und wähle „Lizenz wiederherstellen“, um einen neuen Link zur Wiederherstellung anzufordern.
+      tokenUsed: Dieser Link zur Wiederherstellung wurde bereits verwendet. Öffne das Menü (☰) und wähle „Lizenz wiederherstellen“, um einen neuen Link zur Wiederherstellung anzufordern.
+      cooldownActive: Diese Lizenz wurde vor Kurzem in einem anderen Browser oder auf einem anderen Gerät wiederhergestellt. Versuche es nach {date} erneut.
+      failed: Wir konnten deine Lizenz über diesen Link nicht wiederherstellen.
+      actions:
+        cancel: Abbrechen
+        send: Link senden
+        sending: Wird gesendet …
+    currentAccess:
+      founding: Lebenslanger Zugang aus dem Gründungsangebot
+      expires: 'Läuft ab: {date}'
+    gift:
+      title: Aktionscode einlösen
+      copyAbove: Gib deine E-Mail-Adresse ein. Wir senden dir einen sicheren Link, über den du die Einlösung dieses Aktionscodes abschließen kannst.
+      copyBelow: Wir benötigen deine E-Mail-Adresse, um deine Lizenz zu identifizieren, wenn du ein anderes Gerät verwendest oder deinen Browserspeicher leerst.
+      emailLabel: E-Mail-Adresse
+      emailPlaceholder: name@example.com
+      validationError: Gib eine gültige E-Mail-Adresse ein.
+      sentToast: Prüfe dein E-Mail-Postfach. Dort findest du einen sicheren Link, mit dem du deinen Aktionscode abschließend einlösen kannst.
+      invalidCode: Dieser Aktionscode ist ungültig oder abgelaufen.
+      checkoutPrompt: Du hast bei Stripe noch einen offenen Kauf. Dein Aktionscode ist noch ungenutzt. Möchtest du den Kauf abbrechen und stattdessen den Aktionscode einlösen?
+      keepCheckout: Kauf offen lassen
+      cancelCheckout: Kauf abbrechen
+      checkoutPending: Ein Kauf läuft bereits. Dein Aktionscode ist noch ungenutzt. Prüfe den Zahlungsstatus, bevor du den Link zur Aktion erneut öffnest.
+      paidActive: Dein kostenpflichtiger Tarif ist aktiv. Dein Aktionscode ist noch ungenutzt.
+      activeSubscriptionExists: In diesem Browser ist bereits ein Ländertarif aktiv. Öffne „Ländertarife“, um ihn zu verwalten, oder nutze für diese Aktion einen anderen Browser oder ein anderes Gerät.
+      rateLimited: Vor Kurzem wurde ein sicherer Link versendet. Bitte warte einige Minuten, bevor du einen weiteren anforderst.
+      actions:
+        cancel: Abbrechen
+        continue: Link senden
+        redeeming: Wird gesendet …
+    toasts:
+      countriesUpdated: Länder aktualisiert
+      tierChangeSubmitted: Tarifwechsel beantragt
+      planCanceledAndRefunded: 'Stripe hat die Rückerstattung bestätigt. Ihr Zugang wurde aktualisiert.'
+    errorTitles:
+      gift: Aktionscode nicht verfügbar
+      checkout: Bezahlvorgang nicht verfügbar
+      tierChange: Tarifwechsel fehlgeschlagen
+      countryUpdate: Aktualisierung der Länder fehlgeschlagen
+      billingPortal: Abrechnungsportal nicht verfügbar
+      cancelRefund: Stornierung fehlgeschlagen
+    errorMessages:
+      checkout: Der Bezahlvorgang ist vorübergehend nicht verfügbar. Bitte versuche es erneut.
+      tierChange: Der Tarifwechsel konnte nicht abgeschlossen werden. Bitte versuche es erneut.
+      countryUpdate: Die Länderauswahl konnte nicht aktualisiert werden. Bitte versuche es erneut.
+      billingPortal: Die Abrechnungsdaten sind vorübergehend nicht verfügbar. Bitte versuche es erneut.
+      cancelRefund: Die Stornierung konnte nicht abgeschlossen werden. Bitte versuche es erneut.
+    success:
+      eyebrow: Bezahlvorgang abgeschlossen
+      message: Deine ausgewählten Länder sind jetzt verfügbar. Um diese Lizenz auf einem anderen Gerät zu nutzen, öffne dort das Menü (☰), wähle [Lizenz wiederherstellen] und gib deine E-Mail-Adresse ein.
+      allCountries: Alle unterstützten Länder
+      availableCountry: verfügbar
+      unknownPlan: Ländertarife
+      action: Planung starten
+      videoTitle: Rundgang durch den Simulator
+      activation:
+        eyebrow: Wird aktiviert …
+        message: Warten auf die Bestätigung von Stripe. Das dauert normalerweise einige Sekunden.
+      recovery:
+        eyebrow: Lizenz wiederhergestellt
+        message: Deine Länder sind wieder verfügbar.
+        action: Planung fortsetzen
+      gift:
+        eyebrow: Aktionscode aktiviert
+        message: Dein Aktionscode wurde bestätigt und deine Länder sind jetzt verfügbar.
+        action: Planung starten
+        activation:
+          eyebrow: Dein Aktionscode wird aktiviert
+          message: Warten auf die Bestätigung des Aktionscodes. Das dauert normalerweise einige Sekunden.
+  countryList:
+    addCountries: Dein Tarif umfasst jetzt mehr Länder. Wähle aus, welche du hinzufügen möchtest. Nach dem Speichern ist diese Auswahl endgültig.
+    empty: Keine Länder entsprechen deinen Filtern.
+    sortSelected: Ausgewählte Länder zuerst
+    pendingRenewal: Verlängerung ausstehend
+    hideNotes: Modellhinweise für {country} ausblenden
+    showNotes: Modellhinweise für {country} anzeigen
+    bulk:
+      all: Alle aufgeführten Länder sind ausgewählt. Klicke, um die gesamte Auswahl aufzuheben.
+      none: Keines der aufgeführten Länder ist ausgewählt. Klicke, um Länder einzeln auszuwählen.
+      individual: Länder einzeln auswählen. Klicke, um alle aufgeführten Länder auszuwählen.
+    aria:
+      selected: ausgewählt
+      changesAtRenewal: Änderungen werden bei der Verlängerung wirksam
+      pendingRenewal: Verlängerung ausstehend
+      selectionLimit: Auswahlgrenze erreicht
+      notesExpanded: Modellhinweise ausgeklappt
+      notesAvailable: Modellhinweise verfügbar
+  tiers:
+    free:
+      label: Kostenlose Testumgebung
+      price: "0\_€"
+      lines: |
+        - Ein fiktives Land.
+        - Einfache Steuerregeln.
+        - Ideal, um die Grundlagen zu lernen.
+      description: |
+        #### So kannst du diesen Plan nutzen:
+        - Lerne den Simulator kennen.
+        - Nutze ihn als Lehrmittel.
+        #### Einschränkungen:
+        - Keine Steuermodelle realer Länder.
+        - Keine Umzüge ins Ausland.
+        #### Wechsle zu einem höheren Tarif:
+        - Erstelle Hochrechnungen mit den Steuermodellen realer Länder.
+        - Sieh dir an, was passiert, wenn du in andere Länder ziehst.
+        - Erhalte Aktualisierungen der Steuermodelle, solange dein Zugang aktiv ist.
+    country_1:
+      label: Heimatland
+      lines: |
+        - Erhalte Zugriff auf das Steuermodell eines Landes.
+        - Während der {countryAccessGracePeriodDays}-tägigen Kulanzfrist kannst du:
+          - verschiedene Länder ausprobieren.
+          - den Kauf stornieren und eine Rückerstattung erhalten.
+      description: |
+        Wähle ein Land aus, um sein Steuermodell freizuschalten (du kannst deine Auswahl während der Kulanzfrist ändern)
+    country_2:
+      label: Umzug ins Ausland
+      lines: |
+        - Schalte bis zu {maxCountries} Länder frei.
+        - Modelliere Szenarien für einen Umzug ins Ausland.
+        - Kulanzfrist von {countryAccessGracePeriodDays} Tagen.
+      description: |
+        Wähle bis zu {maxCountries} Länder aus, um ihre Steuermodelle freizuschalten. Während der Kulanzfrist kannst du deine Auswahl ändern.
+    country_all:
+      label: Die Welt
+      lines: |
+        - Schalte alle {countryCount} unterstützten Länder frei.
+        - Erhalte Zugriff auf neue Länder, sobald sie hinzukommen.
+        - Zieh in ein Land deiner Wahl – weltweit!
+        - Die Frist für eine Rückerstattung beträgt {countryAccessGracePeriodDays} Tage.
+      description: |
+        Wähle aus, welche Länder in den Dropdown-Menüs zur Länderauswahl angezeigt werden sollen (du kannst deine Auswahl jederzeit ändern)
+LegacyScenarioMigrationModal:
+  title: Szenario aktualisiert
+  body: |
+    Diese Szenariodatei wurde mit einer älteren Version dieser Software erstellt und enthielt Annahmen zu Wachstum und Volatilität irischer Renten, Fonds und Aktien. Ich habe diese Werte an die aktuellen Einstellungen für Geldanlagen angepasst, damit deine Ergebnisse möglichst wenig von den bisherigen abweichen. Die automatisch erstellten Anlagepositionen und Gebühren kannst du im Bereich „Anlageaufteilung“ prüfen.<br>
+    Wenn du dieses Szenario speicherst, werden die neuen Einstellungen übernommen. Ich empfehle dir, das Szenario zu speichern, damit diese Meldung nicht bei jedem Laden erneut erscheint.
+  actions:
+    confirm: Verstanden
+CustomFeesDisableWarningModal:
+  title: Standardgebühren verwenden?
+  body: Für dieses Szenario sind benutzerdefinierte Gebühren festgelegt. Wenn du sie deaktivierst, ändern sich die Ergebnisse.
+  actions:
+    cancel: Eigene Gebühren beibehalten
+    confirm: Standardgebühren verwenden
+PensionContributionTooltip:
+  noRelief: Das Modell gewährt für Beiträge keine Steuervergünstigung.
+  unlimitedRelief: Keine Beitragsobergrenze. Beiträge sind bis zu ${maxAmount} pro Jahr steuerlich absetzbar.
+  reliefFloor: Für die Berechnung des Abzugs wird ein Einkommen von mindestens ${floor} zugrunde gelegt.
+  tableHeaders:
+    maximum:
+      - Alter
+      - Beitrag
+    entered:
+      - Alter
+      - Max.
+      - Du
+    available:
+      - Alter
+      - Max.
+TourControls:
+  previous: Zurück
+  next: Weiter
+  close: Schließen
+  done: Fertig
+WizardSteps:
+  - popover:
+      content:
+        description: 'Wichtigste Schaltflächen:'
+        items:
+          - title: Simulation starten
+            description: Hochrechnungen erstellen
+          - title: Fortschritt / Ergebnis
+            description: Erkenntnisse in verständlicher Sprache erhalten
+          - title: Speichern
+            description: Dein Szenario in einer Datei speichern
+          - title: Laden
+            description: Ein gespeichertes Szenario erneut öffnen
+          - title: Neu
+            description: Ein neues Szenario beginnen
+          - title: Ländertarife
+            description: Zugang zu Steuermodellen realer Länder erhalten
+          - title: Hilfe
+            description: Allgemeine Hilfe oder Hilfe zu einem Feld aufrufen
+  - popover:
+      content:
+        description: Hier wird das Ergebnis der Simulation angezeigt.
+        items:
+          - title: Lineares Wachstum
+            description: Wenn du lineare Wachstumsraten angegeben hast ({icon:chart-line}), siehst du hier entweder „Erfolgreich“ oder das Alter, in dem dir das Geld ausgegangen ist
+          - title: Mit Volatilität
+            description: Wenn du eine Volatilität angegeben hast ({icon:chart-variable}), siehst du hier die Erfolgswahrscheinlichkeit deines Szenarios
+          - title: Erkenntnisse
+            description: Nach jeder Simulation erscheint in diesem Feld ein kleines ⓘ. Klicke darauf, um leicht verständliche Hinweise zu deinen Ergebnissen zu erhalten
+  - popover:
+      content:
+        description: 'Parameterbereiche:'
+        items:
+          - title: Angaben eingeben
+            description: Gib deine aktuelle Situation, deine Ziele, deine Anlageaufteilung und deine wirtschaftlichen Annahmen an
+          - title: Hilfe aufrufen
+            description: Klicke auf die Infosymbole ({icon:info}), um ausführliche Hilfe zu den einzelnen Bereichen oder Feldern zu erhalten
+  - popover:
+      content:
+        text: Hier beschreibst du deine aktuelle finanzielle Situation. Sie ist der Ausgangspunkt für die Simulation.
+  - popover:
+      description: <p>Simulation im Einzelmodus.</p><p>Nutze diesen Modus für deine individuelle Finanzplanung. Du gibst ausschließlich deine eigenen Finanzdaten ein und der Simulator plant die finanzielle Zukunft einer Person.</p>
+  - popover:
+      description: <p>Simulation im Paarmodus.</p><p>Hier kannst du für beide Personen eines Paares das Vorsorgekapital, das Renteneintrittsalter und die Rentendaten getrennt eingeben.</p><p>Einkommensereignisse kannst du einer der beiden Personen zuordnen.</p>
+  - popover:
+      description: <p>Wähle deinen aktuellen Ansässigkeitsstaat aus.</p><p>Damit legst du das aktive Steuermodell für die Berechnungen fest. Du kannst ein Ereignis vom Typ „Umzug ins Ausland“ hinzufügen, um in ein anderes Land zu ziehen (sofern verfügbar). Dann gilt das Steuermodell dieses Landes.</p>
+  - popover:
+      description: <p>Gib dein aktuelles Alter ein.</p>
+  - popover:
+      description: <p>Gib das aktuelle Alter deiner Partnerin oder deines Partners ein.</p>
+  - popover:
+      description: <p>Gib deine aktuellen Ersparnisse ein.</p><p>Dazu zählt alles Geld, das du auf Bankkonten, im Schließfach (oder unter der Matratze) aufbewahrst und für das du kaum oder gar keine Zinsen erhältst. Im Paarmodus ist damit die Summe der Ersparnisse beider Personen gemeint.</p>
+  - popover:
+      description: <p>Der Gesamtbetrag in deinen privaten Pensionsfonds.</p><p>Wenn du noch keine Beiträge in einen solchen Fonds eingezahlt hast, gib „0“ ein oder lass das Feld leer. Wenn du mehrere Pensionsfonds hast, gib hier den Gesamtbetrag an.</p>
+  - popover:
+      description: <p>Der Gesamtbetrag in den privaten Pensionsfonds deiner Partnerin oder deines Partners.</p><p>Wenn deine Partnerin oder dein Partner noch keine Rentenbeiträge eingezahlt hat, gib „0“ ein oder lass das Feld leer.</p>
+  - popover:
+      description: <p>Der aktuelle Wert deiner Geldanlagen in der Kategorie „${investmentType.label}“, sofern du dort Geld angelegt hast.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>Beschreibe hier deine persönlichen Lebensumstände, da sie die Steuerberechnungen während der gesamten Simulation beeinflussen. Dazu gehören aktuelle Angaben oder Zukunftspläne zu Ehe, Partnerschaft und Kindern, die sich auf Tarifstufen und Steuergutschriften auswirken können.</p>
+  - popover:
+      description: <p>Das tatsächliche oder geplante Jahr deiner Eheschließung oder der Eintragung deiner Lebenspartnerschaft (lass das Feld leer, wenn beides nicht zutrifft).</p><p>Wenn du verheiratet bist oder in einer eingetragenen Lebenspartnerschaft lebst, können sich die Tarifgrenzen für deine Einkommensteuer ändern.</p>
+  - popover:
+      description: <p>Gib das Geburtsjahr oder das voraussichtliche Geburtsjahr deines ältesten Kindes ein. Lass das Feld leer, wenn die Angabe nicht auf dich zutrifft.</p><p>Die Steuerregeln deines Ansässigkeitsstaates bestimmen, wie sich unterhaltsberechtigte Kinder auf die Berechnung auswirken.</p>
+  - popover:
+      description: <p>Gib das Geburtsjahr oder das voraussichtliche Geburtsjahr deines jüngsten Kindes ein. Lass das Feld leer, wenn du nur ein Kind hast.</p><p>Die Steuerregeln deines Ansässigkeitsstaates bestimmen, ob und wie lange Kinder als unterhaltsberechtigt gelten.</p>
+  - popover:
+      description: <p>Die Höhe der persönlichen Steuergutschrift, die dir aufgrund deiner Lebensumstände zusteht (z. B. als Witwe oder Pflegeperson).</p><p>Diese Steuergutschrift ist von Steuergutschriften aus Erwerbstätigkeit getrennt und berücksichtigt keine unterhaltsberechtigten Kinder.</p><p>Nutze [diese offizielle Informationsquelle zu Steuern](${taxRules.helpResources.personalTaxInputs.url}), um den Betrag zu berechnen.</p>
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: <p>Hier beschreibst du deine Ziele.</p>
+  - popover:
+      description: <p>Das Alter, in dem du in den Ruhestand gehen möchtest.</p>
+  - popover:
+      description: <p>Das Alter, in dem deine Partnerin oder dein Partner in den Ruhestand gehen möchte.</p>
+  - popover:
+      description: <p>Das ist deine Lebenserwartung.</p><p>Die Simulation endet in diesem Alter und ist erfolgreich, wenn du dieses Alter erreichst, ohne dass dir das Geld ausgeht.</p>
+  - popover:
+      description: <p>Der Betrag, den du als Barreserve für unerwartete Ausgaben vorhalten möchtest.</p><p>Dieser Betrag wird an die Inflation angepasst.</p>
+  - popover:
+      description: <p>Hier legst du fest, wie viel du in jede Anlageart investieren möchtest.</p>
+  - popover:
+      description: "<p>Der prozentuale Anteil deines Portfolios, den du für ${investmentType.label} vorsehen möchtest.</p><p>${investmentType.helpText}</p><p>Das Geld, das nach dem Aufbau deiner Notfallreserve übrig bleibt, wird entsprechend diesen Anteilen angelegt. Wenn die Anteile zusammen weniger als 100\_% ergeben, behältst du den Rest als liquide Mittel.</p>"
+  - popover:
+      description: <p>Hier wählst du aus, in welches globale Finanzinstrument <b>${investmentType.label}</b> investiert.</p><p>Mit <b>Mix...</b> kannst du die Anlage im Zeitverlauf auf zwei Finanzinstrumente aufteilen (feste Anlageaufteilung oder Umschichtungsplan).</p>
+  - popover:
+      description: '<p>Die jährliche Gebühr, die deine Bank oder dein Broker für die Verwahrung deiner Geldanlagen erhebt. Standardwert: ${investmentType.defaultFeeText}.</p>'
+  - popover:
+      description: <p>Wähle den globalen Vermögenswert für diese Rente.</p><p>Mit <b>Mix...</b> kannst du das Vorsorgekapital im Zeitverlauf auf zwei Anlageinstrumente aufteilen (feste Aufteilung oder Umschichtungsplan).</p>
+  - popover:
+      description: <p>Wähle den globalen Vermögenswert für diese Rente deines Partners oder deiner Partnerin.</p><p>Mit <b>Mix...</b> kannst du das Vorsorgekapital im Zeitverlauf auf zwei Anlageinstrumente aufteilen (feste Aufteilung oder Umschichtungsplan).</p>
+  - popover:
+      description: '<p>Die jährliche Gebühr, die dein Rentenanbieter für die Verwaltung deines Vorsorgekapitals erhebt. Standardwert: ${investmentType.defaultFeeText}.</p>'
+  - popover:
+      description: '<p>Die jährliche Gebühr, die der Rentenanbieter deiner Partnerin oder deines Partners für die Verwaltung des Vorsorgekapitals erhebt. Standardwert: ${investmentType.defaultFeeText}.</p>'
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: "<p>Begrenzung deines Rentenbeitrags. Die Steuerentlastung gilt nur bis zur jährlichen Obergrenze des aktuellen Steuermodells.<ul><li><b>Ja</b>: Beiträge auf die inflationsbereinigte Obergrenze von ${taxRules.pensionRules.contributionLimits.annualCap,currency} begrenzen.</li><li><b>Nein</b>: Beträge oberhalb der Obergrenze von ${taxRules.pensionRules.contributionLimits.annualCap,currency} versteuern.</li><li><b>Arbeitgeberanteil</b>: Nur so viel einzahlen, wie dein Arbeitgeber in gleicher Höhe beisteuert (z. B. 4\_% von dir + 4\_% vom Arbeitgeber).</li></ul></p>"
+  - popover:
+      description: "<p>Lege die Reihenfolge der Entnahmen aus deinen Vermögenswerten fest:</p><ul><li>Ziehe die Einträge an die gewünschte Position. Der oberste Eintrag wird zuerst verwendet.</li><li>Die Prioritäten bestimmen, wie du deine Ausgaben deckst, wenn dein Einkommen nicht ausreicht (z.\_B. bei Entnahmen im Ruhestand).</li></ul>"
+  - popover:
+      description: <p>Hier schätzt du ein, wie sich die Wirtschaft in Zukunft im Durchschnitt entwickeln wird.</p><p>Mit dem Schalter oben rechts wechselst du zwischen festen und variablen Wachstumsraten.</p><p>Du kannst vorsichtige Wachstumsannahmen eingeben, um dein Szenario einem Stresstest zu unterziehen.</p>
+  - popover:
+      description: <p>Modus mit festen Wachstumsraten.</p><p>In diesem Modus verwendet die Simulation feste Wachstumsraten ohne Volatilität. So erhältst du ein einzelnes, vorhersehbares Ergebnis auf Grundlage der von dir angegebenen Wachstumsraten. Die Felder für die Volatilität sind in diesem Modus ausgeblendet.</p>
+  - popover:
+      description: "<p>Modus mit variablen Wachstumsraten.</p><p>In diesem Modus führt der Simulator Hunderte von Simulationsläufen mit Wachstumsraten durch, die entsprechend der von dir angegebenen Volatilität schwanken. Statt eines einzelnen Ergebnisses erhältst du eine Erfolgswahrscheinlichkeit, die Unsicherheit und Schwankungen an den Märkten berücksichtigt. Mindestens ein Wert für die Volatilität muss über 0\_% liegen.</p>"
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate von <b>${investmentType.label}</b>, unabhängig von der Inflation.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>Die erwartete Standardabweichung der jährlichen Wachstumsrate von <b>${investmentType.label}</b>.</p><p>Dieses Feld wird nur im Simulationsmodus mit variablen Wachstumsraten verwendet.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate von <b>${investmentType.label}</b>, unabhängig von der Inflation.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>Die erwartete Standardabweichung der jährlichen Wachstumsrate von <b>${investmentType.label}</b>.</p><p>Dieses Feld wird nur im Simulationsmodus mit variablen Wachstumsraten verwendet.</p><p>${investmentType.helpText}</p>
+  - defaultTooltip: Die voreingestellte Inflationsrate [für ${countryName}] auf Grundlage historischer Daten aus 20 Jahren und einer kurzfristigen Prognose.
+    popover:
+      description: "<p>Die erwartete durchschnittliche jährliche Inflationsrate.</p><p>Zentralbanken in stabilen Volkswirtschaften streben eine jährliche Inflationsrate von 2\_% bis 3\_% an. Schocks wie Pandemien oder Kriege führen jedoch eher zu Abweichungen nach oben.</p><p>Tipp: Aktiviere im Menü (☰) den Schalter „Wert in heutiger Kaufkraft“, um alle hochgerechneten Werte in heutiger Kaufkraft anzuzeigen. So kannst du die tatsächliche Kaufkraft über die Jahre hinweg leichter einschätzen.</p>"
+  - popover:
+      description: <p>Füge die Ereignisse hinzu, aus denen dein Szenario besteht, entferne oder bearbeite sie.</p><ul><li>Ein Ereignis ist alles, was zeitlich begrenzt ist und finanzielle Auswirkungen hat, etwa Einkommen, Ausgaben oder ein Börsencrash.</li><li>Wähle einen Ereignistyp aus und drücke auf „Hilfe“ oder die Taste „?“, um Details zu erfahren.</li><li>Du kannst den Ereignisassistenten zum Erstellen von Ereignissen nutzen und zwischen Tabellen- und Kartenansicht wechseln.</li><li>Sortiere ⇅ die Tabelle, indem du auf eine Spaltenüberschrift klickst.</li></ul>
+  - popover:
+      description: <p>Klicke auf diese Schaltfläche, um den Ereignisassistenten zu starten, der dir beim Ausfüllen eines leeren Ereignisses hilft.</p>
+  - popover:
+      description: '<p>Wähle aus, welchen Ereignistyp diese Zeile darstellt: Einkommen, Ausgabe, Immobilie, Börsencrash usw. Die anderen Felder passen sich automatisch deiner Auswahl an.</p>'
+  - popover:
+      description: <p>Mit „Keine Aktion“ kannst du ein Ereignis deaktivieren, ohne es zu löschen.</p><p>Wenn du diese Option auswählst, berücksichtigt die Simulation das Ereignis nicht.</p>
+  - popover:
+      description: <p>Dein Bruttogehalt.</p><p>Je nach deinem Beitragssatz kann ein Teil dieses Gehalts in deine private Rente fließen.</p>
+  - popover:
+      description: <p>Gib dein Bruttogehalt ein.</p><p>Für dieses Gehalt fallen keine Beiträge zur privaten Rente an. Eine automatische Aufnahme in die betriebliche Altersvorsorge ist dennoch möglich.</p>
+  - popover:
+      description: <p>Das Bruttogehalt deiner Partnerin oder deines Partners.</p><p>Je nach dem persönlichen Beitragssatz kann ein Teil dieses Gehalts in die private Rente deiner Partnerin oder deines Partners fließen.</p>
+  - popover:
+      description: <p>Gib das Bruttogehalt deines Partners oder deiner Partnerin ein.</p><p>Für dieses Gehalt fallen keine Beiträge zur privaten Rente an. Eine automatische Aufnahme in die betriebliche Altersvorsorge ist dennoch möglich.</p>
+  - popover:
+      description: <p>Der Bruttowert der Restricted Stock Units, auf die du im jeweiligen Jahr einen unverfallbaren Anspruch erwirbst. Manche Arbeitgeber gewähren sie als Teil der Vergütung.</p>
+  - popover:
+      description: <p>Die Bruttomieteinnahmen aus einer verknüpften Immobilie.</p>
+  - popover:
+      description: <p>Eine betriebliche Altersversorgung, die dir im Ruhestand ein festes Einkommen sichert.</p>
+  - popover:
+      description: <p>Mit diesem Ereignis kannst du Nettoeinkommen hinzufügen, etwa aus einer Schenkung oder einer Erbschaft.</p><p>Dabei wird davon ausgegangen, dass alle anfallenden Steuern bereits bezahlt sind. Du kannst dieses Ereignis daher flexibel einsetzen, um dein Einkommen um einen Geldbetrag zu erhöhen.</p>
+  - popover:
+      description: <p>Eine Ausgabe. Du kannst ein Ereignis für deine gesamten jährlichen Lebenshaltungskosten hinzufügen und weitere für vorübergehende oder einmalige Ausgaben wie Studiengebühren oder einen Autokauf.</p>
+  - popover:
+      description: <p>Ein Börsencrash oder eine Spekulationsblase am Aktienmarkt. Mit diesem Ereignis kannst du deinen Plan einem Stresstest unterziehen.</p>
+  - popover:
+      description: <p>Das Eigentum an einer Immobilie.</p><p>Wenn du den Kauf finanzierst, füge auch ein Ereignis vom Typ „Hypothekendarlehen“ hinzu und verknüpfe es über das Auswahlfeld in der Spalte „Name“ der betreffenden Zeilen mit der Immobilie. Oder nutze den Ereignisassistenten, der beide Ereignisse zusammen erstellt.</p>
+  - popover:
+      description: <p>Ein Hypothekendarlehen für eine Immobilie.</p><p>Wähle über das Auswahlfeld in der Spalte „Name“ die Immobilie aus, zu der dieses Hypothekendarlehen gehört. Oder nutze den Ereignisassistenten, der die Ereignisse für den Immobilienkauf und das Hypothekendarlehen zusammen erstellt. </p>
+  - popover:
+      description: <p>Eine Sondertilgung zusätzlich zu den regulären Hypothekenraten.</p>
+  - popover:
+      description: <p>Ein einmaliges Ereignis zur vollständigen Tilgung eines Hypothekendarlehens. Damit wird die gesamte Restschuld beglichen.</p>
+  - popover:
+      description: <p>Eine Umkehrhypothek, bei der du Geld ausgezahlt bekommst und gleichzeitig eine durch den Immobilienwert besicherte Schuld aufbaust.</p>
+  - popover:
+      description: <p>Ein Umzug ins Ausland. Dieses Ereignis ändert deinen Ansässigkeitsstaat in einem bestimmten Alter und prüft die betroffenen Ereignisse auf Probleme mit der Währung, der Länderzuordnung und der Aufteilung der Zeiträume.</p>
+  - popover:
+      description: <p>Der Name des Ereignisses.</p><p>In gewöhnlichen Textfeldern kannst du zur eigenen Orientierung eine beliebige Bezeichnung eingeben.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Keine Aktion“ werden alle Felder ignoriert.</p>
+  - popover:
+      description: <p>Die Bezeichnung der Mieteinnahmen.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Die Bezeichnung deines Gehalts.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Gib dieser Stelle einen Namen.</p><p>Damit kannst du das Gehalt ohne Beiträge zur privaten Rente erkennen.</p>
+  - popover:
+      description: <p>Die Bezeichnung des Gehalts deiner Partnerin oder deines Partners.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Gib der Stelle deines Partners oder deiner Partnerin einen Namen.</p><p>Damit kannst du das Gehalt ohne Beiträge zur privaten Rente erkennen.</p>
+  - popover:
+      description: <p>Die Bezeichnung des RSU-Einkommens.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Die Bezeichnung des Einkommens aus einer leistungsorientierten betrieblichen Altersversorgung.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Die Bezeichnung des steuerfreien Einkommens.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Die Bezeichnung der Ausgabe.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Der Name des Aktienmarktereignisses.</p><p>Du kannst den Namen frei wählen. Er dient nur deiner Orientierung.</p>
+  - popover:
+      description: <p>Der Name der Immobilie.</p><p>Du kannst den Namen frei wählen. Ereignisse rund um das Hypothekendarlehen werden über ihr Auswahlfeld in der Spalte „Name“ mit dieser Immobilie verknüpft.</p>
+  - popover:
+      description: <p>In dieser Zelle wählst du die verknüpfte Immobilie aus.</p><p>Wähle aus der Dropdown-Liste die Immobilie aus, zu der dieses Hypothekendarlehen gehört.</p>
+  - popover:
+      description: <p>In dieser Zelle wählst du das verknüpfte Hypothekendarlehen bzw. die verknüpfte Immobilie aus.</p><p>Wähle aus, für welches Hypothekendarlehen diese Sondertilgung gelten soll.</p>
+  - popover:
+      description: <p>In dieser Zelle wählst du das verknüpfte Hypothekendarlehen bzw. die verknüpfte Immobilie aus.</p><p>Wähle aus, welches Hypothekendarlehen du damit vollständig tilgen möchtest.</p>
+  - popover:
+      description: <p>In dieser Zelle wählst du die verknüpfte Immobilie aus.</p><p>Wähle die Immobilie aus, an die diese Umkehrhypothek gebunden ist.</p>
+  - popover:
+      description: <p>In dieser Zelle wählst du das Zielland aus.</p><p>Wähle das Land aus, in das du umziehst. Ab dem Alter, in dem du umziehst, wendet der Simulator das Steuer- und Wirtschaftsmodell dieses Landes an.</p>
+  - popover:
+      description: <p>In dieser Zelle wählst du das Zielland aus.</p><p>Wähle das Land aus, in das du umziehst. Ab dem Alter, in dem du umziehst, wendet der Simulator die Steuer- und Wirtschaftsregeln dieses Landes an.</p>
+  - popover:
+      description: '<p>Der jährliche Betrag für das Ereignis in heutiger Kaufkraft.</p><p>Gib bei „Immobilien“ den Betrag ein, den du beim Kauf aus eigenen Mitteln zahlst: den vollen Kaufpreis bei einem Barkauf oder die Anzahlung bei einer Finanzierung. Gib bei „Hypothekendarlehen“ den Betrag ein, den du jährlich zurückzahlst.</p>'
+  - popover:
+      description: <p>Die einmaligen Kosten für den Umzug ins Ausland.</p><p>Gib 0 ein, wenn du keine Umzugskosten erwartest.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Keine Aktion“ werden alle Felder ignoriert.</p>
+  - popover:
+      description: <p>Die jährlichen Bruttomieteinnahmen aus der vermieteten Immobilie in heutiger Kaufkraft.</p>
+  - popover:
+      description: <p>Dein Bruttojahresgehalt in heutiger Kaufkraft.</p>
+  - popover:
+      description: <p>Dein Bruttojahresgehalt in heutiger Kaufkraft. Für dieses Gehalt fallen keine Beiträge zur privaten Rente an. Es kann die Voraussetzungen für die automatische Aufnahme in die betriebliche Altersvorsorge erfüllen.</p>
+  - popover:
+      description: <p>Das Bruttojahresgehalt deiner Partnerin oder deines Partners in heutiger Kaufkraft.</p>
+  - popover:
+      description: <p>Das Bruttojahresgehalt deines Partners oder deiner Partnerin in heutiger Kaufkraft. Für dieses Gehalt fallen keine Beiträge zur privaten Rente an. Es kann die Voraussetzungen für die automatische Aufnahme in die betriebliche Altersvorsorge erfüllen.</p>
+  - popover:
+      description: <p>Der Bruttowert der im jeweiligen Jahr unverfallbar werdenden Restricted Stock Units in heutiger Kaufkraft.</p>
+  - popover:
+      description: <p>Das jährliche Bruttoeinkommen aus der leistungsorientierten Altersversorgung in heutiger Kaufkraft.</p>
+  - popover:
+      description: <p>Das jährliche steuerfreie Einkommen in heutiger Kaufkraft.</p>
+  - popover:
+      description: <p>Die jährliche Ausgabe in heutiger Kaufkraft.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Aktienmarkt“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Die Anzahlung für die Immobilie in heutiger Kaufkraft.</p><p>Wenn du die Immobilie ohne Hypothekendarlehen kaufst, gib hier den vollen Kaufpreis ein.</p>
+  - popover:
+      description: <p>Der Betrag, den du jährlich für das Hypothekendarlehen zurückzahlst, in heutiger Kaufkraft.</p><p>Du kannst die monatliche Hypothekenrate mit einem Online-Hypothekenrechner ermitteln und mit 12 multiplizieren. Oder du lässt den Wert vom Ereignisassistenten berechnen.</p>
+  - popover:
+      description: <p>Der zusätzliche Betrag, den du jährlich über die regulären Hypothekenraten hinaus zahlst.</p>
+  - popover:
+      description: <p>Der einmalige Betrag für die vollständige Tilgung des Hypothekendarlehens (wird bei Änderungen der Konditionen des verknüpften Hypothekendarlehens automatisch aktualisiert). Du kannst diesen Wert mit dem Ereignisassistenten berechnen.</p>
+  - popover:
+      description: <p>Die jährliche Auszahlung aus der Umkehrhypothek. Du kannst diesen Wert mit dem Ereignisassistenten berechnen.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Ereignis beginnt.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem du in das neue Land ziehst.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Keine Aktion“ werden alle Felder ignoriert.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem du das Einkommen beziehst.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem das Gehalt gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem das Gehalt gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem das Gehalt gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem das Gehalt gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem du Einkommen aus RSU beziehst.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem du Einkommen aus der leistungsorientierten Altersversorgung beziehst.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem du das steuerfreie Einkommen beziehst.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, ab dem die Ausgabe anfällt.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Aktienmarktereignis beginnt.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem die Immobilie gekauft wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Hypothekendarlehen beginnt. Es muss mit der Angabe „Ab {{age_or_year}}“ beim zugehörigen Ereignis vom Typ „Immobilien“ übereinstimmen.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem die Sondertilgungen beginnen.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Hypothekendarlehen mit einer Einmalzahlung vollständig getilgt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem die Auszahlungen aus der Umkehrhypothek beginnen.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, bis zu dem das Ereignis andauert (einschließlich).</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Umzug ins Ausland“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Keine Aktion“ werden alle Felder ignoriert.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem du zum letzten Mal Mieteinnahmen erhältst.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Gehalt zum letzten Mal gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Gehalt zum letzten Mal gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Gehalt zum letzten Mal gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem das Gehalt zum letzten Mal gezahlt wird.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem du zum letzten Mal Einkommen aus RSU beziehst.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem du zum letzten Mal Einkommen aus der leistungsorientierten Altersversorgung beziehst. Du kannst das Feld leer lassen, wenn du nicht vorhast, deine Ansprüche auf eine andere Form der Altersversorgung zu übertragen.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem du zum letzten Mal das steuerfreie Einkommen beziehst.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem die Ausgabe zum letzten Mal anfällt.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, bis zu dem das Aktienmarktereignis andauert (einschließlich).</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, bis zu dem du die Immobilie behältst (einschließlich).</p><p>Bei der Berechnung des Gesamtwerts der Immobilie werden die Rückzahlungen des Hypothekendarlehens und die erwartete Wertsteigerung berücksichtigt. Die Immobilie wird nach dem hier angegebenen {{age_or_year}} verkauft. Der Erlös wird gemäß deiner gewählten Anlageaufteilung angelegt oder im Folgejahr für den Kauf einer anderen Immobilie verwendet.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem die letzte Rate für das Hypothekendarlehen gezahlt wird. Dieser Zeitpunkt darf nicht nach dem Verkauf der zugehörigen Immobilie liegen.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem zum letzten Mal Sondertilgungen geleistet werden.</p>
+  - popover:
+      description: <p>Bei Ereignissen zur vollständigen Tilgung eines Hypothekendarlehens wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Das {{age_or_year}}, in dem du zum letzten Mal Auszahlungen aus der Umkehrhypothek erhältst.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des Ereignisses.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p><p>Gib bei Ereignissen vom Typ „Aktienmarkt“ die prozentuale Veränderung des Aktienmarkts über den gesamten angegebenen Zeitraum ein. Dieser Wert ersetzt für diesen Zeitraum alle Wachstumsraten, die du im Bereich „Wirtschaft“ eingegeben hast.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Umzug ins Ausland“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Keine Aktion“ werden alle Felder ignoriert.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate der Mieteinnahmen.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des Gehalts.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des Gehalts.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des Gehalts.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des Gehalts.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des RSU-Einkommens.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des Einkommens aus einer leistungsorientierten Rente.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate des steuerfreien Einkommens.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: <p>Die erwartete durchschnittliche jährliche Wachstumsrate der Ausgabe.</p><p>Wenn du das Feld leer lässt, wird die Inflationsrate verwendet.</p>
+  - popover:
+      description: "<p>Der Prozentsatz, um den der Markt im angegebenen Zeitraum insgesamt fällt oder steigt.</p><p>Um beispielsweise einen Dotcom-Crash des S&P500 im Alter von 30 Jahren zu simulieren, gibst du 30 als Anfangsalter, 35 als Endalter und -40\_% als Satz ein (der Markt verlor in zwei Jahren rund 40\_%). Dadurch wird das in den Wirtschaftseinstellungen angegebene Marktwachstum für diese beiden Jahre durch einen Rückgang von rund 29\_% pro Jahr ersetzt. Für einen anhaltenden Kursanstieg gibst du eine positive Wachstumsrate ein.</p><p>Denk daran, dass hohe Volatilitätswerte bereits Blasen und Crashs beinhalten. Es ist aber interessant zu sehen, was passiert, wenn der Crash zum ungünstigsten Zeitpunkt eintritt, beispielsweise [genau bei deinem Renteneintritt](https://en.wikipedia.org/wiki/Retirement_spend-down){sequence risk,retirement,withdrawal,market,returns}.</p>"
+  - popover:
+      description: <p>Die erwartete jährliche Wertsteigerungsrate der Immobilie.</p><p>Bei Immobilien, die du bereits gekauft hast, kannst du die Wertsteigerung anhand des ursprünglichen Kaufpreises und des aktuellen Marktwerts berechnen.</p>
+  - popover:
+      description: <p>Der Zinssatz des Hypothekendarlehens.</p><p>Diesen Wert kannst du mit einem Online-Hypothekenrechner ermitteln.</p>
+  - popover:
+      description: <p>Bei Ereignissen zur Sondertilgung eines Hypothekendarlehens wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen zur vollständigen Tilgung eines Hypothekendarlehens wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Der Zinssatz der Umkehrhypothek, der auf die ausstehende Darlehenssumme angewendet wird.</p>
+  - popover:
+      description: <p>Gib bei Gehaltsereignissen an, welchen Prozentsatz deiner Rentenbeiträge dein Arbeitgeber zusätzlich einzahlt.</p><p>Viele Arbeitgeber zahlen bis zu einem bestimmten Prozentsatz deines Gehalts einen Beitrag in gleicher Höhe wie du.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Keine Aktion“ werden alle Felder ignoriert.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Mieteinnahmen“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Der Prozentsatz deines Gehalts, bis zu dem dein Arbeitgeber deine Beiträge zur privaten Rente in gleicher Höhe ergänzt.</p><p>Viele Arbeitgeber zahlen bis zu einem bestimmten Prozentsatz deines Gehalts einen Beitrag in gleicher Höhe wie du. Wenn du weniger einzahlst, zahlt dein Arbeitgeber ebenfalls nur diesen Betrag ein. Wenn dein Arbeitgeber das nicht anbietet, lass das Feld leer oder gib 0 ein.</p>
+  - popover:
+      description: <p>Für dieses Gehalt gibt es keinen Arbeitgeberzuschuss zu den Beiträgen zur privaten Rente.</p>
+  - popover:
+      description: <p>Der Prozentsatz des Gehalts, bis zu dem der Arbeitgeber deiner Partnerin oder deines Partners die Beiträge zur privaten Rente in gleicher Höhe ergänzt.</p><p>Viele Arbeitgeber ergänzen die Beiträge deiner Partnerin oder deines Partners bis zu einem bestimmten Prozentsatz des Gehalts in gleicher Höhe. Wenn deine Partnerin oder dein Partner weniger einzahlt, zahlt der Arbeitgeber ebenfalls nur diesen Betrag ein. Wenn der Arbeitgeber das nicht anbietet, lass das Feld leer oder gib 0 ein.</p>
+  - popover:
+      description: <p>Für dieses Gehalt gibt es keinen Arbeitgeberzuschuss zu den Beiträgen zur privaten Rente.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „RSU-Einkommen“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Leistungsorientierte Rente“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Steuerfreies Einkommen“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Ausgabe“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Aktienmarkt“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Immobilien“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Hypothekendarlehen“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen zur Sondertilgung eines Hypothekendarlehens wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen zur vollständigen Tilgung eines Hypothekendarlehens wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Bei Ereignissen vom Typ „Umkehrhypothek“ wird dieses Feld nicht verwendet.</p>
+  - popover:
+      description: <p>Klicke auf das Symbol ⇅, um die Tabelle dauerhaft nach einer beliebigen Spalte zu sortieren. Klicke einmal für aufsteigende Sortierung ▲, zweimal für absteigende Sortierung ▼ und ein drittes Mal, um die Sortierung aufzuheben.</p>
+  - popover:
+      description: <p>Wechsle zu dieser Ansicht, um die Ereignisse als Tabelle anzuzeigen.</p><p>Diese Ansicht ist ideal für größere Bildschirme und wenn du dich mit den Ereignissen bereits gut auskennst. Sie ähnelt einer Tabellenkalkulation, in der du alle Daten auf einen Blick siehst und direkt bearbeiten kannst.</p>
+  - popover:
+      description: <p>Wechsle zu dieser Ansicht, um die Ereignisse als aufklappbare Bereiche anzuzeigen.</p><p>Diese Ansicht eignet sich besonders für kleinere Bildschirme oder wenn du dich gerade erst mit den Ereignissen vertraut machst. Im aufgeklappten Zustand ähneln die Ereignisdetails einem Formular mit eindeutigen Feldbezeichnungen, die dir helfen, den Zweck der einzelnen Felder zu verstehen.</p>
+  - popover:
+      description: "<p>Wechsle zu dieser Ansicht, um Beginn und Ende der Ereignisse als Altersangaben anzuzeigen.</p><p>Im Einzelmodus beziehen sich alle Ereignisse auf dein Alter. Im Paarmodus beziehen sich einige Ereignisse auf das Alter der anderen Person (z.\_B. deren Gehalt). Um zu prüfen, welchem Jahr eine Altersangabe entspricht, wechsle in den Jahresmodus oder bewege den Mauszeiger über ein Altersfeld. Ein Tooltip zeigt dir das entsprechende Jahr an.</p>"
+  - popover:
+      description: <p>Wechsle zu dieser Ansicht, um Beginn und Ende der Ereignisse als Jahresangaben anzuzeigen.</p><p>Um in diesem Modus zu sehen, welches Alter einem bestimmten Jahr entspricht, bewege den Mauszeiger über ein Jahresfeld. Ein Tooltip zeigt dir das entsprechende Alter an. Je nach Ereignistyp und abhängig davon, ob du den Einzelmodus oder den Paarmodus verwendest, kann das dein Alter oder das der anderen Person sein.</p>
+  - popover:
+      description: '<p>Deine finanziellen Hochrechnungen im Zeitverlauf.</p><ul><li><strong>Cashflow</strong>: Einkommen und Ausgaben nach Kategorie, mit einer Linie für deinen Netto-Cashflow und einer weiteren für deine Gesamtausgaben.</li><li><strong>Vermögenswerte</strong>: Wachstum deines Vermögens und dessen Verteilung auf verschiedene Arten von Vermögenswerten.</li></ul>'
+  - popover:
+      description: <p>Der <strong>Cashflow</strong> umfasst das Geld, das deinem Haushalt jedes Jahr zufließt und aus ihm abfließt. Wenn mehr Geld zufließt als abfließt, kannst du die Differenz sparen oder anlegen. Wenn weniger Geld zufließt, musst du den Fehlbetrag aus deinen Vermögenswerten decken.</p><p>Dieses Diagramm schlüsselt dein Einkommen auf und vergleicht die gesamten Zuflüsse und Abflüsse im Zeitverlauf.</p><p>Bei Szenarien mit mehreren Währungen werden die Beträge in der einheitlichen Anzeige anhand des FX-Modells des Simulators umgerechnet. Bewege den Mauszeiger über die Datenpunkte, um die Beträge in der ursprünglichen Währung zu sehen.</p>
+  - popover:
+      description: <p><strong>Vermögenswerte</strong> sind Dinge, die dir gehören und einen finanziellen Wert haben, etwa Bargeld, Geldanlagen, Renten und Immobilien. Während der Cashflow die Geldbewegungen innerhalb eines Jahres erfasst, zeigen die Vermögenswerte, was du zum jeweiligen Zeitpunkt angesammelt hast.</p><p>Dieses Diagramm zeigt, wie sich der Wert und die Zusammensetzung deiner Vermögenswerte laut Hochrechnung im Laufe der Zeit verändern.</p><p>Bei Szenarien mit mehreren Währungen werden die Beträge in der einheitlichen Anzeige anhand des FX-Modells des Simulators umgerechnet. Bewege den Mauszeiger über die Datenpunkte, um die Beträge in der ursprünglichen Währung zu sehen.</p>
+  - popover:
+      description: <p>Die vom Simulator berechneten Zahlen für jedes einzelne Jahr von deinem aktuellen Alter bis zum Endalter.</p><p>Auf kleineren Bildschirmen ist die Tabelle ausgeblendet. Tippe auf „Trotzdem anzeigen“, um sie einzublenden.</p><p>Bewege den Mauszeiger über eine Zelle mit einem kleinen „i“, klicke darauf oder tippe darauf, um einen Tooltip mit detaillierteren Informationen anzuzeigen.</p><p>Bei Szenarien mit mehreren Währungen werden die Beträge in der einheitlichen Anzeige anhand des FX-Modells des Simulators umgerechnet.</p>
+  - popover:
+      description: <p>Ändere das Farbschema zum Hervorheben der Zeilen in der Datentabelle.</p><p>Mit verschiedenen Farbschemata kannst du unterschiedliche Aspekte deines Finanzplans sichtbar machen, etwa Muster im Cashflow und mögliche Problembereiche. Die Tabellenzeilen werden anhand der Finanzdaten des jeweiligen Jahres eingefärbt. Um mehr über die einzelnen Farbschemata zu erfahren, klicke auf das Symbol und bewege den Mauszeiger über den Namen des jeweiligen Farbschemas.</p>
+  - popover:
+      description: <p>Exportiere die Datentabelle der Simulation als CSV-Datei.</p><p>So kannst du die detaillierten Finanzdaten für jedes einzelne Jahr speichern und in Tabellenkalkulationsprogrammen wie Excel oder Google Sheets analysieren.</p>
+  - popover:
+      title: Rundgang abgeschlossen!
+      description: |
+        <p><b>Herzlichen Glückwunsch!</b> Du hast den Rundgang durch das Finance Simulation Lab abgeschlossen.</p> <p>Denk daran, dass du jederzeit Hilfe aufrufen kannst, wenn du beim Ausfüllen eines Feldes unsicher bist. Klicke dazu auf „Hilfe“ oder drücke die Taste „?“.</p> <p><b>Viel Spaß beim Planen!</b> 🎯</p>
+      demoEpilogue: |
+        <p>Du hast dir einen Beispielplan angesehen. Wähle „Neu“, wenn du bereit bist, deinen eigenen Plan zu erstellen.</p>
+      prevBtnText: Zurück
+      nextBtnText: Fertig
+CoreCopy:
+  common:
+    unknown: Unbekannt
+    unknownCountry: Unbekanntes Land
+  status:
+    running: Läuft
+    runningProgress: Läuft...
+    success: Erfolgreich!
+    monteCarloSuccess: "{percent}\_% erfolgreich"
+    madeItTo: Bis zum Alter von {age} Jahren geschafft
+    failedAtAge: Mit {age} Jahren gescheitert
+    checkErrors: Fehler prüfen
+    initializing: Wird initialisiert
+    preparingToSave: Speichern wird vorbereitet
+  errors:
+    configurationLoad: Konfigurationsdatei kann nicht geladen werden
+    globalTaxModelLoad: Konfigurationsdatei für das globale Steuermodell kann nicht geladen werden
+    missingRulesetCurrency: 'Währung im Regelwerk für folgendes Land fehlt: {country}'
+    currencyCountryMismatch: 'Währung und Land stimmen nicht überein: {currency} passt nicht zu {country} ({expectedCurrency})'
+    currencyConversion: Währungsumrechnung fehlgeschlagen – prüfe die Wirtschaftsdaten für die Umrechnung von {sourceCurrency} in {targetCurrency}
+    noCachedRulesetCountry: 'Für die Währung {currency} wurde kein Land mit zwischengespeichertem Regelwerk gefunden (bevorzugtes Land: {preferredCountry})'
+    startCountryRequired: StartCountry ist erforderlich
+    unknownRelocationCountry: 'Unbekanntes Zielland für den Umzug ins Ausland: {countries}'
+    missingCountryInputs: Länderspezifische Eingaben fehlen ({details})
+    missingCountryAllocations: 'Anlageaufteilungen: {countries}'
+    missingCountryPensionContributions: 'Rentenbeiträge: {countries}'
+    economicRegimeConfiguration: Die Konfiguration der Wirtschaftslagen konnte nicht geladen werden.
+    definedBenefitTaxModelUnsupported: 'Fehler im Steuermodell: Leistungsorientierte Renten werden in {country} nicht unterstützt.'
+    definedBenefitTaxTreatmentUnknown: 'Fehler im Steuermodell: Unbekannte DBI-Behandlung „{treatment}“.'
+  notifications:
+    taxModelUpdatedTitle: 'Steuermodell für {country} aktualisiert:'
+  modes:
+    age: Alter
+    year: Jahr
+  fields:
+    pensionContributionPercentage: Rentenbeitragssatz
+    partnerPensionContributionPercentage: Rentenbeitragssatz (Partner)
+    wrapperFee: Gebühr für die Anlageform
+  investmentBaseTypes:
+    globalEquity:
+      label: Aktienmärkte
+      shortLabel: Aktienmärkte
+      mixLabel: Akt.
+      helpText: "Steht für breit gestreute Aktienanlagen wie globale Indexfonds oder ETFs. Zum Vergleich lag die durchschnittliche Wachstumsrate des S&P500 in den letzten 30 Jahren bei rund 10\_%."
+    globalBonds:
+      label: Anleihemärkte
+      shortLabel: Anleihemärkte
+      mixLabel: Anl.
+      helpText: Steht für breit gestreute Geldanlagen in Staats- oder Unternehmensanleihen. Anleihen bieten in der Regel niedrigere Renditen als Aktien, weisen aber eine geringere Volatilität auf.
+  eventTypes:
+    noOperation: 'Ohne Wirkung: Die Simulation ignoriert ein Ereignis, ohne dass du die Zeile entfernen musst'
+    salarySingle: Gehalt
+    salaryP1: Gehalt (du)
+    salaryNoPensionSingle: Gehalt (ohne private Rente)
+    salaryNoPensionP1: Dein Gehalt (ohne private Rente)
+    salaryP2: Gehalt (Partner, rentenfähig)
+    salaryNoPensionP2: Gehalt von P2 (ohne private Rente)
+    rsuIncome: RSU-Einkommen
+    rentalIncome: Mieteinnahmen
+    definedBenefitIncome: Leistungsorientierte Rente
+    taxFreeIncome: Steuerfreies Einkommen
+    expense: Ausgabe
+    realEstate: Immobilien
+    mortgage: Hypothekendarlehen
+    mortgageOverpay: Sondertilgung
+    mortgagePayoff: Vollständige Tilgung
+    reverseMortgage: Umkehrhypothek
+    stockMarket: Aktienmarkt
+    relocation: Umzug ins Ausland
+  validation:
+    requiredField: Pflichtfeld
+    customPercent: "Gib für {field} einen Prozentsatz von 0\_% bis {max}\_% ein."
+    occupationalPensionMinimumAge: Nur mit einer betrieblichen Altersvorsorge kannst du vor deinem {age}. Geburtstag in den Ruhestand gehen.
+    privatePensionMinimumAge: Bei privaten Renten ist der Renteneintritt in der Regel erst ab {age} Jahren möglich.
+    p1RetirementAgeRequired: Für Person 1 ist das Renteneintrittsalter erforderlich, wenn das aktuelle Alter angegeben ist.
+    p1CurrentAgeRequired: Für Person 1 ist das aktuelle Alter erforderlich, wenn das Renteneintrittsalter angegeben ist.
+    p2CurrentAgeRequired: Wenn du Angaben zu Person 2 machst, musst du auch das aktuelle Alter von Person 2 angeben.
+    p2RetirementAgeRequired: Wenn du Angaben zu Person 2 machst, musst du auch das Renteneintrittsalter von Person 2 angeben.
+    preLaunchHolding: '{label} ist ab {year} verfügbar. Gib als Anfangsbestand 0 ein. Du kannst weiterhin künftige Ersparnisse zuweisen.'
+    allocationsMaximum: "Die Anlageaufteilung für {labels} darf insgesamt 100\_% nicht überschreiten"
+    volatilityRequired: "Bei variablem Wachstum muss mindestens ein Volatilitätswert über 0\_% liegen"
+    volatilityRequiredForAssets: "Bei variablem Wachstum muss mindestens ein Volatilitätswert (Rente, {labels}) > 0\_% sein"
+    eventMissingColon: 'Ungültiges Ereignisformat: Doppelpunkt fehlt.'
+    invalidEventType: 'Ungültiger Ereignistyp. Gültige Typen: {validTypes}'
+    relocationDestinationRequired: Für den Umzug ins Ausland ist ein Zielland erforderlich.
+    propertyNameDuplicate: Der Immobilienname „{property}“ wird bereits verwendet. Jede Immobilie muss einen eindeutigen Namen haben.
+    propertyPurchaseMissing: Für „{property}“ wurde kein Ereignis zum Immobilienkauf gefunden.
+    propertyPurchaseMultiple: Es gibt mehrere Ereignisse zum Immobilienkauf mit dem Namen „{property}“. Behalte genau eines davon.
+    mortgageStartAge: Das Anfangsalter für das Hypothekendarlehen und den Immobilienkauf muss übereinstimmen.
+    mortgageEndAge: Das Endalter des Hypothekendarlehens darf nicht höher sein als das Alter beim Immobilienverkauf.
+    mortgageDuplicate: Für „{property}“ ist nur ein Ereignis vom Typ „Hypothekendarlehen“ zulässig.
+    mortgageOverpayRequiresMortgage: Eine Sondertilgung erfordert genau ein Ereignis vom Typ „Hypothekendarlehen“ für „{property}“.
+    mortgageOverpayStart: Die Sondertilgung ist erst ab Beginn des Hypothekendarlehens möglich.
+    mortgageOverpayEnd: Die Sondertilgung darf nicht über das Ende des Hypothekendarlehens hinausgehen.
+    mortgagePayoffRequiresMortgage: Eine vollständige Tilgung erfordert genau ein Ereignis vom Typ „Hypothekendarlehen“ für „{property}“.
+    mortgagePayoffOneOff: Die vollständige Tilgung des Hypothekendarlehens muss ein einmaliges Ereignis sein (Anfangs- und Endalter müssen übereinstimmen).
+    mortgagePayoffAge: Das Alter bei der vollständigen Tilgung muss mit dem Endalter des Hypothekendarlehens übereinstimmen.
+    mortgagePayoffDuplicate: Für „{property}“ ist nur ein Ereignis zur vollständigen Tilgung des Hypothekendarlehens zulässig.
+    reverseMortgageRequiresProperty: Eine Umkehrhypothek erfordert genau ein Ereignis zum Kauf der Immobilie „{property}“.
+    reverseMortgageStart: Die Umkehrhypothek darf nicht vor dem Immobilienkauf beginnen.
+    reverseMortgageEnd: Die Umkehrhypothek darf nicht über den Immobilienverkauf hinausgehen.
+    reverseMortgageOverlap: Die Umkehrhypothek beginnt, bevor das reguläre Hypothekendarlehen vollständig getilgt ist.
+    reverseMortgageDuplicate: Für „{property}“ ist nur ein Ereignis vom Typ „Umkehrhypothek“ zulässig.
+    rentalPropertyMissing: Für die Mieteinnahmen „{property}“ wurde kein Immobilienereignis gefunden.
+    rentalPropertyMultiple: Es wurden mehrere Immobilienereignisse mit dem Namen „{property}“ gefunden.
+    rentalIncomeStart: Die Mieteinnahmen dürfen nicht vor dem Immobilienkauf beginnen.
+    rentalIncomeEnd: Die Mieteinnahmen dürfen nicht über den Immobilienverkauf hinausgehen.
+    rentalIncomeDuplicate: Pro Immobilie ist nur ein Ereignis vom Typ „Mieteinnahmen“ zulässig. Für die Immobilie „{property}“ gibt es bereits eines.
+    eventEndBeforeStart: Das Ende ({mode}) darf nicht vor dem Beginn ({mode}) liegen
+    nonNegativeNumber: Gib eine gültige, nicht negative Zahl ein
+    eventTimeFarFuture: Das angegebene {mode} scheint sehr weit in der Zukunft zu liegen (in {years} Jahren)
+    eventTimeFarPast: Das angegebene {mode} scheint sehr weit in der Vergangenheit zu liegen (vor {years} Jahren)
+    targetAfterCurrentAge: Das Zielalter muss höher sein als das aktuelle Alter
+    p1PensionContributionOverMaximum: "Du kannst mehr als 100\_% einzahlen, erhältst aber für den darüber hinausgehenden Betrag keine Steuervergünstigung"
+    p2PensionContributionOverMaximum: "Person 2 kann mehr als 100\_% einzahlen, erhält aber für den darüber hinausgehenden Betrag keine Steuervergünstigung"
+    number: Gib eine gültige Zahl ein
+    percentageMinimum: '{field} darf nicht kleiner als {value}{unit} sein'
+    percentageMaximum: '{field} darf nicht größer als {value}{unit} sein'
+    eventRequired: "Mindestens ein Ereignis ist erforderlich (z.\_B. Gehalt oder Ausgaben)"
+    definedBenefitLinkedCountryUnsupported: Das Ereignis „{event}“ vom Typ „Leistungsorientierte Rente“ ist mit {linkedCountry} verknüpft. Dort wird DBI nicht unterstützt.
+    definedBenefitMissingOrigin: Das Ereignis „{event}“ vom Typ „Leistungsorientierte Rente“ wird in {residenceCountry} nicht unterstützt und ist nicht mit dem Land verknüpft, aus dem du zuletzt umgezogen bist.
+    definedBenefitStaleOrigin: Das Ereignis „{event}“ vom Typ „Leistungsorientierte Rente“ ist mit {linkedCountry} verknüpft. Nur DBI aus dem unmittelbaren Herkunftsland ({originCountry}) kann in {residenceCountry} fortgeführt werden.
+    definedBenefitResidenceUnsupported: Das Ereignis „{event}“ vom Typ „Leistungsorientierte Rente“ ist in {residenceCountry} nicht verfügbar, da dort DBI nicht unterstützt wird.
+  table:
+    pensionContributionShort: Rentenbeitr.
+    pensionContributionTooltip: Beiträge zu privaten Renten (ohne Arbeitgeberzuschuss)
+    foreignTaxLabel: '{label} ({country})'
+    foreignTaxTooltip: '{tooltip} an {country} gezahlt'
+    taxPaidToCountry: An {country} gezahlte Steuer
+  attribution:
+    people:
+      you: Du
+      partner: Dein Partner
+    descriptors:
+      labelWithDescriptor: '{label} {descriptor}'
+      salary: Gehalt
+      rsuIncome: RSU-Einkommen
+      rentalIncome: Mieteinnahmen
+      privatePensionIncome: Einkommen aus privater Rente
+      statePensionIncome: Einkommen aus staatlicher Rente
+      cashWithdrawal: Barentnahme
+      definedBenefitIncome: Einkommen aus leistungsorientierter Rente
+      pensionContribution: Rentenbeitrag
+      sharedHouseholdIncome: Gemeinsames Haushaltseinkommen
+      sourceForPerson: '{source} (P{person})'
+    income:
+      salary: Gehalt
+      rental: Mieteinnahmen
+      sharedHousehold: Gemeinsames Haushaltseinkommen
+      cashWithdrawal: Barentnahme
+    pension:
+      private: Private Rente
+      privateForPerson: Private Rente P{person}
+      state: Staatliche Rente
+      yourPrivate: Deine private Rente
+      partnerPrivate: Private Rente (P2)
+      yourState: Deine staatliche Rente
+      partnerState: Staatliche Rente (P2)
+      yourRelief: Steuerentlastung für deine Rentenbeiträge
+      partnerRelief: Steuerentlastung für Rentenbeiträge (P2)
+      lumpSum: Renteneinmalzahlung P{person}
+      lumpSumExcess: Übersteigender Teil der Renteneinmalzahlung P{person}
+      drawdown: Kapitalentnahme aus dem Vorsorgekapital P{person}
+      withdrawal: Entnahme aus dem Vorsorgekapital P{person}
+    investment:
+      income: '{label} – Einkommen'
+      disposalGain: '{label} – Veräußerungsgewinn'
+      sale: '{label} – Verkauf'
+      simulation: '{label} – Simulation'
+      deemedIncome: '{label} – Fiktives Einkommen'
+      accrual: '{label} – Aufgelaufener Ertrag'
+      interest: '{label} – Zinsen'
+      dividend: '{label} – Dividende'
+      deemedDisposal: Fiktive Veräußerung
+    realEstate:
+      sale: Verkauf ({property})
+      mortgageSettlement: Ablösung des Hypothekendarlehens ({property})
+      reverseMortgageSettlement: Ablösung der Umkehrhypothek ({property})
+      reverseMortgageWriteOff: Abschreibung der Restschuld aus der Umkehrhypothek ({property})
+      propertySale: Immobilienverkauf ({property})
+      propertySaleTax: Steuer auf den Immobilienverkauf ({property})
+      cashPurchase: Kauf aus Eigenmitteln ({property})
+      downpayment: Anzahlung ({property})
+      purchase: Kauf ({property})
+      relocation: Umzug ins Ausland ({event})
+      mortgage: Hypothekendarlehen ({property})
+      mortgagePayoff: Vollständige Tilgung ({property})
+      mortgageOverpay: Sondertilgung ({property})
+      reverseMortgage: Umkehrhypothek ({property})
+    tax:
+      generic: Steuer
+      incomeTax: Einkommensteuer
+      incomeTaxForSource: Einkommensteuer auf {source}
+      program: '{program} – Steuer'
+      programForSource: '{program} – Steuer auf {source}'
+      label: Steuer auf {label}
+      describedLabel: Steuer auf {label} ({descriptor})
+      interestWithholding: Quellensteuer auf Zinsen
+      dividendWithholding: Quellensteuer auf Dividenden
+      capitalGainsWithholding: Quellensteuer auf Veräußerungsgewinne
+      externalTax: Externe Steuer
+      withholding: Quellensteuer
+      annualWrapperTax: Jährliche Steuer auf die Anlageform
+      foreignTaxCredit: Anrechnung ausländischer Steuern
+      taxCredit: Steuergutschrift
+      returnClawback: Rückforderung bei Rückkehr
+      capitalGainsTax: Steuer auf Veräußerungsgewinne
+      cgtRelief: CGT-Ermäßigung
+      emigrationExitTax: Exit Tax bei Wegzug
+    capital:
+      bought: Gekauft
+      sold: Verkauft
+      principal: Eingesetztes Kapital
+      profitLoss: P/L
+      gains: Gewinne aus {label}
+      cash: Liquide Mittel
+      pensions: Renten
+      realEstate: Immobilien
+      realEstateCountry: Immobilien {country}
+      investment: Geldanlage {investment}
+    netIncome:
+      grossIncome: Bruttoeinkommen
+      cashWithdrawals: Entnahmen aus liquiden Mitteln
+      deductions: Abzüge
+EventWizards:
+  - eventType: SI
+    name: Einkommen
+    steps:
+      - stepId: incomeType
+        title: Einkommensart
+        content:
+          text: Um welche Art von Einkommen handelt es sich?
+          choices:
+            - value: salary
+              title: Gehalt
+              description: Regelmäßiges Einkommen aus einer Beschäftigung
+            - value: rsu
+              title: RSU
+              description: Bedingte Aktienzusagen
+            - value: rental
+              title: Vermietung
+              description: Mieteinnahmen aus einer Immobilie
+            - value: defined_benefit
+              title: Leistungszusage
+              description: Rente oder leistungsorientierter Vorsorgeplan
+            - value: tax_free
+              title: Steuerfreies Einkommen
+              description: Einkommen, das nicht der Besteuerung unterliegt
+      - stepId: person
+        title: Für wen?
+        content:
+          text: Wer erhält dieses Einkommen?
+          choices:
+            - value: person1
+              title: Du
+              description: Du erhältst die Zahlung
+            - value: person2
+              title: Partner/Partnerin
+              description: Dein Partner oder deine Partnerin erhält die Zahlung
+      - stepId: name
+        title: Einkommen benennen
+        content:
+          text: 'Gib dieser Einkommensquelle einen aussagekräftigen Namen:'
+      - stepId: rental_property
+        title: Verknüpfte Immobilie
+        content:
+          text: 'Wähle die Immobilie für diese Mieteinnahmen aus:'
+      - stepId: amount
+        title: Jahresbetrag
+        content:
+          text: 'Gib den jährlichen Betrag für dieses Einkommen ein:'
+          help: Gib den jährlichen Bruttobetrag vor Steuern und Abzügen ein.
+      - stepId: period
+        title: Bezugszeitraum
+        content:
+          text: Wann erhältst du dieses Einkommen?
+          help: Gib an, von welchem bis zu welchem Alter du dieses Einkommen erhältst.
+      - stepId: growth
+        title: Wachstumsrate
+        content:
+          text: Welche jährliche Wachstumsrate erwartest du?
+          help: Lass das Feld leer, um die Inflationsrate zu verwenden.
+      - stepId: pensionContribution
+        title: Beiträge zur privaten Rente
+        content:
+          text: Fließen aus diesem Gehalt Beiträge in eine private Rente?
+          choices:
+            - value: 'yes'
+              title: Ja
+              description: Beiträge zur privaten Rente für dieses Gehalt berücksichtigen.
+            - value: 'no'
+              title: Nein
+              description: Für dieses Gehalt fallen keine Beiträge zur privaten Rente an. Eine automatische Anmeldung ist weiterhin möglich.
+      - stepId: match
+        title: Arbeitgeberzuschuss
+        content:
+          text: Zahlt dein Arbeitgeber Rentenbeiträge in gleicher Höhe wie du? Wenn ja, bis zu welchem Prozentsatz?
+          help: Lass das Feld leer, wenn dein Arbeitgeber keinen Zuschuss zu deinen Rentenbeiträgen zahlt.
+      - stepId: summary
+        title: Prüfen und erstellen
+        content:
+          templates:
+            - template: '{name}: Bruttogehalt von {amount} pro Jahr {periodPhrase}{growthPart}{matchPart}.'
+            - template: '{name}: Bruttogehalt von {amount} pro Jahr {periodPhrase}{growthPart}.'
+            - template: '{name}: Einkommen ({incomeType}) von {amount} pro Jahr {periodPhrase}{growthPart}.'
+  - eventType: E
+    name: Ausgabe
+    description: Eine regelmäßige oder einmalige Ausgabe hinzufügen
+    difficulty: Einfach
+    steps:
+      - stepId: frequency
+        title: Häufigkeit
+        content:
+          text: Wie oft fällt diese Ausgabe an?
+          choices:
+            - value: oneoff
+              title: Einmalig
+              description: Diese Ausgabe fällt nur einmal an
+            - value: weekly
+              title: Wöchentlich
+              description: Fällt jede Woche an
+            - value: monthly
+              title: Monatlich
+              description: Fällt jeden Monat an
+            - value: yearly
+              title: Jährlich
+              description: Fällt einmal pro Jahr an
+      - stepId: name
+        title: Ausgabe benennen
+        content:
+          text: 'Gib dieser Ausgabe einen aussagekräftigen Namen:'
+      - stepId: cost
+        title: Kosten
+        content:
+          text: Wie viel gibst du {frequency} dafür aus?
+      - stepId: period
+        title: Zeitraum
+        content:
+          text: In welchem Zeitraum fällt diese Ausgabe an?
+      - stepId: timing
+        title: Wann fällt diese Ausgabe an?
+        content:
+          text: In welchem Alter fällt diese einmalige Ausgabe an?
+      - stepId: growth
+        title: Kostensteigerung
+        content:
+          text: Um wie viel wird diese Ausgabe deiner Einschätzung nach jährlich steigen?
+          help: Lass das Feld leer, um die Inflationsrate zu verwenden.
+      - stepId: summary
+        title: Prüfen und erstellen
+        content:
+          templates:
+            - template: '{name}: Eine einmalige Ausgabe von {amount} im Alter von {fromAge} Jahren{growthPart}.'
+            - template: '{name}: Eine Ausgabe von {amount} {frequencyText} (≈ {annualAmount} pro Jahr) {periodPhrase}{growthPart}.'
+  - eventType: R
+    name: Immobilienkauf
+    steps:
+      - stepId: financing
+        title: Wie finanzierst du diese Immobilie?
+        content:
+          text: 'Wähle deine Finanzierungsart:'
+          choices:
+            - value: cash
+              title: Aus Eigenmitteln
+              description: Die Immobilie vollständig aus Eigenmitteln ohne Hypothekendarlehen kaufen
+            - value: mortgage
+              title: Mit Hypothekendarlehen
+              description: Die Immobilie mit einer Anzahlung und einem Hypothekendarlehen kaufen
+      - stepId: name
+        title: Name der Immobilie
+        content:
+          text: 'Gib dieser Immobilie einen Namen:'
+          why: Dieser Name verknüpft in der Simulation die Angaben zur Immobilie, zum Hypothekendarlehen, zur Miete und zum Verkauf.
+      - stepId: cash_purchase_price
+        title: Kaufpreis
+        content:
+          text: Wie hoch ist der gesamte Kaufpreis der Immobilie?
+          why: In deinem Plan entspricht dieser Betrag sowohl dem Immobilienwert als auch den Kaufkosten.
+      - stepId: mortgage_property_price
+        title: Immobilienwert
+        content:
+          text: Wie hoch ist der gesamte Kaufpreis der Immobilie?
+          why: Damit legst du den Immobilienwert fest, der zur Berechnung der Höhe des Hypothekendarlehens dient.
+      - stepId: down_payment
+        title: Anzahlung
+        content:
+          text: Wie viel wirst du als Anzahlung leisten?
+          why: Der verbleibende Kaufpreis entspricht dem Darlehensbetrag.
+      - stepId: timing
+        title: Zeitpunkt von Kauf und Verkauf
+        content:
+          text: Wann wirst du diese Immobilie kaufen und verkaufen?
+          help: Wenn du keinen Verkauf planst, lass das zweite Feld leer.
+          why: Das Anfangsalter legt den Zeitpunkt des Kaufs in der Simulation fest. Das Endalter bestimmt den Zeitpunkt eines späteren Verkaufs.
+      - stepId: appreciation
+        title: Wertsteigerung
+        content:
+          text: Mit welcher jährlichen Wertsteigerung rechnest du?
+          why: Lass das Feld leer, damit der Immobilienwert mit der Inflation steigt.
+      - stepId: mortgage_setup
+        title: Darlehensdetails
+      - stepId: summary
+        title: Prüfen und erstellen
+        content:
+          templates:
+            - template: '{name}: Immobilienkauf aus Eigenmitteln für {amount} {periodPhrase}{growthPart}.'
+            - template: '{name}: Kauf für {propertyValue} mit einer Anzahlung von {amount} ({downPaymentPct}) {periodPhrase}{growthPart}. Das Darlehen läuft {mortgageTerm} Jahre zu einem Zinssatz von {mortgageRate} (≈ {mortgageMonthlyPayment} pro Monat, {mortgageAnnualPayment} pro Jahr).'
+  - eventType: M
+    name: Hypothekendarlehen
+    steps:
+      - stepId: name
+        title: Verknüpfte Immobilie
+        content:
+          text: 'Wähle die Immobilie für dieses Hypothekendarlehen aus:'
+      - stepId: property_value
+        title: Immobilienwert
+        content:
+          text: Wie hoch ist der Gesamtwert der Immobilie?
+      - stepId: down_payment
+        title: Anzahlung
+        content:
+          text: Wie viel wirst du als Anzahlung leisten?
+      - stepId: start_age
+        title: Darlehensbeginn
+        content:
+          text: In welchem Alter oder Jahr beginnt dieses Hypothekendarlehen?
+      - stepId: mortgage_setup
+        title: Darlehensdetails
+      - stepId: summary
+        title: Prüfen und erstellen
+        content:
+          templates:
+            - template: '{name}: Hypothekendarlehen für eine Immobilie im Wert von {propertyValue} mit einer Anzahlung von {amount} ({downPaymentPct}) ab Alter/Jahr {fromAge}. Das Darlehen läuft {mortgageTerm} Jahre zu einem Zinssatz von {mortgageRate} (≈ {mortgageMonthlyPayment} pro Monat, {mortgageAnnualPayment} pro Jahr).'
+  - eventType: MO
+    name: Sondertilgung
+    steps:
+      - stepId: name
+        title: Verknüpftes Darlehen
+        content:
+          text: 'Wähle das Hypothekendarlehen aus, für das die Sondertilgung gilt:'
+      - stepId: amount
+        title: Jährliche Sondertilgung
+        content:
+          text: Wie viel wirst du jedes Jahr zusätzlich zahlen?
+      - stepId: period
+        title: Zeitraum für Sondertilgungen
+        content:
+          text: Wann beginnt und endet diese Sondertilgung?
+      - stepId: summary
+        title: Prüfen & erstellen
+        content:
+          templates:
+            - template: '{name}: Sondertilgung von {amount} pro Jahr {periodPhrase}.'
+  - eventType: MP
+    name: Vollständige Tilgung
+    steps:
+      - stepId: name
+        title: Verknüpftes Darlehen
+        content:
+          text: 'Wähle das Hypothekendarlehen aus, das du vollständig tilgen möchtest:'
+      - stepId: timing
+        title: Zeitpunkt der Ablösung
+        content:
+          text: In welchem Alter oder in welchem Jahr tilgst du das Hypothekendarlehen vollständig?
+      - stepId: summary
+        title: Prüfen & erstellen
+        content:
+          templates:
+            - template: '{name}: Einmalige vollständige Tilgung des Hypothekendarlehens (Alter/Jahr: {fromAge}).'
+  - eventType: MR
+    name: Umkehrhypothek
+    steps:
+      - stepId: name
+        title: Verknüpfte Immobilie
+        content:
+          text: 'Wähle die Immobilie für diese Umkehrhypothek aus:'
+      - stepId: amount
+        title: Jährliche Auszahlung
+        content:
+          text: Wie viel Geld wird dir aus dieser Umkehrhypothek jährlich ausgezahlt?
+      - stepId: period
+        title: Laufzeit
+        content:
+          text: Von wann bis wann läuft diese Umkehrhypothek?
+      - stepId: rate
+        title: Zinssatz
+        content:
+          text: Welcher Zinssatz gilt für den ausstehenden Betrag der Umkehrhypothek?
+      - stepId: summary
+        title: Prüfen & erstellen
+        content:
+          templates:
+            - template: '{name}: Auszahlung aus der Umkehrhypothek von {amount} pro Jahr {periodPhrase} bei einem Zinssatz von {rate}.'
+  - eventType: SM
+    name: Markt
+    steps:
+      - stepId: name
+        title: Ereignis benennen
+        content:
+          text: 'Gib diesem Marktszenario einen aussagekräftigen Namen:'
+      - stepId: period
+        title: Zeitraum des Szenarios
+        content:
+          text: Für welche Lebensjahre oder Kalenderjahre gilt dieses Marktszenario?
+      - stepId: growth
+        title: Gesamtes Marktwachstum
+        content:
+          text: Wie hoch ist der Gewinn oder Verlust am Markt in diesem Zeitraum?
+          help: Verwende negative Prozentwerte für Rückgänge.
+      - stepId: summary
+        title: Prüfen & erstellen
+        content:
+          templates:
+            - template: '{name}: {direction} am Markt um {rate} {periodPhrase}.'
+  - eventType: MV
+    name: Umzug ins Ausland
+    steps:
+      - stepId: destination
+        title: Zielland
+        content:
+          text: In welches Land ziehst du um?
+          placeholder: Land auswählen
+      - stepId: cost
+        title: Umzugskosten
+        content:
+          text: Wie hoch sind die einmaligen Umzugskosten in {relocationCostCurrencyLabel}?
+          help: Berücksichtige Umzugsausgaben, Visumgebühren, Reisekosten usw. Gib 0 ein, wenn keine Umzugskosten anfallen.
+      - stepId: timing
+        title: Umzugszeitpunkt
+        content:
+          text: In welchem Alter ziehst du ins Ausland?
+          help: Das ist das Alter, in dem du in das neue Land ziehen möchtest.
+      - stepId: summary
+        title: Prüfen & erstellen
+        content:
+          templates:
+            - template: Umzug ins Ausland ({destCountryName}) mit {fromAge} Jahren ohne Umzugskosten.
+            - template: Umzug ins Ausland ({destCountryName}) mit {fromAge} Jahren. Die einmaligen Umzugskosten betragen {amount}.
+WizardConfig:
+  copy:
+    fieldNotes:
+      required: Erforderlich.
+      optional: Optional.
+  modal:
+    maxHeight: 80vh
+  animation:
+    easing: ease-in-out
+FieldLabels:
+  defaults:
+    eventType: Ereignistyp
+    name: Ereignisname
+    amount: Betrag
+    fromAge: Ab ${timeUnit}
+    toAge: Bis ${timeUnit}
+    rate: Wachstumsrate
+    match: Arbeitgeberzuschuss
+    placeholders:
+      rate: Inflation
+  eventTypes:
+    SI:
+      amount: Jahresgehalt
+      rate: Gehaltswachstum
+      placeholders:
+        rate: Inflation
+    SInp:
+      amount: Jahresgehalt
+      rate: Gehaltswachstum
+      placeholders:
+        rate: Inflation
+    SI2:
+      amount: Jahresgehalt
+      rate: Gehaltswachstum
+      placeholders:
+        rate: Inflation
+    SI2np:
+      amount: Jahresgehalt
+      rate: Gehaltswachstum
+      placeholders:
+        rate: Inflation
+    UI:
+      amount: Jährlicher RSU-Wert
+      rate: RSU-Wachstum
+      placeholders:
+        rate: Inflation
+    RI:
+      name: Mietimmobilie
+      amount: Jährliche Mieteinnahmen
+      rate: Mietsteigerung
+      placeholders:
+        rate: Inflation
+    DBI:
+      amount: Jahresrente
+      fromAge: Rentenbeginn (${timeUnit})
+      toAge: Ende (${timeUnit})
+      rate: Rentensteigerung
+      placeholders:
+        rate: Inflation
+    FI:
+      amount: Jahreseinkommen
+      rate: Einkommenswachstum
+      placeholders:
+        rate: Inflation
+    E:
+      amount: Jahreskosten
+      rate: Kostensteigerung
+      placeholders:
+        rate: Inflation
+    E1:
+      amount: Gesamtkosten
+      fromAge: Zeitpunkt (${timeUnit})
+      rate: Kostensteigerung
+      placeholders:
+        rate: Inflation
+    R:
+      amount: Kaufpreis
+      fromAge: Kauf (${timeUnit})
+      toAge: Verkauf (${timeUnit})
+      rate: Wertsteigerung
+      placeholders:
+        rate: Inflation
+    M:
+      name: Immobilie
+      amount: Jahresrate
+      fromAge: Beginn (${timeUnit})
+      toAge: Ende (${timeUnit})
+      rate: Zinssatz
+    MO:
+      name: Hypothekendarlehen
+      amount: Jährliche Sondertilgung
+      fromAge: Beginn (${timeUnit})
+      toAge: Ende (${timeUnit})
+    MP:
+      name: Hypothekendarlehen
+      amount: Ablösebetrag
+      fromAge: Zeitpunkt (${timeUnit})
+      toAge: Vollständige Tilgung (${timeUnit})
+    MR:
+      name: Immobilie
+      amount: Jährliche Auszahlung
+      fromAge: Beginn (${timeUnit})
+      toAge: Ende (${timeUnit})
+      rate: Zinssatz
+    MV:
+      name: Zielland
+      amount: Umzugskosten
+    SM:
+      fromAge: Beginn (${timeUnit})
+      toAge: Ende (${timeUnit})
+      rate: Marktveränderung
+GuidedCopy:
+  chrome:
+    next: Weiter
+    runSimulation: Simulation starten
+    exit: Geführte Einrichtung beenden
+    exitConfirm: Geführte Einrichtung verlassen? Alle deine Eingaben bleiben erhalten.
+    exitConfirmTitle: Geführte Einrichtung beenden
+  fieldNotes:
+    required: Diese Angabe ist erforderlich, um den Plan zu erstellen.
+    optionalZero: Optional. Du kannst diese Angabe später im entsprechenden Bereich ergänzen.
+    reassurance: Eine grobe Schätzung reicht aus. Du kannst den Wert später präzisieren.
+  interviewOpeners:
+    free: Grob geschätzte oder sogar frei erfundene Zahlen reichen aus. Diese Testumgebung verwendet fiktive Steuerregeln.
+    entitled: Grobe Schätzungen reichen aus. Du kannst später alle Angaben präzisieren.
+  events:
+    singleSalaryName: Gehalt
+    salaryName: Dein Gehalt
+    partnerSalaryName: Gehalt von P2
+    expensesName: Lebenshaltungskosten
+    rentName: Miete
+    homeName: Eigenheim
+GuidedSections:
+  startingPosition:
+    title: Ausgangslage
+    questions:
+      planFor: Für wen ist dieser Plan gedacht?
+      country: In welchem Land lebst du?
+      ages: Wie alt bist du und wie alt ist dein Partner oder deine Partnerin?
+      startingAge: Wie alt bist du?
+      p2StartingAge: Wie alt ist dein Partner oder deine Partnerin?
+      initialSavings: Wie hoch sind deine Ersparnisse derzeit ungefähr? Eine grobe Schätzung reicht.
+      pensionPots: Wie viel Vorsorgekapital ist bereits vorhanden?
+      initialPension: Hast du schon Vorsorgekapital angespart? Wie viel ungefähr? Lass das Feld leer, wenn du dir unsicher bist.
+      initialPensionP2: Hat dein Partner oder deine Partnerin schon Vorsorgekapital angespart? Wie viel ungefähr? Lass das Feld leer, wenn du dir unsicher bist.
+      currentBalances: Wie viel ist derzeit außerhalb deiner Rentenpläne angelegt?
+    why:
+      planFor: In vielen Ländern werden Paare anders besteuert.
+      country: Jedes Land hat eigene Steuerregeln, die wir für die Hochrechnungen abbilden.
+      ages: Die Altersangaben legen den zeitlichen Ablauf fest und sind für jedes Ereignis, jede Tarifstufe und jede Rentenregel maßgeblich.
+      initialSavings: Deine anfänglichen liquiden Mittel bilden das Startguthaben der Simulation.
+      pensionPots: Vorsorgekapital wächst steuerfrei und steht dir ab dem Renteneintritt zur Verfügung. Bereits angespartes Kapital wächst mit.
+      currentBalances: Mit den Anfangsbeständen deiner Geldanlagen geht die erste Hochrechnung von deinem tatsächlichen Portfolio aus.
+    choices:
+      justMe: Nur ich
+      couple: Wir als Paar
+  personalCircumstances:
+    title: Persönliche Umstände
+    questions:
+      marriageYear: In welchem Jahr hast du geheiratet oder wirst du voraussichtlich heiraten? Lass das Feld leer, wenn beides nicht zutrifft.
+      hasChildren: Hast du Kinder oder planst du, Kinder zu bekommen?
+      childrenBirthYears: Wann wurden deine Kinder geboren oder wann werden sie zur Welt kommen?
+      oldestChildBorn: In welchem Jahr wurde dein ältestes Kind geboren oder würde es zur Welt kommen?
+      youngestChildBorn: Und dein jüngstes? Überspringe diese Frage, wenn du nur ein Kind hast.
+    why:
+      marriageYear: Eine Heirat kann ab dem Jahr der Eheschließung die Steuergutschriften und Tarifstufen verändern.
+      hasChildren: Kinder können sich auf Steuergutschriften und in manchen Ländern auch auf Sozialleistungen auswirken.
+      childrenBirthYears: Steuergutschriften und Leistungen für Kinder gibt es nur, solange sie als Kinder gelten.
+    choices:
+      'true': Ja
+      'false': Nein
+  targets:
+    title: Ziele
+    questions:
+      retirementAges: 'Schauen wir uns an, wann du in den Ruhestand gehen möchtest:'
+      retirementAge: In welchem Alter möchtest du aufhören zu arbeiten?
+      p2RetirementAge: Und dein Partner oder deine Partnerin?
+      targetAge: Wie lange soll der Plan laufen? Wir simulieren bis zu diesem Alter.
+      emergencyStash: Wie viel Geld möchtest du für Notfälle zurücklegen? Überspringe diese Frage, wenn du dir unsicher bist.
+    why:
+      retirementAges: Ab diesem Alter fällt das Gehalt weg und die Kapitalentnahme aus dem Vorsorgekapital kann beginnen. Ein früherer Ruhestand bedeutet weniger Erwerbsjahre und eine längere Entnahmephase.
+      targetAge: Gehe von einem langen Leben aus, um zu sehen, ob dein Geld bis ins hohe Alter reicht.
+      emergencyStash: Der Simulator hält diesen Betrag als liquide Mittel zurück, bevor er Überschüsse anlegt.
+  moneyHabits:
+    title: Umgang mit Geld
+    questions:
+      pensionContribution: Fließt ein Teil deines Gehalts in deine Rente? Lass das Feld leer, wenn du dir unsicher bist.
+      pensionContributionLabel: Dein Anteil (%)
+      pensionContributionP2Label: Partneranteil (%)
+      surplusDestination: Was passiert normalerweise mit dem Geld, das nach deinen Ausgaben übrig bleibt?
+      investedShare: Welcher Anteil deines übrigen Geldes wird ungefähr angelegt? Eine Schätzung reicht.
+      allocationSplit: Wie wird das übrige Geld auf die verschiedenen Anlagearten verteilt?
+    why:
+      pensionContribution: Das beeinflusst deine heutigen Steuern und dein späteres Vorsorgekapital.
+      surplusDestination: Davon hängt ab, ob das übrige Geld liquide bleibt oder die Chance hat, an Wert zu gewinnen.
+      investedShare: Wir verteilen diesen Anteil auf alle Anlagearten (eine Vereinfachung, damit es schneller geht, keine Empfehlung). Im Einstellungsbereich kannst du die Aufteilung anpassen.
+      allocationSplit: Die Aufteilung ist wichtig, weil sich die Anlagearten in ihrem Wachstum und ihrer steuerlichen Behandlung unterscheiden können.
+    allocationStatus:
+      cashSurplus: "{value}\_% bleiben liquide"
+      exceeded: "Verringere die Anteile um {value}\_%, damit die Summe 100\_% nicht überschreitet"
+    choices:
+      bank: Es bleibt auf meinem Bankkonto
+      invested: Ein Teil davon wird angelegt
+  events:
+    title: Deine Ereignisse
+    intro: Ereignisse erzählen deine finanzielle Geschichte – vom Einkommen über die Ausgaben bis zum Eigenheim. Fügen wir die wichtigsten Ereignisse hinzu.
+    questions:
+      salary: Beziehst du ein Gehalt?
+      salaryDetails: Wie viel verdienst du und bis wann?
+      salaryAmount: Wie viel verdienst du ungefähr pro Jahr vor Steuern?
+      salaryUntilAge: Bis zu welchem Alter?
+      salaryMatch: Zahlt dein Arbeitgeber auch Beiträge für deine Rente? Bis zu welchem Prozentsatz deines Gehalts zahlt er den gleichen Beitrag wie du? Überspringe die Frage, wenn er nichts einzahlt oder du dir unsicher bist.
+      partnerSalary: Bezieht dein Partner oder deine Partnerin ein Gehalt?
+      partnerSalaryDetails: Wie viel verdient dein Partner oder deine Partnerin und bis wann?
+      partnerSalaryAmount: Wie viel verdient dein Partner oder deine Partnerin ungefähr pro Jahr vor Steuern?
+      partnerSalaryUntilAge: Bis zu welchem Alter bezieht dein Partner oder deine Partnerin ein Gehalt?
+      partnerSalaryMatch: Zahlt der Arbeitgeber deines Partners oder deiner Partnerin auch Rentenbeiträge? Bis zu welchem Prozentsatz des Gehalts zahlt er einen Beitrag in gleicher Höhe? Überspringe die Frage, wenn er nichts einzahlt oder du dir unsicher bist.
+      expensesRent: Wie viel gibt dein Haushalt ohne Miete ungefähr pro Jahr aus? Eine grobe Schätzung reicht.
+      expensesMortgage: Wie viel gibt dein Haushalt ohne Hypothekenraten ungefähr pro Jahr aus? Eine grobe Schätzung reicht.
+      expensesOwn: Wie viel gibt dein Haushalt ungefähr pro Jahr aus? Eine grobe Schätzung reicht.
+      housing: Wohnst du zur Miete oder im Eigenheim?
+      rent: Wie hoch ist deine monatliche Miete?
+      ownOutright: Wenn du dein Eigenheim verkaufen oder eine weitere Immobilie kaufen möchtest, kannst du den Verkauf oder Kauf jederzeit in der Tabelle „Ereignisse“ hinzufügen.
+      ownOutrightValue: Wie viel ist dein Eigenheim heute wert? Eine grobe Schätzung reicht.
+      quickMortgage: Wie hoch ist deine aktuelle Hypothekenrate und wie viele Jahre läuft das Darlehen noch?
+    why:
+      housing: Wohnen ist meist der größte Kostenfaktor und dein Eigenheim ist ein Vermögenswert, den der Simulator erfasst.
+      rent: Wohnen ist meist der größte Kostenfaktor und die Miete ist eine Ausgabe, die der Simulator erfasst.
+      ownOutrightValue: Wir fügen dein Eigenheim als Immobilie hinzu, die dir bereits vor Beginn dieses Plans gehört hat.
+      quickMortgage: Eine grobe Schätzung der Rate und der verbleibenden Laufzeit in Jahren reicht aus, um das restliche Hypothekendarlehen zu modellieren.
+      salaryDetails: Dein Einkommen hilft uns, deine Steuern und dein Sparpotenzial zu schätzen.
+      salaryMatch: Arbeitgeberbeiträge sind geschenktes Geld, das durch den Zinseszinseffekt über Jahrzehnte wächst.
+      partnerSalary: Dein Haushaltseinkommen hilft uns, die Steuern und das Sparpotenzial deines Haushalts zu schätzen.
+      partnerSalaryDetails: Dein Haushaltseinkommen hilft uns, die Steuern und das Sparpotenzial deines Haushalts zu schätzen.
+      partnerSalaryMatch: Arbeitgeberbeiträge sind geschenktes Geld, das durch den Zinseszinseffekt über Jahrzehnte wächst.
+      expenses: Deine jährlichen Ausgaben bestimmen, wie viel du zum Sparen oder Anlegen übrig hast.
+    placeholders:
+      salaryAmount: Bruttobetrag
+      partnerSalaryAmount: Bruttobetrag
+      expensesRent: Ohne Miete
+      expensesMortgage: Ohne Hypothekenraten
+    notes:
+      quickMortgage: "Wir gehen von einem typischen Hypothekendarlehen mit 25 Jahren Laufzeit und 20\_% Anzahlung aus. Du kannst die Angaben jederzeit in der Tabelle „Ereignisse“ präzisieren."
+    homeName: Eigenheim
+    mortgageFields:
+      monthlyPayment: Monatliche Rate
+      yearsLeft: Verbleibende Jahre
+      rate: Zinssatz
+    choices:
+      'true': Ja
+      'false': Nein
+      rent: Zur Miete
+      ownOutright: Schuldenfreies Eigenheim
+      mortgage: Eigenheim mit Hypothek
+  drawdownPriorities:
+    title: Reihenfolge der Entnahmen
+    body:
+      - Wenn dein Einkommen deine Ausgaben nicht deckt, müssen wir wissen, in welcher Reihenfolge wir Geld aus deinen Ersparnissen und Geldanlagen entnehmen sollen.
+      - Diese Reihenfolge legt fest, woher der Simulator bei einem Fehlbetrag Geld entnimmt. Der oberste Eintrag wird zuerst verwendet.
+    animationCaption: Im nächsten Bereich kannst du die Reihenfolge der Liste ändern.
+    button: Reihenfolge prüfen
+  economy:
+    title: Wirtschaft
+    body:
+      - Wir gehen jetzt von neutralen wirtschaftlichen Bedingungen aus (Renditen und Volatilität).
+      - Die voreingestellten Annahmen sind weder Prognosen noch Empfehlungen. Du kannst sie jederzeit bearbeiten.
+    button: Annahmen prüfen
+    questions:
+      inflation: Welche Inflationsrate soll für diesen Plan gelten?
+      growthAssumptions: Bestätige oder ändere die voreingestellten Werte für den Wertzuwachs bei Aktien und die Rendite von Anleihen.
+    why:
+      inflation: Die Inflation beeinflusst, wie viel zukünftige Geldbeträge in heutiger Kaufkraft wert sind.
+      growthAssumptions: Wachstumsannahmen bestimmen die langfristigen Hochrechnungen für Geldanlagen, sind aber keine Empfehlungen.
+InsightsCopy:
+  icon:
+    ariaLabel: Was in dieser Simulation passiert ist
+  panel:
+    title: Erkenntnisse aus der Simulation
+    footer: FinSimLab beschreibt, was die Simulation zeigt. FinSimLab bietet keine Finanzberatung an.
+    close: Schließen
+    showMe: Diese Jahre anzeigen
+    autoOpenHint: 'Tipp: Klicke nach jeder Simulation oben im Ergebnisfeld auf das ⓘ, um diese Beobachtungen erneut zu sehen.'
+  insights:
+    failure_downpayment: Mit {failAge} Jahren geht dir laut Plan das Geld aus. In diesem Jahr reichten die liquiden Mittel nicht aus, um die Anzahlung für {eventName} zu leisten.
+    failure_spike: Mit {failAge} Jahren geht dir laut Plan das Geld aus. In diesem Jahr steigen die Ausgaben sprunghaft an. Der größte Kostenpunkt ist {sourceName}.
+    failure_chronic: Mit {failAge} Jahren geht dir laut Plan das Geld aus. Ab {fromAge} Jahren deckt das Einkommen die Ausgaben nicht mehr. Die Ersparnisse und Geldanlagen werden nach und nach aufgebraucht.
+    failure_chronic_no_buffer: Mit {failAge} Jahren geht dir laut Plan das Geld aus. Ab {fromAge} Jahren deckt das Einkommen die Ausgaben nicht mehr.
+    downpayment_shortfall: Mit {age} Jahren reichen die liquiden Mittel nicht aus, um die Anzahlung für {eventName} vollständig zu leisten.
+    cashflow_gap_det: Im Alter von {fromAge} bis {toAge} Jahren deckt das Einkommen die Ausgaben nicht. Die Differenz wird aus Ersparnissen und Geldanlagen gedeckt. Der größte Kostenpunkt in diesen Jahren ist {topExpense}.
+    cashflow_gap_det_no_buffer: Im Alter von {fromAge} bis {toAge} Jahren deckt das Einkommen die Ausgaben nicht. Der größte Kostenpunkt in diesen Jahren ist {topExpense}.
+    cashflow_gap_mc: "In etwa {pct}\_% der Simulationsläufe liegt das Einkommen im Alter von {fromAge} bis {toAge} Jahren unter den Ausgaben."
+    cashflow_gap_mc_most: In fast jedem Simulationslauf liegt das Einkommen im Alter von {fromAge} bis {toAge} Jahren unter den Ausgaben.
+    cashflow_gap_mc_all: In jedem Simulationslauf liegt das Einkommen im Alter von {fromAge} bis {toAge} Jahren unter den Ausgaben.
+    retirement_income_drop: "Dein Nettoeinkommen sinkt um etwa {pct}\_%, wenn du mit {age} Jahren in den Ruhestand gehst."
+    pension_depleted: Spätestens mit {age} Jahren ist das Vorsorgekapital vollständig aufgebraucht.
+    volatility_dependence: "Bei gleichmäßigem Wachstum funktioniert dieser Plan. Bei Marktschwankungen geht dir jedoch in etwa {failPct}\_% der Simulationsläufe das Geld aus."
+    volatility_dependence_most_fail: Bei gleichmäßigem Wachstum funktioniert dieser Plan. Bei Marktschwankungen geht dir jedoch in fast jedem Simulationslauf das Geld aus.
+    volatility_dependence_all_fail: Bei gleichmäßigem Wachstum funktioniert dieser Plan. Bei Marktschwankungen geht dir jedoch in jedem Simulationslauf das Geld aus.
+    mc_failure_downpayment: "In etwa {pct}\_% der Simulationsläufe, in denen der Plan scheitert, geht dir mit {age} Jahren das Geld aus. Dann reichen die liquiden Mittel nicht aus, um die Anzahlung für {eventName} zu leisten."
+    mc_failure_downpayment_most: In fast allen Simulationsläufen, in denen der Plan scheitert, geht dir mit {age} Jahren das Geld aus. Dann reichen die liquiden Mittel nicht aus, um die Anzahlung für {eventName} zu leisten.
+    mc_failure_downpayment_all: Wenn der Plan in einem Simulationslauf scheitert, geht dir mit {age} Jahren das Geld aus. Dann reichen die liquiden Mittel nicht aus, um die Anzahlung für {eventName} zu leisten.
+    mc_failure_spike: In den Simulationsläufen, in denen der Plan scheitert, geht dir das Geld am häufigsten mit etwa {peakAge} Jahren aus. Dann steigen die Ausgaben sprunghaft an. Der größte Kostenpunkt ist {sourceName}.
+    mc_failure_peak: In den Simulationsläufen, in denen der Plan scheitert, geht dir das Geld am häufigsten mit etwa {peakAge} Jahren aus. Dann sind Schwierigkeiten am wahrscheinlichsten.
+    mc_failure_spread: Der Plan scheitert nicht immer im selben Jahr. In den Simulationsläufen, in denen er scheitert, geht dir das Geld im Alter von {fromAge} bis {toAge} Jahren aus, frühestens mit etwa {onsetAge} Jahren.
+    outcome_all_fail: In jedem Simulationslauf geht dir das Geld aus. Im frühesten Fall passiert das mit {worstAge} Jahren.
+    outcome_most_fail: In fast jedem Simulationslauf geht dir das Geld aus. Im frühesten Fall passiert das mit {worstAge} Jahren.
+    outcome_range: "In etwa {failPct}\_% der Simulationsläufe geht dir das Geld aus. Im frühesten Fall passiert das mit {worstAge} Jahren."
+    outcome_most_survive: In fast jedem Simulationslauf erreichst du das Alter von {targetAge} Jahren, ohne dass dir das Geld ausgeht. Im frühesten Fall geht dir das Geld mit {worstAge} Jahren aus.
+    outcome_range_all_ok: In keinem Simulationslauf geht dir das Geld aus, bevor du {targetAge} Jahre alt bist.
+    all_clear: Das Einkommen deckt in jedem simulierten Jahr die Ausgaben.

@@ -1,0 +1,9 @@
+{
+  "packId": "tax-de",
+  "country": "de",
+  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "algorithm": "AES-256-GCM",
+  "payload": "payload.enc",
+  "nonce": "oP_mWfXTKlBJIZn9",
+  "payloadSha256": "a43b06635caa06000181eed7fa2bf766f5962a26c28600be28ba8287a264ff9c"
+}

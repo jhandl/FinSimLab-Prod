@@ -1,0 +1,143 @@
+LanguageSelector:
+  label: Sprache
+  auto: Auto
+  loadError: Die ausgewählte Sprache konnte nicht geladen werden. Deine aktuelle Sprache bleibt unverändert.
+LanguageNames:
+  en: Englisch
+  es: Spanisch
+  fr: Französisch
+  de: Deutsch
+  it: Italienisch
+CountryNames:
+  si: Slowenien
+  sk: Slowakei
+  lt: Litauen
+  hu: Ungarn
+  gr: Griechenland
+  br: Brasilien
+  ro: Rumänien
+  mt: Malta
+  lv: Lettland
+  cz: Tschechien
+  cy: Zypern
+  lu: Luxemburg
+  hr: Kroatien
+  us: Vereinigte Staaten
+  pl: Polen
+  ee: Estland
+  nl: Niederlande
+  fi: Finnland
+  dk: Dänemark
+  se: Schweden
+  it: Italien
+  fr: Frankreich
+  de: Deutschland
+  es: Spanien
+  xx: Testumgebung
+  at: Österreich
+  be: Belgien
+  bg: Bulgarien
+  ie: Irland
+  ch: Schweiz
+  pt: Portugal
+  ar: Argentinien
+page:
+  title: FinSimLab | Labor für Finanzsimulationen
+  brand:
+    name: FinSimLab
+    separator: ' - '
+    tagline: Labor für Finanzsimulationen
+  navigation:
+    features: Funktionen
+    howItWorks: So geht’s
+    about: Über mich
+    blog: Blog
+  hero:
+    eyebrow: Was passiert, wenn ...
+    title: Dein persönliches Finanzlabor
+    description: Eine private Testumgebung, in der du Szenarien für dein Leben, deine Geldanlagen und deinen Ruhestand in verschiedenen Ländern durchspielen kannst – direkt in deinem Browser. Starte kostenlos und schalte bei Bedarf Steuermodelle für reale Länder frei.
+    action: Planung starten
+    imageAlt: Plane dein Leben und deinen Ruhestand mit FinSim
+    prompts:
+      - die Inflation steigt
+      - ich früher in den Ruhestand gehe
+      - ich später in den Ruhestand gehe
+      - 'wir umziehen – Ziel: <country>'
+      - der Markt einbricht
+      - ich mehr in meine Rente einzahle
+      - wir den Anleihenanteil erhöhen
+      - wir ein kleineres Haus kaufen
+      - wir den Hauskauf verschieben
+      - ich eine Immobilie zur Vermietung kaufe
+      - ich eine berufliche Auszeit nehme
+      - ich befördert werde
+      - ich meinen Job verliere
+      - einer von uns aufhört zu arbeiten
+      - ich mein Hypothekendarlehen vollständig tilge
+      - ich eine Sondertilgung für mein Hypothekendarlehen leiste
+      - wir ein höheres Hypothekendarlehen aufnehmen
+      - meine Partnerin oder mein Partner früher in den Ruhestand geht
+      - ich 100 Jahre alt werde
+      - ich den Höchstbetrag für Rentenbeiträge ausschöpfe
+      - sich der Markt 5 Jahre lang seitwärts bewegt
+      - wir mehr liquide Mittel halten
+      - wir unsere Ausgaben senken
+      - wir ein Kind bekommen
+      - wir ein weiteres Kind bekommen
+      - die Hypothekenzinsen steigen
+      - wir dauerhaft zur Miete wohnen
+      - wir im Ruhestand in ein kleineres Zuhause ziehen
+  features:
+    title: Die wichtigsten Funktionen
+    scenario:
+      title: Szenarioplanung
+      description: Modelliere deine finanzielle Zukunft mit individuell anpassbaren Lebensereignissen und wirtschaftlichen Rahmenbedingungen.
+    countries:
+      title: Steuerberechnung für mehrere Länder
+      description: Der Simulator bildet die jeweiligen Steuern mehrerer Länder ab. Sieh dir an, was passiert, wenn du in ein anderes Land ziehst.
+    privacy:
+      title: Datenschutz von Anfang an
+      description: Deine Szenariodaten bleiben auf deinem Gerät. Wir fordern dich nicht auf, dein Bankkonto zu verknüpfen. Deine E-Mail-Adresse erhalten wir nur, wenn du eine Lizenz kaufst.
+    stress:
+      title: Stresstests
+      description: Teste deinen Finanzplan bei Markteinbrüchen und ungünstigen wirtschaftlichen Rahmenbedingungen.
+    likelihood:
+      title: Erfolgswahrscheinlichkeit
+      description: Erfahre anhand von Simulationen, die die Volatilität berücksichtigen, wie wahrscheinlich dein Erfolg ist.
+    data:
+      title: Daten im Detail
+      description: Sieh dir die Zahlen für jedes Jahr im Detail an. Bewege den Mauszeiger über eine Zahl, um zu sehen, woher sie stammt.
+  howItWorks:
+    title: So funktioniert es
+    input:
+      number: '1'
+      title: Finanzdaten eingeben
+      description: Gib deine aktuelle finanzielle Situation, deine Ziele und die erwarteten wirtschaftlichen Rahmenbedingungen an. Zu jedem Feld erhältst du ausführliche Hilfe. Alles bleibt in deinem Browser. Die geführte Einrichtung erleichtert dir den Einstieg.
+    events:
+      number: '2'
+      title: Lebensereignisse hinzufügen
+      description: Erstelle Ereignisse für Einkommen, Ausgaben und wichtige Veränderungen in deinem Leben wie einen Hauskauf oder einen Jobwechsel. Ein Assistent hilft dir dabei.
+    simulate:
+      number: '3'
+      title: Simulation starten
+      description: Detaillierte Diagramme und Aufschlüsselungen für jedes Jahr zeigen dir, wie sich deine Finanzen entwickeln könnten. Verschaffe dir einen Überblick oder sieh dir die Zahlen im Detail an.
+    compare:
+      number: '4'
+      title: Eine Sache ändern und vergleichen
+      description: Passe Annahmen an und speichere verschiedene Versionen. Finde heraus, wo dein Plan eher scheitern könnte und welche Entscheidungen wirklich etwas bewirken.
+  about:
+    title: Über mich
+    developer: Ich bin Softwareentwickler, begeistere mich für Finanzbildung und wollte ein Problem lösen, das mich selbst beschäftigte.
+    motivation: Als ich anfing, Geld anzulegen, engagierte ich einen Finanzberater. Er gab mir fundierte Ratschläge und zeigte mir anhand anschaulicher Diagramme und Daten, wie meine finanzielle Zukunft aussehen könnte. Doch der Ingenieur in mir wollte mit den Zahlen spielen und sehen, wie sich Änderungen auf das Ergebnis auswirken.
+    historyBeforeLink: Zuerst habe ich eine Tabelle in Google Sheets erstellt und
+    historyLink: sie auf Reddit geteilt
+    historyAfterLink: ', aber jedes Mal, wenn ich etwas änderte, mussten die Nutzer eine neue Kopie erstellen und ihre Daten erneut eingeben. Deshalb habe ich daraus diese Website gemacht.'
+    access: Ich finde, alle sollten Zugang zu Werkzeugen haben, mit denen sie Finanzthemen besser verstehen und mehr aus Gesprächen mit professionellen Beratern herausholen können.
+    hope: Ich hoffe, dieses Tool hilft dir genauso sehr, wie es mir geholfen hat.
+  callToAction:
+    title: Bereit, deine finanzielle Zukunft zu erkunden?
+    action: Simulator starten
+  disclaimer:
+    label: 'Nur zu Bildungszwecken:'
+    text: Dieses Tool ist nicht für die Budgetplanung gedacht und bietet keine Finanz-, Anlage-, Steuer- oder Rechtsberatung. Triff auf dieser Grundlage keine weitreichenden Lebensentscheidungen. Es ersetzt keinen guten Finanzberater.
+  footer: © 2026 FinSimLab

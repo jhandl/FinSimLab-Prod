@@ -16,23 +16,26 @@
       window.location.replace(labUrl.toString());
     })();
   </script>
-  <title>De Google Sheets a FinSimLab | FinSimLab</title><meta name="description" content="Laboratorio de Simulación Financiera">
+  <title>De Google Sheets a FinSimLab | FinSimLab</title><meta name="description" content="Laboratorio de simulación financiera">
   <link rel="canonical" href="https://finsimlab.com/es/blog/origin-story/">
   <link rel="alternate" hreflang="en" href="https://finsimlab.com/en/blog/origin-story/">
   <link rel="alternate" hreflang="es" href="https://finsimlab.com/es/blog/origin-story/">
+  <link rel="alternate" hreflang="fr" href="https://finsimlab.com/fr/blog/origin-story/">
+  <link rel="alternate" hreflang="de" href="https://finsimlab.com/de/blog/origin-story/">
+  <link rel="alternate" hreflang="it" href="https://finsimlab.com/it/blog/origin-story/">
   <link rel="alternate" hreflang="x-default" href="https://finsimlab.com/blog/origin-story/">
   <link rel="icon" type="image/svg+xml" href="/src/frontend/web/ifs/IFS.svg?v=20260404-1">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preload" href="/src/frontend/web/landing/fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin="">
-  <script src="/es/blog/origin-story/bundle.1785442423075.js" defer=""></script>
-  <link rel="stylesheet" href="/src/frontend/web/landing/styles.css?v=20260729-heading-focus1">
+  <script src="/es/blog/origin-story/bundle.1798678807962.js" defer=""></script>
+  <link rel="stylesheet" href="/src/frontend/web/landing/styles.css?v=20261215-1">
   <link rel="stylesheet" href="/src/frontend/web/blog/styles.css?v=20260728-blog-title1">
   <noscript><style>#landing-logo-title { visibility: visible; }</style></noscript>
 
   
   
 </head>
-<body>
+<body data-1p-ignore="">
   <svg class="landing-icon-sprite" aria-hidden="true">
     <symbol id="landing-icon-chart" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M7 15l4-4 3 2 5-6"></path></symbol>
     <symbol id="landing-icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></symbol>
@@ -66,29 +69,29 @@
         </div>
         <nav>
           <ul data-site-nav="landing">
-            <li><a href="/#features" data-scroll-to="features" data-i18n="page.navigation.features">Prestaciones</a></li>
-            <li><a href="/#how-it-works" data-scroll-to="how-it-works" data-i18n="page.navigation.howItWorks">Cómo usar</a></li>
+            <li><a href="/#features" data-scroll-to="features" data-i18n="page.navigation.features">Funciones</a></li>
+            <li><a href="/#how-it-works" data-scroll-to="how-it-works" data-i18n="page.navigation.howItWorks">Cómo funciona</a></li>
             <li><a href="/#about-me" data-scroll-to="about-me" data-i18n="page.navigation.about">Autor</a></li>
             <li data-landing-blog-nav="" hidden="" aria-hidden="true"><a href="/blog/" data-site-view-target="blog"><span data-i18n="page.navigation.blog">Blog</span></a></li>
           </ul>
         </nav>
       </div>
     </header>
-    <div data-site-panels=""><main data-site-panel="blog" data-site-view-root=""><div data-blog-content=""><article class="article"><div class="prose"><header class="article-header"><h1>De Google Sheets a FinSimLab</h1><time class="article-date" datetime="2026-05-15">may 2026</time></header><p>Cuando empecé a pensar en invertir, no quería entregarle mis finanzas a una compañía de seguros cuyo asesor me iba a querer vender sus productos con comisiones altísimas; quería aprender a manejar mis propias finanzas. Pero saber cómo hacer eso no es trivial, y menos en Irlanda, que es donde vivo.</p>
-<p>Así que contraté a un asesor financiero por una tarifa fija, quien me dio muy buenos consejos y una proyección de mi futuro financiero acompañada de gráficos y datos muy interesantes. Cuando vi el informe, enseguida quise hacer todo tipo de cambios, experimentar con cientos de escenarios distintos y ver cómo impactaban el resultado, para poder contestar preguntas como <em>¿qué pasa si demoramos la compra de la casa un año?</em>, <em>¿qué pasa si gastamos 5% menos?</em>, <em>¿qué pasa si invierto un poco más?</em>, <em>¿qué pasa si sube la inflación?</em>, <em>¿qué pasa si...?</em>, 	<em>¿qué pasa si...?</em>, <em>¿qué pasa si...?</em>.</p>
-<h3>La planilla</h3>
-<p>Lo primero que probé fué la planilla de cálculo Google Sheets. Pero las fórmulas se me quedaron cortas, y dado que tengo experiencia desarrollando software, usé el lenguaje de scripting de Google Sheets (javascript), y escribí el motor de un simulador financiero. La planilla me daba la interfaz de usuario.</p>
-<p>Corrí muchos experimentos con la planilla. Aprender lo que era posible hizo que las reuniones con mi asesor financiero sean más productivas. Iba con un una idea más clara de la situación y con hipótesis e ideas que quería revisar con él.</p>
-<p>Me di cuenta de que era una herramienta muy útil, así que la <a href="https://www.reddit.com/r/irishpersonalfinance/comments/hl59bt/im_sharing_my_ireland_retirement_simulator/">compartí</a> en un subreddit de finanzas personales de Irlanda y tuvo muy buena respuesta. Pero cada vez que yo hacía un cambio los usuarios se veían forzados a hacer una nueva copia y re-ingresar todos sus datos, así que empecé a pensar en convertirla en una página web. Pero tenía un trabajo estresante y una familia, y nunca parecía el momento adecuado.</p>
+    <div data-site-panels=""><main data-site-panel="blog" data-site-view-root=""><div data-blog-content=""><article class="article"><div class="prose"><header class="article-header"><h1>De Google Sheets a FinSimLab</h1><time class="article-date" datetime="2026-05-15">may 2026</time></header><p>Cuando empecé a invertir, no quería entregarle mis finanzas a una compañía de seguros cuyo asesor me iba a querer vender sus productos con comisiones altísimas. Quería aprender a manejar mis propias finanzas. Pero saber cómo hacer eso no es trivial, y menos en Irlanda, que es donde vivo.</p>
+<p>Así que contraté a un asesor financiero por una tarifa fija, quien me dio muy buenos consejos y una proyección de mi futuro financiero con gráficos y datos muy interesantes. Cuando vi el informe, enseguida quise hacer todo tipo de cambios, experimentar con mil escenarios distintos y ver cómo afectaban al resultado para poder contestar preguntas como <em>¿qué pasa si demoramos la compra de la casa un año?</em>, <em>¿qué pasa si gastamos un 5% menos?</em>, <em>¿qué pasa si invertimos un poco más?</em>, <em>¿qué pasa si aumenta la inflación?</em>, <em>¿qué pasa si...?</em>, <em>¿qué pasa si...?</em>, <em>¿qué pasa si...?</em>.</p>
+<h3>La hoja de cálculo</h3>
+<p>Lo primero que probé fue Google Sheets. Pero con fórmulas solamente no alcanzaba, asi que puse en práctica mi experiencia en desarrollo de software para escribir el motor de un simulador financiero usando el lenguaje de programación de Google Sheets (JavaScript). La hoja de cálculo servía de interfaz de usuario.</p>
+<p>Pude hacer muchos experimentos con la hoja de cálculo. Aprender lo que era posible hizo que las reuniones con mi asesor financiero fueran más productivas. Llegaba con una idea más clara de la situación y algunas conclusiones que quería consultar con él.</p>
+<p>Me di cuenta de que era una herramienta muy útil, así que la <a href="https://www.reddit.com/r/irishpersonalfinance/comments/hl59bt/im_sharing_my_ireland_retirement_simulator/">compartí</a> en un subreddit de finanzas personales de Irlanda y tuvo muy buena respuesta. Pero cada vez que hacía un cambio, la gente tenía que hacer una nueva copia y volver a poner todos sus datos, así que consideré convertirla en una página web. Pero tenía un trabajo estresante y una familia, y nunca parecía el momento adecuado.</p>
 <h3>FinSim.ie</h3>
-<p>Pero sucedió que perdí mi trabajo, y para ese entonces ya habían aparecidos las herramientas de programación con IA. Así que pasé de trabajar para otros a trabajar para mi, a mi propio ritmo, y disfrutando de experimentar con estas nuevas herramientas. Usé IA para ayudarme a crear una página web reproduciendo la planilla, le inserté el código y el modelo fiscal que la hacían funcionar, y la publiqué en <a href="https://finsim.ie">finsim.ie</a>, de uso gratis y para sólo para Irlanda. También tuve buena respuesta y feedback valioso.</p>
-<p>Después empecé a considerar la posibilidad de modelar otros países, lo que abriría la puerta a experimentar con escenarios que incluyeran la relocación a otro país y contestar preguntas como "¿qué pasaría si me jubilo antes y me mudo a un país con impuestos y costo de vida más bajos?" Me pareció una idea muy interesante y con un alcance global. Así fue que compré el dominio finsimlab.com y puse manos a la obra.</p>
+<p>Pero entonces perdí mi trabajo. Para ese entonces ya habían aparecido las herramientas de programación con IA. Así que pasé de trabajar para otros a trabajar para mí, a mi propio ritmo, y la verdad que me resultó fascinante experimentar con estas nuevas herramientas. Con ayuda de la IA creé una página web que reproducía fielmente la hoja de cálculo. Le agregué el código y el modelo fiscal de Irlanda que hacían funcionar la hoja de cálculo, y la publiqué en <a href="https://finsim.ie">finsim.ie</a>. Una vez más, fue bien recibido y hubo buen feedback.</p>
+<p>Habiendo vivido la experiencia de mudarme de Argentina a Irlanda, empecé a considerar la posibilidad de modelar otros países y la posibilidad de traslado a otro país, para responder a preguntas como <em>¿qué pasa si me retiro antes y nos mudamos a un país con impuestos más bajos y un menor costo de vida?</em> Eso sería muy útil y abriría la puerta al mundo entero. Así fue que compré el dominio finsimlab.com y puse manos a la obra.</p>
 <h3>FinSimLab.com</h3>
-<p>Me llevó bastante más tiempo desarrollarlo de lo esperado, y mientras tanto las herramientas evolucionaron a un ritmo increíble. Pude probar muchos modelos de IA y diferentes técnicas para usarlos, aprendí lo que funciona y lo que no, que muchas de las técnicas que usaba como desarrollador profesional también funcionan acá, y a eso se suman muchas otras técnicas nuevas que también son necesarias.</p>
-<p>Pero no usé IA sólo porque soy perezoso, que lo soy, o porque me atraen los chiches nuevos, que si, lo hacen. También la usé porque me permitió expandir en dos dimensiones: agregando modelos fiscales de diferentes países, y traduciendo el sitio a idiomas que no domino.</p>
+<p>Me llevó bastante más tiempo desarrollarlo de lo esperado, y mientras tanto las herramientas evolucionaron a un ritmo increíble. Pude probar muchos modelos y técnicas de IA. Aprendí qué funciona y qué no. Descubrí que muchas de las técnicas que usaba como desarrollador profesional también se aplican acá y que hacía falta aprender muchas otras.</p>
+<p>Pero no usé la IA solo porque soy perezoso (que lo soy), o porque me atraen los chiches nuevos (claro que si). También la usé porque me permitió agregar modelos fiscales de distintos países y traducir el sitio a idiomas que no domino.</p>
 <h3>Cómo sigue la historia</h3>
-<p>Ahora que lo llevé a un punto en el que creo que está listo para publicar, mi foco pasa al marqueting, que definitivamente no es mi fuerte. No voy a usar IA para mis comunicaciones con ustedes, como este blog o al responder al feedback, salvo para traducir a un idioma que no hablo. El contacto humano genuino es mucho más importante para mi que los números.</p>
-<p>Te invito a probarlo. Espero tener la oportunidad de conversar con vos, conocer tu opinión y ayudarte a sacar partido de este proyecto, que nació de mi pasión por el desarrollo de software y la educación financiera.</p>
+<p>Ahora que creo que el simulador está listo para el público, me tendría que ocupar del marketing, que definitivamente no es mi fuerte. No voy a usar IA para comunicarme con ustedes en este blog ni para responder a los comentarios, salvo para traducir a un idioma que no hablo. El contacto humano genuino es mucho más importante para mí que los números.</p>
+<p>Te invito a probarlo. Espero tener la oportunidad de conversar con vos, conocer tu opinión y ayudarte a sacar partido de este proyecto.</p>
 </div></article></div></main><template data-site-home-template=""><main data-site-panel="home" data-site-view-root="">  <section id="top" class="hero">
     <div class="container">
       <div class="hero-content">
@@ -97,14 +100,14 @@
         </div>
         <h3 class="hero-what-if-line" data-landing-what-if-line="" data-ready="false" aria-live="polite"></h3>
         <h2 data-i18n="page.hero.title">Tu laboratorio de finanzas personales</h2>
-        <p data-i18n="page.hero.description">Un entorno privado para explorar escenarios de vida, inversión y jubilación en distintos países, todo en tu navegador. Empieza gratis y desbloquea modelos fiscales de países reales cuando los necesites.</p>
+        <p data-i18n="page.hero.description">Un entorno de pruebas privado para explorar escenarios de vida, inversión y retiro en distintos países, todo en tu navegador. Empieza gratis y desbloquea modelos fiscales de países reales cuando los necesites.</p>
         <a href="/lab/" class="cta-button" data-i18n="page.hero.action">Empezar a planificar</a>
       </div>
       <div class="hero-image">
         <div class="landing-hero-composite" data-landing-hero-composite="">
           <img class="landing-hero-composite-background is-active" alt="" aria-hidden="true">
           <img class="landing-hero-composite-background" alt="" aria-hidden="true">
-          <img class="landing-hero-composite-foreground" src="/src/frontend/web/landing/view.png" alt="Planifica tu vida y tu jubilación con FinSim" data-i18n-attr="alt:page.hero.imageAlt">
+          <img class="landing-hero-composite-foreground" src="/src/frontend/web/landing/view.png" alt="Planifica tu vida y tu retiro con FinSim" data-i18n-attr="alt:page.hero.imageAlt">
           <span class="landing-hero-composite-filename" data-landing-hero-background-filename="" aria-hidden="true"></span>
         </div>
       </div>
@@ -113,7 +116,7 @@
 
   <section id="features" class="features">
     <div class="container">
-      <h2 data-i18n="page.features.title">Prestaciones</h2>
+      <h2 data-i18n="page.features.title">Funciones principales</h2>
       <div class="features-grid">
         <div class="feature-card">
           <div class="feature-icon"><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-chart"></use></svg></div>
@@ -143,7 +146,7 @@
         <div class="feature-card">
           <div class="feature-icon"><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-table"></use></svg></div>
           <h3 data-i18n="page.features.data.title">Análisis detallado de datos</h3>
-          <p data-i18n="page.features.data.description">Explora en detalle las cifras año por año. Analiza de dónde viene cada número.</p>
+          <p data-i18n="page.features.data.description">Explora en detalle las cifras año por año. Pasa el cursor sobre cada cifra para ver de dónde proviene.</p>
         </div>
       </div>
     </div>
@@ -151,7 +154,7 @@
 
   <section id="how-it-works" class="how-it-works">
     <div class="container">
-      <h2 data-i18n="page.howItWorks.title">Cómo usarlo</h2>
+      <h2 data-i18n="page.howItWorks.title">Cómo funciona</h2>
       <div class="steps">
         <div class="step">
           <div class="step-content">
@@ -159,7 +162,7 @@
               <span class="step-number" data-i18n="page.howItWorks.input.number">1</span>
               <h3 data-i18n="page.howItWorks.input.title">Introduce tus datos financieros</h3>
             </div>
-            <p data-i18n="page.howItWorks.input.description">Introduce tu situación financiera actual, tus objetivos y las tu estimación de las condiciones económicas futuras. Recibe ayuda detallada para cada campo. Todo permanece en tu navegador. Una guía interactiva te ayuda a empezar.</p>
+            <p data-i18n="page.howItWorks.input.description">Introduce tu situación financiera actual, tus objetivos y las condiciones económicas previstas. Recibe ayuda detallada para cada campo. Todo permanece en tu navegador. La configuración guiada te ayuda a empezar.</p>
           </div>
         </div>
         <div class="step">
@@ -200,7 +203,7 @@
         <div class="about-text">
           <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-code"></use></svg><span data-i18n="page.about.developer">Soy desarrollador de software, con pasión por la educación financiera y una inquietud personal que necesitaba resolver.</span></p>
           <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-bulb"></use></svg><span data-i18n="page.about.motivation">Cuando empecé mi camino como inversor, contraté a un asesor financiero que me dio buenos consejos y una visión de mi futuro financiero con buenos gráficos y datos. Pero el ingeniero que llevo dentro quería jugar con los números y ver cómo afectaban al resultado.</span></p>
-          <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-table"></use></svg><span><span data-i18n="page.about.historyBeforeLink">Primero creé una hoja de cálculo de Google y</span> <a href="https://www.reddit.com/r/irishpersonalfinance/comments/hl59bt/im_sharing_my_ireland_retirement_simulator/" target="_blank" rel="noopener noreferrer" data-i18n="page.about.historyLink">la compartí en reddit</a><span data-i18n="page.about.historyAfterLink">, pero cada vez que hacía un cambio obligaba a los usuarios a crear una copia nueva y volver a introducir sus datos. Así que la convertí en este sitio web.</span></span></p>
+          <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-table"></use></svg><span><span data-i18n="page.about.historyBeforeLink">Primero creé una hoja de cálculo de Google y</span> <a href="https://www.reddit.com/r/irishpersonalfinance/comments/hl59bt/im_sharing_my_ireland_retirement_simulator/" target="_blank" rel="noopener noreferrer" data-i18n="page.about.historyLink">la compartí en Reddit</a><span data-i18n="page.about.historyAfterLink">, pero cada vez que hacía un cambio obligaba a los usuarios a crear una copia nueva y volver a introducir sus datos. Así que la convertí en este sitio web.</span></span></p>
           <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-users"></use></svg><span data-i18n="page.about.access">Creo que todo el mundo debería tener acceso a herramientas que le ayuden a mejorar su comprensión financiera para mantener conversaciones más productivas con asesores profesionales.</span></p>
           <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-heart"></use></svg><span data-i18n="page.about.hope">Espero que esta herramienta te ayude tanto como me ayudó a mí.</span></p>
         </div>
@@ -218,7 +221,7 @@
   <section id="disclaimer" class="disclaimer disclaimer-bottom">
     <div class="container">
       <div class="disclaimer-simple">
-        <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-info"></use></svg> <strong data-i18n="page.disclaimer.label">Solo con fines educativos:</strong> <span data-i18n="page.disclaimer.text">Esto no es una herramienta de presupuesto ni asesoramiento financiero, de inversión, fiscal o legal. No tomes decisiones importantes de vida basándote en esto. No sustituye a un buen asesor financiero.</span></p>
+        <p><svg class="landing-icon" aria-hidden="true"><use href="#landing-icon-info"></use></svg> <strong data-i18n="page.disclaimer.label">Solo con fines educativos:</strong> <span data-i18n="page.disclaimer.text">Esto no es una herramienta de presupuesto ni asesoramiento financiero, de inversión, fiscal o legal. No tomes decisiones importantes en tu vida basándote en esto. No sustituye a un buen asesor financiero.</span></p>
       </div>
     </div>
   </section>
@@ -233,10 +236,11 @@
 
   <script id="landing-runtime-config" type="application/json">{"blogEnabled":true,"backgrounds":["/src/frontend/web/landing/backgrounds/ar01.png","/src/frontend/web/landing/backgrounds/ar02.png","/src/frontend/web/landing/backgrounds/ar05.png","/src/frontend/web/landing/backgrounds/at01.png","/src/frontend/web/landing/backgrounds/ch01.png","/src/frontend/web/landing/backgrounds/cz01.png","/src/frontend/web/landing/backgrounds/de01.jpg","/src/frontend/web/landing/backgrounds/es01.png","/src/frontend/web/landing/backgrounds/fr01.png","/src/frontend/web/landing/backgrounds/fr02.png","/src/frontend/web/landing/backgrounds/gb01.png","/src/frontend/web/landing/backgrounds/gr01.png","/src/frontend/web/landing/backgrounds/ie01.png","/src/frontend/web/landing/backgrounds/ie03.png","/src/frontend/web/landing/backgrounds/ie04.png","/src/frontend/web/landing/backgrounds/it01.png","/src/frontend/web/landing/backgrounds/nl01.jpg","/src/frontend/web/landing/backgrounds/pt01.png","/src/frontend/web/landing/backgrounds/xx01.png","/src/frontend/web/landing/backgrounds/xx02.png","/src/frontend/web/landing/backgrounds/xx03.png","/src/frontend/web/landing/backgrounds/xx04.png","/src/frontend/web/landing/backgrounds/xx05.png","/src/frontend/web/landing/backgrounds/xx06.png"],"backgroundSettings":{"_startImage":"xx01.png","ar01.png":{"position":{"x":52.19,"y":0},"zoom":1.05},"ar02.png":{"position":{"x":0,"y":100},"zoom":1},"ar05.png":{"position":{"x":50,"y":66.63},"zoom":1},"at01.png":{"position":{"x":50,"y":34.35},"zoom":1},"ch01.png":{"position":{"x":0,"y":43.39},"zoom":1.2},"cz01.png":{"position":{"x":50,"y":100},"zoom":1},"de01.jpg":{"position":{"x":50,"y":9.46},"zoom":1},"es01.png":{"position":{"x":0,"y":51.89},"zoom":1.1},"fr01.png":{"position":{"x":50,"y":100},"zoom":1},"fr02.png":{"position":{"x":50,"y":0},"zoom":1},"gb01.png":{"position":{"x":50,"y":100},"zoom":1},"gr01.png":{"position":{"x":50,"y":100},"zoom":1},"ie01.png":{"position":{"x":77.54,"y":85.41},"zoom":1.85},"ie03.png":{"position":{"x":100,"y":73.77},"zoom":1.2},"ie04.png":{"position":{"x":50.64,"y":50},"zoom":1},"it01.png":{"position":{"x":50,"y":100},"zoom":1},"nl01.jpg":{"position":{"x":50,"y":0},"zoom":1},"pt01.png":{"position":{"x":50,"y":36.48},"zoom":1},"xx01.png":{"position":{"x":23.25,"y":100},"zoom":1.2},"xx02.png":{"position":{"x":0,"y":100},"zoom":1.2},"xx03.png":{"position":{"x":50,"y":100},"zoom":1},"xx04.png":{"position":{"x":50,"y":100},"zoom":1},"xx05.png":{"position":{"x":0,"y":100},"zoom":1.4},"xx06.png":{"position":{"x":100,"y":100},"zoom":1.15}}}</script>
   <script>
-    window.FinSimTextManifestUrl = "/src/frontend/web/assets/text-languages.json?v=20260728-1";
+    window.FinSimTextManifestUrl = "/src/frontend/web/assets/text-languages.json?v=20261230-3";
     window.FinSimLandingRouteLanguage = "es";
-    window.FinSimPublicShellConfig = {"initialView":"blog","blogEnabled":true,"durationMs":600,"urls":{"home":"/","blog":"/blog/"},"views":{"home":{"title":"FinSimLab | Laboratorio de simulación financiera","description":"Laboratorio de simulación financiera"},"blog":{"title":"De Google Sheets a FinSimLab | FinSimLab","description":"Laboratorio de Simulación Financiera"}}};
+    window.FinSimPublicShellConfig = {"initialView":"blog","blogEnabled":true,"durationMs":600,"urls":{"home":"/","blog":"/blog/"},"views":{"home":{"title":"FinSimLab | Laboratorio de simulación financiera","description":"Laboratorio de simulación financiera"},"blog":{"title":"De Google Sheets a FinSimLab | FinSimLab","description":"Laboratorio de simulación financiera"}}};
   </script>
+  
   
   
   

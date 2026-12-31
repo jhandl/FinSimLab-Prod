@@ -31,6 +31,8 @@ GlobalAssetGrowth_globalEquity,7%
 GlobalAssetVolatility_globalEquity,15%
 GlobalAssetGrowth_globalBonds,5%
 GlobalAssetVolatility_globalBonds,10%
+LocalAssetGrowth_ie_shares,6%
+LocalAssetVolatility_ie_shares,15%
 LocalAssetGrowth_ar_valoresCNV,0%
 LocalAssetVolatility_ar_valoresCNV,0%
 LocalAssetGrowth_ar_cripto,0%
@@ -52,13 +54,11 @@ P2PensionContrib_ie,10%
 PensionCapped_ie,Yes
 PensionCapped_ar,Yes
 WrapperFee_ie_indexFunds,0%
-WrapperFee_ie_shares,1%
 WrapperFee_ie_pensionP1,0%
 WrapperFee_ie_pensionP2,0%
 TaxCredit_personal_ie,4000
 TaxInput_ie_personal,4000
 MixConfig_ie_indexFunds_asset1,globalEquity
-MixConfig_ie_shares_asset1,globalEquity
 MixConfig_ie_pensionP1_asset1,globalBonds
 MixConfig_ie_pensionP2_asset1,globalBonds
 MixConfig_ar_cedears_asset1,globalEquity

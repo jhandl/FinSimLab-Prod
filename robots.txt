@@ -4,4 +4,7 @@ Allow: /$
 Allow: /blog/
 Allow: /en/
 Allow: /es/
+Allow: /fr/
+Allow: /de/
+Allow: /it/
 Sitemap: https://finsimlab.com/sitemap.xml

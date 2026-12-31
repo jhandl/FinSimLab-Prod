@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "assetVersion": "20260728-1",
+  "assetVersion": "20261230-3",
   "surfaces": {
     "landing": {
       "structure": "/src/frontend/web/assets/ui-landing.yml"
@@ -29,6 +29,33 @@
         "landing": "/src/frontend/web/assets/landing-es.yml",
         "app": "/src/frontend/web/assets/text-app-es.yml",
         "blog": "/src/frontend/web/assets/blog-es.yml"
+      }
+    },
+    {
+      "code": "fr",
+      "dir": "ltr",
+      "bundles": {
+        "landing": "/src/frontend/web/assets/landing-fr.yml",
+        "app": "/src/frontend/web/assets/text-app-fr.yml",
+        "blog": "/src/frontend/web/assets/blog-fr.yml"
+      }
+    },
+    {
+      "code": "de",
+      "dir": "ltr",
+      "bundles": {
+        "landing": "/src/frontend/web/assets/landing-de.yml",
+        "app": "/src/frontend/web/assets/text-app-de.yml",
+        "blog": "/src/frontend/web/assets/blog-de.yml"
+      }
+    },
+    {
+      "code": "it",
+      "dir": "ltr",
+      "bundles": {
+        "landing": "/src/frontend/web/assets/landing-it.yml",
+        "app": "/src/frontend/web/assets/text-app-it.yml",
+        "blog": "/src/frontend/web/assets/blog-it.yml"
       }
     }
   ]

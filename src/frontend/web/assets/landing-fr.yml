@@ -1,0 +1,143 @@
+LanguageSelector:
+  label: Langue
+  auto: Auto
+  loadError: Impossible de charger la langue sélectionnée. Votre langue actuelle reste inchangée.
+LanguageNames:
+  en: anglais
+  es: espagnol
+  fr: français
+  de: allemand
+  it: italien
+CountryNames:
+  si: Slovénie
+  sk: Slovaquie
+  lt: Lituanie
+  hu: Hongrie
+  gr: Grèce
+  br: Brésil
+  ro: Roumanie
+  mt: Malte
+  lv: Lettonie
+  cz: Tchéquie
+  cy: Chypre
+  lu: Luxembourg
+  hr: Croatie
+  us: États-Unis
+  pl: Pologne
+  ee: Estonie
+  nl: Pays-Bas
+  fi: Finlande
+  dk: Danemark
+  se: Suède
+  it: Italie
+  fr: France
+  de: Allemagne
+  es: Espagne
+  xx: Bac à sable
+  at: Autriche
+  be: Belgique
+  bg: Bulgarie
+  ie: Irlande
+  ch: Suisse
+  pt: Portugal
+  ar: Argentine
+page:
+  title: FinSimLab | Laboratoire de simulation financière
+  brand:
+    name: FinSimLab
+    separator: ' - '
+    tagline: Laboratoire de simulation financière
+  navigation:
+    features: Fonctionnalités
+    howItWorks: Comment ça marche
+    about: À propos
+    blog: Blog
+  hero:
+    eyebrow: Et si…
+    title: Votre laboratoire de finances personnelles
+    description: Un bac à sable privé pour explorer des scénarios de vie, d’investissement et de retraite dans plusieurs pays, directement dans votre navigateur. Commencez gratuitement, puis déverrouillez les modèles fiscaux de pays réels selon vos besoins.
+    action: Planifier
+    imageAlt: Planifiez votre vie et votre retraite avec FinSim
+    prompts:
+      - l’inflation augmentait
+      - je partais plus tôt à la retraite
+      - je partais plus tard à la retraite
+      - nous déménagions dans un autre pays (<country>)
+      - le marché s’effondrait
+      - je cotisais davantage pour ma retraite
+      - nous augmentions la part des obligations dans notre portefeuille
+      - nous achetions une maison plus petite
+      - nous reportions l’achat de notre maison
+      - j’achetais un bien immobilier à louer
+      - je faisais une pause dans ma carrière
+      - j’obtenais une promotion
+      - je perdais mon emploi
+      - l’un de nous arrêtait de travailler
+      - je remboursais intégralement le solde de mon prêt hypothécaire
+      - je remboursais une partie de mon prêt hypothécaire par anticipation
+      - nous souscrivions un prêt hypothécaire plus important
+      - mon ou ma partenaire partait plus tôt à la retraite
+      - je vivais jusqu’à 100 ans
+      - j’atteignais le plafond de mes cotisations de retraite
+      - le marché stagnait pendant 5 ans
+      - nous conservions davantage de liquidités
+      - nous réduisions nos dépenses
+      - nous avions un enfant
+      - nous avions un autre enfant
+      - les taux des prêts hypothécaires augmentaient
+      - nous restions locataires à vie
+      - nous emménagions dans un logement plus petit à la retraite
+  features:
+    title: Principales fonctionnalités
+    scenario:
+      title: Planification de scénarios
+      description: Modélisez votre avenir financier en personnalisant les événements de la vie et les conditions économiques.
+    countries:
+      title: Moteur fiscal multipays
+      description: Le simulateur modélise la fiscalité locale de plusieurs pays. Découvrez ce qui se passe si vous déménagez dans un autre pays.
+    privacy:
+      title: Confidentialité dès la conception
+      description: Les données de votre scénario restent sur votre appareil. Nous ne vous demandons pas de connecter votre compte bancaire. Nous ne recevons votre adresse e-mail que si vous achetez une licence.
+    stress:
+      title: Tests de résistance
+      description: Mettez votre plan financier à l’épreuve des krachs boursiers et des conditions économiques défavorables.
+    likelihood:
+      title: Probabilité de réussite
+      description: Évaluez la probabilité de réussite grâce à des simulations fondées sur la volatilité.
+    data:
+      title: Analyse approfondie des données
+      description: Consultez le détail des chiffres année par année. Survolez chaque chiffre pour en connaître l’origine.
+  howItWorks:
+    title: Comment ça marche
+    input:
+      number: '1'
+      title: Saisissez vos données financières
+      description: Indiquez votre situation financière actuelle, vos objectifs et les conditions économiques prévues. Une aide détaillée est disponible pour chaque champ. Toutes vos données restent dans votre navigateur. La configuration guidée vous aide à démarrer.
+    events:
+      number: '2'
+      title: Ajoutez des événements de la vie
+      description: Créez des événements pour représenter vos revenus, vos dépenses et les grands changements de votre vie, comme l’achat d’une maison ou un changement d’emploi. Un assistant vous guide dans la création de ces événements.
+    simulate:
+      number: '3'
+      title: Exécutez la simulation
+      description: Découvrez comment votre situation financière pourrait évoluer grâce à des graphiques détaillés et à des résultats présentés année par année. Obtenez une vue d’ensemble ou examinez les chiffres en détail.
+    compare:
+      number: '4'
+      title: Modifiez un seul élément et comparez
+      description: Ajustez vos hypothèses, enregistrez différentes versions de votre plan, repérez les points où il risque le plus d’échouer et découvrez quelles décisions font vraiment la différence.
+  about:
+    title: À propos
+    developer: Je suis développeur de logiciels et passionné d’éducation financière. J’avais aussi un problème que je tenais à résoudre.
+    motivation: Quand j’ai commencé à investir, j’ai fait appel à un conseiller financier qui m’a donné de judicieux conseils et m’a présenté une projection de ma situation financière à l’aide de beaux graphiques et de données chiffrées. Mais mon côté ingénieur me donnait envie de jouer avec les chiffres pour voir comment ils influaient sur le résultat.
+    historyBeforeLink: J’ai d’abord créé une feuille de calcul dans Google Sheets et
+    historyLink: je l’ai partagée sur Reddit
+    historyAfterLink: ', mais chaque modification de ma part obligeait les utilisateurs à en faire une nouvelle copie et à saisir de nouveau leurs données. J’en ai donc fait ce site web.'
+    access: Je pense que tout le monde devrait avoir accès à des outils qui aident à mieux comprendre les questions financières pour avoir des échanges plus constructifs avec des conseillers professionnels.
+    hope: J’espère que cet outil vous aidera autant qu’il m’a aidé.
+  callToAction:
+    title: Prêt à explorer votre avenir financier ?
+    action: Lancer le simulateur
+  disclaimer:
+    label: "À des fins pédagogiques uniquement\_:"
+    text: Ce simulateur n’est pas un outil de gestion budgétaire et ne fournit aucun conseil financier, fiscal, juridique ou en matière d’investissement. Ne vous fondez pas sur ses résultats pour prendre des décisions importantes dans votre vie. Il ne remplace pas un bon conseiller financier.
+  footer: © 2026 FinSimLab

@@ -5,7 +5,34 @@ LanguageSelector:
 LanguageNames:
   en: English
   es: Spanish
+  fr: French
+  de: German
+  it: Italian
 CountryNames:
+  si: Slovenia
+  sk: Slovakia
+  lt: Lithuania
+  hu: Hungary
+  gr: Greece
+  br: Brazil
+  ro: Romania
+  mt: Malta
+  lv: Latvia
+  cz: Czechia
+  cy: Cyprus
+  lu: Luxembourg
+  hr: Croatia
+  us: United States
+  pl: Poland
+  ee: Estonia
+  nl: Netherlands
+  fi: Finland
+  dk: Denmark
+  se: Sweden
+  it: Italy
+  fr: France
+  de: Germany
+  es: Spain
   xx: Sandbox
   at: Austria
   be: Belgium
@@ -130,9 +157,11 @@ Simulator:
     inflation: Inflation
     inflationCountry: Inflation ({country})
   pensions:
-    pension: Pension
-    yourPension: Your Pension
-    theirPension: Their Pension
+    pension: Private pension
+    yourPension: Your private pension
+    theirPension: Their private pension
+    yourWorkplace: 'Your {scheme}'
+    theirWorkplace: 'Their {scheme}'
     contributionCapped: Pension Contrib. Capped
     statePension: State Pension ({period})
     yourStatePension: Your State Pension ({period})
@@ -141,6 +170,18 @@ Simulator:
       weekly: Weekly
       monthly: Monthly
       annual: Annual
+    guidance:
+      state:
+        primary: Enter your expected gross state pension payment for the selected period ({period}).
+        partner: Enter your partner's expected gross state pension payment for the selected period ({period}).
+      contribution:
+        primary: Enter the percentage of your gross salary you expect to contribute to your private pension.
+        partner: Enter the percentage of your partner's gross salary they expect to contribute to their private pension.
+        household: Enter each person's contribution as a percentage of their own gross salary.
+      banded: The maximum contribution percentage depends on age.
+      fixed: The maximum contribution rate is {rate}.
+      max: Use Max to contribute at the applicable maximum percentage.
+      annualCap: When contribution capping is enabled, the model applies the contribution rate to annual earnings up to {amount}.
     capOptions:
       'Yes': Contributions are capped at the configured annual limit.
       'No': Contributions are not capped at the configured annual limit.
@@ -165,7 +206,7 @@ Simulator:
       pensionContribution: P.Contrib
       pensionContributionTooltip: Amount contributed to private pensions (excluding employer match)
       inflows: Inflows
-      inflowsTooltip: Cash inflows after taxes (excludes pension contributions)
+      inflowsTooltip: Cash inflows after taxes and pension contributions
       outflows: Outflows
       outflowsTooltip: Total annual expenses
       realEstate: R.Estate
@@ -434,15 +475,17 @@ Simulator:
           singleLabel: Salary Income
           jointLabel: Your Salary
         - code: SInp
-          singleLabel: Salary (no pension)
-          jointLabel: Your Salary (no pension)
+          singleLabel: Salary (no private pension)
+          jointLabel: Your Salary (no private pension)
         - code: SI2
           jointLabel: Their Salary
         - code: SI2np
-          jointLabel: Their Salary (no pension)
+          jointLabel: Their Salary (no private pension)
       labels:
         NOP: No Operation
         UI: RSU Income
+        yourRsus: Your RSUs
+        partnerRsus: Their RSUs
         RI: Rental Income
         DBI: Defined Benefit Income
         FI: Tax-free Income
@@ -544,7 +587,7 @@ Simulator:
     demoScenarioName: demo
     autosaveName: Autosave
     savePrompt: 'Save scenario as (file name):'
-    shareText: FinSim scenario
+    shareText: FinSimLab scenario
     csvDescription: CSV Files
     ready: Ready
     confirmLoad:
@@ -591,7 +634,7 @@ Simulator:
     dbiConflict: This defined benefit income is in {destinationCountry}, which does not support DBI.
     boundaryQuestion: What should happen with this {noun} after your move to {destinationCountry}?
     jurisdictionChange: This {noun} moved from {originCountry} to {destinationCountry}. Keep as {originCurrency} or change to {destinationCurrency}?
-    nonPensionableSalary: Are you converting this salary to a non-pensionable salary after your move to {destinationCountry}?
+    nonPensionableSalary: After the move to {destinationCountry}, should this salary stop funding a private pension?
     propertyRelevant: Is this {noun} in {country} still relevant?
     eventRelevant: Is this {noun} still relevant after your move to {destinationCountry}?
     impactDetected: Relocation impact detected for this event.
@@ -645,8 +688,8 @@ Simulator:
         label: Keep as is
         tooltip: Let this event continue unchanged after the relocation (keeping its current value of {amount} {currency}).
       convertSalary:
-        label: Convert to "Salary (no pension)"
-        tooltip: Converts this to a non-pensionable salary event.
+        label: Convert to "Salary (no private pension)"
+        tooltip: Private contributions stop for this salary. Automatic enrolment may still apply.
       removeEvent:
         label: Remove
         tooltip: Delete this event.
@@ -964,10 +1007,31 @@ CountryAccessCheckout:
     foundingPricingBanner: 'Founders offer: pay once for lifetime access. Every update included.'
     pricing:
       oneTimeSuffix: ' once'
+    billing:
+      paused: 'New purchases are paused. You can still manage your account.'
+      pending: 'Refund requested. Your access stays active while Stripe processes it.'
+      refundFailed: 'Refund failed.'
+      refundCanceled: 'Refund canceled.'
+      refundAction: 'Stripe needs more information for your refund.'
+      refundReview: 'Refund under review.'
+      refundHelp: 'Support will email you after checking the payment with Stripe.'
+      review: 'Under review. Contact support if you need help with your payment.'
+      purchase: 'Buy a plan'
+      renew: 'Renew your plan'
+      tier_upgrade: 'Upgrade your plan'
+      changed: 'Terms changed.'
+      price: 'Price {full} · Discount {discount} · Due {due}'
+      annual: '12 months from payment'
+      grace: '{days} days of grace'
+      promo: 'Payment replaces your free access immediately. Unused promo time has no cash value.'
+      adjustments: 'Stripe shows any tax and currency conversion before payment. Continue to Checkout?'
+      recheck: 'Check payment again'
+      support: 'Please check again before paying twice or [email support](mailto:admin@finsimlab.com).'
+      lapsed: 'License restored. Choose a plan to regain access.'
     recoveryNudgeTitle: Recover Existing License
     recoveryNudge: Already purchased? Recover your license before checkout to avoid creating a duplicate license on a new device.
     confirmCancelRefundTitle: Cancel & refund?
-    confirmCancelRefund: Cancel this purchase and request your grace-period refund? Access will end immediately.
+    confirmCancelRefund: 'Request a refund for this payment? Access changes only once the full payment is reversed.'
     actions:
       close: Close
       recoverLicense: Recover license
@@ -1007,7 +1071,7 @@ CountryAccessCheckout:
       emailLabel: Stripe email
       emailPlaceholder: name@example.com
       validationError: Enter the email you used at checkout.
-      sentToast: If we found a matching license, a recovery link is on its way.
+      sentToast: 'If the email matches, we’ll send a link. After a billing email change, wait a few minutes, retry with the new address, then contact support if needed.'
       rateLimited: A recovery link was sent recently. Please wait a few minutes before requesting another one.
       requestFailed: The recovery request could not be completed. Please try again.
       tokenExpired: This recovery link has expired. Open the (☰) menu and choose Recover license to request a new recovery link.
@@ -1030,6 +1094,11 @@ CountryAccessCheckout:
       validationError: Enter a valid email address.
       sentToast: Check your email for a secure link to finish redeeming your promo code.
       invalidCode: This promo code is not valid or has expired.
+      checkoutPrompt: You have an unpaid checkout open in Stripe. Your promo code is still unused. Cancel checkout and activate the promo instead?
+      keepCheckout: Keep checkout
+      cancelCheckout: Cancel checkout
+      checkoutPending: A purchase is in progress. Your promo code is still unused. Check your payment before trying the promo link again.
+      paidActive: Your paid plan is active. Your promo code is still unused.
       activeSubscriptionExists: This browser already has an active Country Plan. Open Country Plans to manage it, or use another browser or device for this promo.
       rateLimited: A secure link was sent recently. Please wait a few minutes before requesting another one.
       actions:
@@ -1039,7 +1108,7 @@ CountryAccessCheckout:
     toasts:
       countriesUpdated: Countries updated
       tierChangeSubmitted: Tier change submitted
-      planCanceledAndRefunded: Purchase canceled and refund started
+      planCanceledAndRefunded: 'Stripe confirmed the refund. Your access has been updated.'
     errorTitles:
       gift: Promo Code Unavailable
       checkout: Checkout Unavailable
@@ -1076,6 +1145,7 @@ CountryAccessCheckout:
           eyebrow: Activating your promo
           message: Waiting for promo confirmation. This usually takes a few seconds.
   countryList:
+    addCountries: Your plan now covers more countries. Choose the ones to add. Once saved, these choices are final.
     empty: No countries match your filters.
     sortSelected: Move selected countries to the top
     pendingRenewal: Pending renewal
@@ -1123,11 +1193,11 @@ CountryAccessCheckout:
     country_2:
       label: Relocation
       lines: |
-        - Unlock two countries.
+        - Unlock up to {maxCountries} countries.
         - Model relocation scenarios.
-        - Same {countryAccessGracePeriodDays}-day grace period.
+        - {countryAccessGracePeriodDays}-day grace period.
       description: |
-        Choose two countries to unlock their tax models (you can change them during the grace period)
+        Choose up to {maxCountries} countries to unlock their tax models. You can change your selection during the grace period.
     country_all:
       label: The World
       lines: |
@@ -1151,7 +1221,7 @@ CustomFeesDisableWarningModal:
     cancel: Keep custom fees
     confirm: Use default fees
 PensionContributionTooltip:
-  noRelief: No tax relief on contributions; growth is tax-free.
+  noRelief: The model applies no tax relief to contributions.
   unlimitedRelief: No contribution limit. Contributions are tax-deductible up to ${maxAmount} per year.
   reliefFloor: The deduction is calculated on at least ${floor} of income.
   tableHeaders:
@@ -1233,15 +1303,15 @@ WizardSteps:
   - popover:
       description: <p>The year that you got married or entered into a civil partnership, or that you plan to (leave empty if you don't).</p><p>Your income tax band limits may change if you are married or in a civil partnership.</p>
   - popover:
-      description: <p>The year that your oldest child was born or is expected or speculated to be born (leave empty if you don't plan to have kids).</p><p>Your income tax band limits may increase if you have dependent children, starting when your first child is born.</p>
+      description: <p>Enter the birth year or expected birth year of your oldest child. Leave it empty if it does not apply.</p><p>The tax rules for your country of residence determine how dependent children affect the calculation.</p>
   - popover:
-      description: <p>The year that your youngest child was born or is expected or speculated to be born (leave empty if you don't plan to have kids).</p><p>Your income tax band limits increase for dependent children may continue until your youngest child is over ${taxRules.incomeTax.dependentChildMaxAge}.</p>
+      description: <p>Enter the birth year or expected birth year of your youngest child. Leave it empty if you have only one child.</p><p>The tax rules for your country of residence determine whether and for how long children count as dependants.</p>
   - popover:
       description: <p>The amount of personal tax credit you are entitled to according to your personal circumstances (widow, carer, etc).</p><p>This is separate from employment-related tax credits, and doesn't include dependent children.</p><p>Use [this official tax resource](${taxRules.helpResources.personalTaxInputs.url}) to calculate the amount.</p>
   - popover:
-      description: ${taxRules.pensionRules.helpText.statePensionDescriptionP1}
+      description: ${pensionGuidance}
   - popover:
-      description: ${taxRules.pensionRules.helpText.statePensionDescriptionP2}
+      description: ${pensionGuidance}
   - popover:
       description: <p>This is where you describe what you're aiming for.</p>
   - popover:
@@ -1261,17 +1331,17 @@ WizardSteps:
   - popover:
       description: '<p>The annual fee that your bank or broker charges to hold your investments. Default: ${investmentType.defaultFeeText}.</p>'
   - popover:
-      description: <p>Selects which global instrument your private pension contributions are invested in.</p><p>Use <b>Mix...</b> to split between two instruments over time (fixed mix or glidepath).</p>
+      description: <p>Choose the global asset held in this pension.</p><p>Use <b>Mix...</b> to split between two instruments over time (fixed mix or glidepath).</p>
   - popover:
-      description: <p>Selects which global instrument your partner's private pension contributions are invested in.</p><p>Use <b>Mix...</b> to split between two instruments over time (fixed mix or glidepath).</p>
+      description: <p>Choose the global asset held in this pension for your partner.</p><p>Use <b>Mix...</b> to split between two instruments over time (fixed mix or glidepath).</p>
   - popover:
       description: '<p>The annual fee that your pension provider charges to hold your pension. Default: ${investmentType.defaultFeeText}.</p>'
   - popover:
       description: '<p>The annual fee that your partner''s pension provider charges to hold their pension. Default: ${investmentType.defaultFeeText}.</p>'
   - popover:
-      description: ${investmentType.contributionDescriptionP1}
+      description: ${pensionGuidance}
   - popover:
-      description: ${investmentType.contributionDescriptionP2}
+      description: ${pensionGuidance}
   - popover:
       description: '<p>Limit on your pension contribution. Tax relief applies only up to the annual cap defined in the current tax model.<ul><li><b>Yes</b>: stop at the ${taxRules.pensionRules.contributionLimits.annualCap,currency} cap (inflation-adjusted).</li><li><b>No</b>: pay tax on amounts above the ${taxRules.pensionRules.contributionLimits.annualCap,currency} cap.</li><li><b>Match</b>: contribute only what your employer matches (e.g. 4% you + 4% employer).</li></ul></p>'
   - popover:
@@ -1304,11 +1374,11 @@ WizardSteps:
   - popover:
       description: <p>Your gross salary income.</p><p>This income can contribute to your private pension based on your pension contribution percentage.</p>
   - popover:
-      description: <p>A gross salary income that does not contribute to your pension.</p><p>This is useful for modeling salary income that doesn't qualify for pension contributions, or in countries where there's no private pension system.</p>
+      description: <p>Enter your gross salary.</p><p>Private pension contributions do not apply to this pay. Automatic enrolment in a workplace pension may still apply.</p>
   - popover:
       description: <p>A gross salary income for your partner.</p><p>This income can contribute to your partner's private pension based on their pension contribution percentage.</p>
   - popover:
-      description: <p>A gross salary income for your partner that does not contribute to their pension.</p><p>This is useful for modeling salary income that doesn't qualify for pension contributions, or in countries where there's no private pension system.</p>
+      description: <p>Enter your partner's gross salary.</p><p>Private pension contributions do not apply to this pay. Automatic enrolment in a workplace pension may still apply.</p>
   - popover:
       description: <p>The gross yearly value of Restricted Stock Units as they vest, provided by some employers as part of the compensation package.</p>
   - popover:
@@ -1342,11 +1412,11 @@ WizardSteps:
   - popover:
       description: <p>The name of your salary income.</p><p>You can enter any name you want. It's just for your reference.</p>
   - popover:
-      description: <p>The name of your non-pensionable salary income.</p><p>You can enter any name you want. It's just for your reference.</p>
+      description: <p>Give this job a name.</p><p>Use it to identify the salary without private pension contributions.</p>
   - popover:
       description: <p>The name of your partner's salary income.</p><p>You can enter any name you want. It's just for your reference.</p>
   - popover:
-      description: <p>The name of your partner's non-pensionable salary income.</p><p>You can enter any name you want. It's just for your reference.</p>
+      description: <p>Give your partner's job a name.</p><p>Use it to identify the salary without private pension contributions.</p>
   - popover:
       description: <p>The name of the RSU income.</p><p>You can enter any name you want. It's just for your reference.</p>
   - popover:
@@ -1382,11 +1452,11 @@ WizardSteps:
   - popover:
       description: <p>The present value of your gross yearly salary income.</p>
   - popover:
-      description: <p>The present value of your gross yearly salary income that does not contribute to your pension.</p>
+      description: <p>Your gross annual pay in today’s money. This pay excludes private pension contributions and may qualify for automatic enrolment.</p>
   - popover:
       description: <p>The present value of your partner's gross yearly salary income.</p>
   - popover:
-      description: <p>The present value of your partner's gross yearly salary income that does not contribute to their pension.</p>
+      description: <p>Your partner’s gross annual pay in today’s money. This pay excludes private pension contributions and may qualify for automatic enrolment.</p>
   - popover:
       description: <p>The present value of the gross yearly value of Restricted Stock Units as they vest.</p>
   - popover:
@@ -1524,11 +1594,11 @@ WizardSteps:
   - popover:
       description: <p>The percentage up to which your employer will match your private pension contributions.</p><p>Many employers match contributions up to a certain percentage of your salary. If you contribute less than that, your employer will only match up to that amount. If your employer doesn't offer this, leave it blank or enter 0.</p>
   - popover:
-      description: <p>Non-pensionable salary income events don't use this field.</p>
+      description: <p>Private pension matching does not apply to this salary.</p>
   - popover:
       description: <p>The percentage up to which your partner's employer will match their private pension contributions.</p><p>Many employers match contributions up to a certain percentage of your partner's salary. If they contribute less than that, their employer will only match up to that amount. If their employer doesn't offer this, leave it blank or enter 0.</p>
   - popover:
-      description: <p>Non-pensionable salary income events don't use this field.</p>
+      description: <p>Private pension matching does not apply to this salary.</p>
   - popover:
       description: <p>RSU income events don't use this field.</p>
   - popover:
@@ -1632,10 +1702,10 @@ CoreCopy:
     noOperation: 'Non-operation: make the simulation ignore an event without needing to remove the line'
     salarySingle: Salary Income
     salaryP1: Salary Income (You)
-    salaryNoPensionSingle: Salary Income (no pension)
-    salaryNoPensionP1: Your Salary (no pension)
+    salaryNoPensionSingle: Salary (no private pension)
+    salaryNoPensionP1: Your Salary (no private pension)
     salaryP2: Salary Income (Them, Pensionable)
-    salaryNoPensionP2: Salary Income (Them, no pension)
+    salaryNoPensionP2: Their Salary (no private pension)
     rsuIncome: RSU Income
     rentalIncome: Rental Income
     definedBenefitIncome: Defined Benefit Pension Income
@@ -1650,12 +1720,14 @@ CoreCopy:
     relocation: Relocation
   validation:
     requiredField: Required field
+    customPercent: 'Enter a percentage from 0% to {max}% for {field}.'
     occupationalPensionMinimumAge: Only occupational pension schemes allow retirement before age {age}.
     privatePensionMinimumAge: Private pensions don't normally allow retirement before age {age}.
     p1RetirementAgeRequired: Person 1 Retirement Age is required if Person 1 Current Age is provided.
     p1CurrentAgeRequired: Person 1 Current Age is required if Person 1 Retirement Age is provided.
     p2CurrentAgeRequired: Person 2 Current Age is required if any Person 2 detail is provided.
     p2RetirementAgeRequired: Person 2 Retirement Age is required if any Person 2 detail is provided.
+    preLaunchHolding: '{label} opens in {year}. Enter zero for the opening balance. You can still allocate future savings.'
     allocationsMaximum: '{labels} allocations can''t exceed 100%'
     volatilityRequired: At least one volatility rate must be greater than 0% in variable growth mode
     volatilityRequiredForAssets: At least one of Pension, {labels} volatility must be > 0% in variable growth mode
@@ -1828,14 +1900,14 @@ EventWizards:
       - stepId: person
         title: For Whom?
         content:
-          text: Who will receive this salary income?
+          text: Who will receive this income?
           choices:
             - value: person1
               title: You
-              description: Your salary income
+              description: You receive the payment
             - value: person2
               title: Your partner
-              description: Your partner's salary income
+              description: Your partner receives the payment
       - stepId: name
         title: Name Your Income
         content:
@@ -1860,16 +1932,16 @@ EventWizards:
           text: What annual growth rate do you expect?
           help: Leave blank to use inflation rate.
       - stepId: pensionContribution
-        title: Pension Contribution
+        title: Private pension contributions
         content:
-          text: Does this salary contribute to a pension?
+          text: Does this salary fund a private pension?
           choices:
             - value: 'yes'
               title: 'Yes'
-              description: This salary contributes to pension
+              description: Apply private pension contributions to this salary.
             - value: 'no'
               title: 'No'
-              description: This salary does not contribute to pension
+              description: No private pension contributions apply to this pay. Automatic enrolment may still apply.
       - stepId: match
         title: Employer Pension Match
         content:
@@ -2301,11 +2373,9 @@ GuidedSections:
   moneyHabits:
     title: Money Habits
     questions:
-      pensionContribution: Does money go into a pension from your pay? Enter a percentage of salary, or choose Max for the tax-relieved maximum. Leave blank if unsure.
-      pensionContributionP2: Does money go into your partner's pension from their pay? Enter a percentage of salary, or choose Max.
+      pensionContribution: Does money from your pay go into a pension? Leave blank if unsure.
       pensionContributionLabel: Your %
       pensionContributionP2Label: Your partner's %
-      pensionContributionMaxNote: 'Tip: the Max button contributes the most your country allows tax-free.'
       surplusDestination: When there's money left over after spending, what usually happens to it?
       investedShare: Roughly what share of your spare money gets invested? A guess is fine.
       allocationSplit: How is spare money split across investment types?
@@ -2395,7 +2465,7 @@ InsightsCopy:
     ariaLabel: What happened in this simulation
   panel:
     title: Simulation insights
-    footer: FinSim describes what the simulation shows. It never gives financial advice.
+    footer: FinSimLab describes what the simulation shows. It never gives financial advice.
     close: Close
     showMe: Show me those years
     autoOpenHint: 'Tip: after any simulation, click the ⓘ in the result box at the top to see these observations again.'

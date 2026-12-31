@@ -1,0 +1,62 @@
+LanguageSelector:
+  label: Sprache
+  loadError: Die ausgewählte Sprache konnte nicht geladen werden. Deine aktuelle Sprache bleibt unverändert.
+LanguageNames:
+  en: Englisch
+  es: Spanisch
+  fr: Französisch
+  de: Deutsch
+  it: Italienisch
+site:
+  brand: FinSimLab
+  tagline: Labor für Finanzsimulationen
+  titleSeparator: ' | '
+blog:
+  index:
+    title: Labornotizen
+  posts:
+    - id: origin-story
+      title: Von Google Sheets zu FinSimLab
+      body: "\nAls ich anfing, mein Geld anzulegen, wollte ich meine Finanzen keiner Versicherung überlassen, deren Berater mir hauseigene Produkte mit hohen Gebühren aufdrängen würde. Ich wollte lernen, meine Finanzen selbst zu verwalten. Aber herauszufinden, wie das geht, ist gar nicht so einfach, erst recht nicht in Irland, wo ich lebe.\n\nAlso engagierte ich einen Finanzberater zu einem Pauschalhonorar. Er gab mir fundierte Ratschläge und zeigte mir anhand von anschaulichen Diagrammen und Daten, wie meine finanzielle Zukunft aussehen könnte. Als ich den Bericht sah, wollte ich gleich alles Mögliche ändern, tausend verschiedene Szenarien durchspielen und sehen, wie sich die Änderungen auf das Ergebnis auswirken würden. Ich wollte Antworten auf all die Fragen, die mir durch den Kopf gingen. *Was wäre, wenn wir den Hauskauf um ein Jahr verschieben würden?* *Was wäre, wenn wir unsere Ausgaben um 5\_% senken würden?* *Was wäre, wenn wir etwas mehr Geld anlegen würden?* *Was wäre, wenn die Inflation höher ausfiele?* *Was wäre, wenn …* *Was wäre, wenn …* *Was wäre, wenn …*\n\n### Tabellenkalkulation\n\nAls Erstes versuchte ich es mit Google Sheets. Doch mit Tabellenformeln allein kam ich nicht weit. Da ich Erfahrung als Softwareentwickler hatte, schrieb ich in der Skriptsprache von Google Sheets (JavaScript) den Rechenkern für einen Finanzsimulator. Die Tabelle diente als Benutzeroberfläche. \n\nDamit konnte ich viel experimentieren. Je besser ich verstand, was möglich war, desto produktiver wurden die Gespräche mit meinem Berater. Ich ging mit einem besseren Verständnis in die Gespräche und hatte bereits einige Erkenntnisse gewonnen, die ich mit ihm besprechen wollte. \n\nMir wurde klar, wie wertvoll dieses Werkzeug war. Also [teilte ich es](https://www.reddit.com/r/irishpersonalfinance/comments/hl59bt/im_sharing_my_ireland_retirement_simulator/) im irischen Subreddit für persönliche Finanzen. Es kam gut an, aber nach jeder Änderung, die ich vornahm, mussten alle, die es nutzten, eine neue Kopie erstellen und ihre Daten erneut eingeben. Deshalb wollte ich daraus eine Website machen. Mit einem stressigen Job und einer Familie schien dafür allerdings nie der richtige Zeitpunkt zu sein.\n\n### FinSim.ie\n\nDoch dann verlor ich meinen Job, und inzwischen gab es die ersten AI-Tools zum Programmieren. Von da an arbeitete ich für mich selbst statt für jemand anderen, in meinem eigenen Tempo, und hatte einen Riesenspaß daran, die neuen Programmierwerkzeuge auszuprobieren. Mithilfe von AI erstellte ich eine Website, die der Tabelle sehr nahekam, band den Code und das Steuermodell ein, die der Tabelle zugrunde lagen, und veröffentlichte die Website als [finsim.ie](https://finsim.ie). Wieder gab es positive Resonanz und wertvolle Rückmeldungen.\n\nDann überlegte ich, ob ich auch andere Länder modellieren könnte. So ließen sich Szenarien für einen Umzug ins Ausland durchspielen und Fragen wie diese beantworten: *Was wäre, wenn ich früher in den Ruhestand gehen und in ein Land mit niedrigeren Steuern und geringeren Lebenshaltungskosten ziehen würde?* Damit wäre viel gewonnen, und die ganze Welt stünde offen. Also kaufte ich die Domain finsimlab.com und machte mich an die Arbeit.\n\n### FinSimLab.com\n\nDie Entwicklung dauerte erheblich länger, als ich erwartet hätte, und in der Zwischenzeit machten die Werkzeuge enorme Fortschritte. Ich konnte viele verschiedene AI-Modelle und Techniken ausprobieren und lernte, was funktioniert und was nicht. Dabei stellte ich fest, dass vieles, was ich in meinem Beruf als Softwareentwickler eingesetzt hatte, auch hier anwendbar ist. Gleichzeitig braucht es viele neue Techniken.\n\nIch habe AI aber nicht nur eingesetzt, weil ich faul bin (das bin ich) oder weil ich mich leicht für die neueste technische Spielerei begeistern lasse (das auch). Mit AI konnte ich FinSimLab außerdem in zweierlei Hinsicht ausbauen. Ich konnte Steuermodelle für verschiedene Länder hinzufügen und die Website in Sprachen übersetzen, die ich nicht beherrsche.\n\n### Wie es weitergeht\n\nJetzt ist FinSimLab aus meiner Sicht so weit, dass es an die breite Öffentlichkeit gehen kann. Nun widme ich mich dem Marketing, das definitiv nicht zu meinen Stärken gehört. Wenn ich mit dir kommuniziere, etwa hier im Blog oder wenn ich auf Rückmeldungen antworte, werde ich keine AI einsetzen. Der persönliche Kontakt zu Menschen ist mir viel wichtiger als Zahlen. \n\nProbier FinSimLab aus. Ich freue mich darauf, mit dir ins Gespräch zu kommen, deine Meinung zu hören und dir zu helfen, das Beste aus meinem Herzensprojekt herauszuholen.\n"
+    - id: tax-models-authoring
+      title: Wie FinSimLab Steuermodelle für einzelne Länder erstellt
+      body: |
+
+        Vielleicht fragst du dich, wie ich die Steuermodelle für all diese Länder hinzugefügt habe. Mit dem irischen und dem argentinischen Steuersystem kenne ich mich einigermaßen aus, weil ich in beiden Ländern gelebt habe. Wenn sich die Steuersysteme anderer Länder aber genauso stark voneinander unterscheiden wie diese beiden, kann ich unmöglich mehr als ein paar davon von Hand modellieren. Auf viele Länder lässt sich dieses Vorgehen einfach nicht ausweiten.    
+
+        Da ich FinSimLab allein entwickle, blieb mir nur AI. Ich weiß, LLMs „halluzinieren“ jedes Wort, das sie von sich geben, und manchmal stimmt das zufällig mit der Wirklichkeit überein. Eine AI einfach aufzufordern, „die Steuerregeln von Land X für den Simulator zu modellieren“, würde nicht funktionieren. Aber genauso wie es Techniken gibt, mit denen man eine AI dazu bringen kann, komplexe Software zu schreiben, gibt es auch Wege, komplexe Ziele wie dieses zu erreichen. Ich zeige dir also, wie ich dem Simulator ein neues Land hinzufüge.
+
+        1. **Unabhängiges Recherchedossier**
+
+           Zuerst lasse ich einen AI-Agenten das Steuersystem des Landes recherchieren und nach einer Vorlage ein Dossier mit Quellenangaben und wörtlichen Zitaten aus offiziellen Quellen zusammenstellen. Die Vorlage enthält für jeden Bereich des Steuersystems, der uns interessiert, einen eigenen Abschnitt. Damit die Recherche unvoreingenommen bleibt, hat der Agent weder Zugriff auf den Simulator noch Vorwissen darüber. Die wörtlichen Zitate sind entscheidend. Stimmen sie mit dem Text in der Quelle überein, beweist das, dass die AI das Dokument tatsächlich gelesen hat. LLMs können bekanntlich Quellen frei erfinden, samt plausibel klingenden URLs und allem, was dazugehört.
+
+        2. **Automatischer Abgleich der Zitate**
+
+           Im nächsten Schritt wird automatisch geprüft, ob der zitierte Text tatsächlich in der verlinkten Quelle steht. Ein einfaches Skript geht die Liste der Quellenangaben durch, ruft das jeweils angegebene Dokument ab und prüft, ob es das Zitat enthält. Skripte können nicht halluzinieren. Ist diese Prüfung bestanden, hat der Rechercheagent tatsächlich ein echtes Dokument gelesen.  
+             
+        3. **Inhaltliche Prüfung**
+
+           Auch wenn ein Zitat stimmt, heißt das noch lange nicht, dass die Steuerregel, die angeblich aus dem zitierten Dokument stammt, dort tatsächlich steht. Deshalb geht jetzt ein weiterer AI-Agent die Steuerregeln und die zitierten Dokumente einzeln durch und sucht gezielt nach Fällen, in denen eine Steuerregel von der Beschreibung im Dokument abweicht. LLMs wollen es dem Nutzer recht machen. Und mir als Nutzer machen sie es recht, wenn sie ein Problem oder einen Fehler finden. Diese Art der kritischen Gegenprüfung ist zwar nicht perfekt, funktioniert aber ziemlich gut.  
+             
+        4. **Gezielter Nachtrag**
+
+           Wenn bei einem der beiden letzten Schritte Probleme aufgefallen sind (falsche Zitate oder unbelegte Aussagen), wird ein neuer Rechercheauftrag erstellt, um den Fehler zu beheben. Damit geht es zurück zu Schritt 1. Dort entsteht ein Nachtrag zum Recherchedossier, der anschließend erneut die Schritte 2 und 3 durchläuft. Gibt es dann noch Probleme, folgt eine weitere Runde. Das geht so lange weiter, bis keine Probleme mehr bestehen. Meist reichen ein oder zwei Durchgänge.  
+             
+        5. **Vorgaben für die Modellierung**
+
+           Jetzt liegen für jeden Bereich des Simulators geprüfte Steuerregeln vor. Nun kommt es darauf an, zu wissen, was der Simulator abbilden kann und was nicht. Anhand des Recherchedossiers entscheidet ein AI-Agent, was sich direkt abbilden lässt, was näherungsweise modelliert werden sollte und was sich mit dem Steuermodul derzeit gar nicht darstellen lässt. Die Punkte der letzten Kategorie hält er in einem „Bericht über Modellierungslücken“ fest, der auch eine Liste mit Empfehlungen zur Erweiterung des Steuermoduls enthält.  
+             
+        6. **Umsetzung des Regelwerks**
+
+           Ein weiterer AI-Agent nimmt die Modellierungsvorgaben und hinterlegt die Steuerregeln des Landes in einer Konfigurationsdatei. Teil der Recherche für das Dossier war auch die Suche nach durchgerechneten Beispielen und Steuerrechnern. Daraus entstehen Tests, mit denen die Umsetzung überprüft wird.
+
+        7. **Wirtschaftsdaten**
+
+           Anschließend ruft ein Skript Wirtschaftsdaten wie Inflation, Wechselkurse, Lebenshaltungskosten und Mietrenditen aus Quellen wie der Weltbank und Numbeo ab und fügt sie der Konfigurationsdatei des Landes hinzu.  
+              
+        8. **Abschlussprüfung**
+
+           Zum Schluss wird die gesamte Kette vom Recherchedossier bis zum umgesetzten Steuermodell überprüft. Dabei wird nach übergangenen Regeln, unbelegten Aussagen im Modell, undokumentierten Näherungen, fehlerhaften Bezeichnungen, fehlenden Tests und sonstigen offenen Problemen gesucht. Jeder Befund löst einen neuen Prüfauftrag aus, bei dem alle erforderlichen Schritte wiederholt werden.
+
+        Vertraue ich dem Ergebnis dieses Verfahrens blind? Natürlich nicht. Ich brauche echte Menschen, die das Ergebnis prüfen. Da ich keine Fachleute engagieren kann, lasse ich alle, die mir eine Rückmeldung versprechen, den Simulator kostenlos ausprobieren. Wer mir dann tatsächlich eine Rückmeldung gibt, bekommt einen Aktionscode.
+  translationNotice: Dieser Artikel wurde mithilfe von AI übersetzt.

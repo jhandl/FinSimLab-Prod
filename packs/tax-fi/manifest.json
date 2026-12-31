@@ -1,0 +1,9 @@
+{
+  "packId": "tax-fi",
+  "country": "fi",
+  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "algorithm": "AES-256-GCM",
+  "payload": "payload.enc",
+  "nonce": "LOrUsj96UnckOkPO",
+  "payloadSha256": "ade9a9c475797622e5bd4121ca5ac6ec9d360fd2ebb402d2e08b18e54d575e8b"
+}

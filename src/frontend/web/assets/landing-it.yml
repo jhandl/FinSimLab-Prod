@@ -1,0 +1,143 @@
+LanguageSelector:
+  label: Lingua
+  auto: Auto
+  loadError: Impossibile caricare la lingua selezionata. La lingua attuale è rimasta invariata.
+LanguageNames:
+  en: inglese
+  es: spagnolo
+  fr: francese
+  de: tedesco
+  it: italiano
+CountryNames:
+  si: Slovenia
+  sk: Slovacchia
+  lt: Lituania
+  hu: Ungheria
+  gr: Grecia
+  br: Brasile
+  ro: Romania
+  mt: Malta
+  lv: Lettonia
+  cz: Cechia
+  cy: Cipro
+  lu: Lussemburgo
+  hr: Croazia
+  us: Stati Uniti
+  pl: Polonia
+  ee: Estonia
+  nl: Paesi Bassi
+  fi: Finlandia
+  dk: Danimarca
+  se: Svezia
+  it: Italia
+  fr: Francia
+  de: Germania
+  es: Spagna
+  xx: Ambiente di prova
+  at: Austria
+  be: Belgio
+  bg: Bulgaria
+  ie: Irlanda
+  ch: Svizzera
+  pt: Portogallo
+  ar: Argentina
+page:
+  title: FinSimLab | Laboratorio di simulazione finanziaria
+  brand:
+    name: FinSimLab
+    separator: ' - '
+    tagline: Laboratorio di simulazione finanziaria
+  navigation:
+    features: Funzionalità
+    howItWorks: Come funziona
+    about: Chi sono
+    blog: Blog
+  hero:
+    eyebrow: E se...
+    title: Il tuo laboratorio di finanza personale
+    description: Un ambiente di prova privato per esplorare scenari di vita, investimenti e anni in pensione in diversi paesi, tutto nel tuo browser. Inizia gratuitamente, poi sblocca i modelli fiscali di paesi reali quando ne hai bisogno.
+    action: Inizia a pianificare
+    imageAlt: Pianifica la tua vita e gli anni in pensione con FinSim
+    prompts:
+      - l’inflazione aumentasse
+      - andassi in pensione prima
+      - andassi in pensione più tardi
+      - 'ci trasferissimo all’estero (destinazione: <country>)'
+      - il mercato crollasse
+      - versassi più contributi per la pensione
+      - aumentassimo l’allocazione in obbligazioni
+      - comprassimo una casa più piccola
+      - rimandassimo l’acquisto della casa
+      - comprassi un immobile da affittare
+      - mi prendessi una pausa dal lavoro
+      - ottenessi una promozione
+      - perdessi il lavoro
+      - uno di noi smettesse di lavorare
+      - estinguessi totalmente il mutuo
+      - facessi un rimborso anticipato parziale del mutuo
+      - accendessimo un mutuo di importo maggiore
+      - il mio partner andasse in pensione prima
+      - vivessi fino a 100 anni
+      - versassi il massimo dei contributi pensionistici consentiti
+      - il mercato restasse invariato per 5 anni
+      - tenessimo più liquidità
+      - riducessimo le spese
+      - avessimo un figlio
+      - avessimo un altro figlio
+      - i tassi dei mutui aumentassero
+      - vivessimo sempre in affitto
+      - ci trasferissimo in una casa più piccola una volta in pensione
+  features:
+    title: Funzionalità principali
+    scenario:
+      title: Pianificazione di scenari
+      description: Simula il tuo futuro finanziario personalizzando gli eventi della vita e le condizioni economiche.
+    countries:
+      title: Motore fiscale per più paesi
+      description: Il simulatore tiene conto delle imposte locali di diversi paesi. Scopri cosa succede se ti trasferisci in un altro paese.
+    privacy:
+      title: Privacy fin dalla progettazione
+      description: I dati del tuo scenario rimangono sul tuo dispositivo. Non ti chiediamo di collegare il tuo conto bancario. Riceviamo il tuo indirizzo email solo se acquisti una licenza.
+    stress:
+      title: Test di stress
+      description: Metti alla prova il tuo piano finanziario in caso di crolli dei mercati e condizioni economiche sfavorevoli.
+    likelihood:
+      title: Probabilità di esito positivo
+      description: Valuta la probabilità di un esito positivo con simulazioni basate sulla volatilità.
+    data:
+      title: Analisi approfondita dei dati
+      description: Consulta i dati in dettaglio, anno per anno. Passa il puntatore su ciascun valore per scoprirne l’origine.
+  howItWorks:
+    title: Come funziona
+    input:
+      number: '1'
+      title: Inserisci i tuoi dati finanziari
+      description: Inserisci i dati sulla tua situazione finanziaria attuale, i tuoi obiettivi e le condizioni economiche previste. Per ogni campo hai a disposizione istruzioni dettagliate. Tutto rimane nel tuo browser. La configurazione guidata ti aiuta a iniziare.
+    events:
+      number: '2'
+      title: Aggiungi eventi della vita
+      description: Crea eventi per il reddito, le spese e i cambiamenti importanti della vita, come l’acquisto di una casa o un cambio di lavoro. Una procedura guidata ti aiuta a creare gli eventi.
+    simulate:
+      number: '3'
+      title: Esegui la simulazione
+      description: Scopri come potrebbe evolversi la tua situazione finanziaria grazie a grafici dettagliati e analisi anno per anno. Puoi avere una visione d’insieme o esaminare le cifre nel dettaglio.
+    compare:
+      number: '4'
+      title: Cambia un elemento e confronta i risultati
+      description: Modifica le ipotesi, salva diverse versioni, scopri dove è più probabile che il tuo piano fallisca e quali decisioni incidono davvero sul risultato.
+  about:
+    title: Chi sono
+    developer: Sono uno sviluppatore di software appassionato di educazione finanziaria. Avevo un problema personale da risolvere.
+    motivation: Quando ho iniziato a investire, mi sono rivolto a un consulente finanziario che mi ha dato validi consigli e mi ha mostrato, con dati e grafici ben fatti, come avrebbe potuto evolversi la mia situazione finanziaria. Ma l’ingegnere che è in me voleva sperimentare con i numeri e vedere come influivano sul risultato.
+    historyBeforeLink: All’inizio ho creato un foglio di calcolo con Fogli Google e
+    historyLink: l’ho condiviso su Reddit
+    historyAfterLink: ', ma ogni volta che apportavo una modifica gli utenti dovevano crearne una nuova copia e inserire di nuovo i propri dati. Così l’ho trasformato in questo sito web.'
+    access: Credo che tutti debbano avere accesso a strumenti che li aiutino a capire meglio le questioni finanziarie e a dialogare con i consulenti in modo più proficuo.
+    hope: Spero che questo strumento ti sia utile quanto lo è stato per me.
+  callToAction:
+    title: Sei pronto a esplorare il tuo futuro finanziario?
+    action: Avvia il simulatore
+  disclaimer:
+    label: 'Solo a scopo didattico:'
+    text: Questo strumento non serve a pianificare il budget e non fornisce consulenza finanziaria, fiscale, legale o in materia di investimenti. Non prendere decisioni importanti per la tua vita sulla base di questo strumento. Non sostituisce un buon consulente finanziario.
+  footer: © 2026 FinSimLab

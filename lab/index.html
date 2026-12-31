@@ -9,7 +9,7 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/layout.css?v=20260721-data-table-intrinsic1">
-  <link rel="stylesheet" href="/src/frontend/web/ifs/css/simulator.css?v=20260721-data-table-intrinsic1">
+  <link rel="stylesheet" href="/src/frontend/web/ifs/css/simulator.css?v=20261230-percent-align">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/country-access.css?v=20260724-country-notes1">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/event-wizard.css?v=20260712-guided-pair-align1">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/guided-setup.css?v=20260713-priority-cursor1">
@@ -22,9 +22,9 @@
 
   
   <script>
-    window.FinSimTextManifestUrl = "/src/frontend/web/assets/text-languages.json?v=20260728-1";
+    window.FinSimTextManifestUrl = "/src/frontend/web/assets/text-languages.json?v=20261230-3";
   </script>
-  <script src="/lab/bundle.1785442414892.js" defer=""></script>
+  <script src="/lab/bundle.1798678787510.js" defer=""></script>
   
   
   
@@ -34,7 +34,7 @@
 
 </head>
 
-<body>
+<body data-1p-ignore="">
   <div id="loading-overlay">
     <div class="spinner"></div>
   </div>
@@ -57,7 +57,7 @@
           </button>
           <div id="progress" class="status-indicator">Ready</div>
           <button id="saveSimulation" class="secondary-button" data-i18n="Simulator.actions.save">Save</button>
-          <input type="file" id="loadSimulationDialog" accept=".csv,text/csv" style="display: none;">
+          <input type="file" id="loadSimulationDialog" accept=".csv,text/csv" style="display: none;" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           <button id="loadSimulation" class="secondary-button" data-i18n="Simulator.actions.load">Load</button>
           <button id="newSimulation" class="secondary-button" data-i18n="Simulator.actions.new">New</button>
         </div>
@@ -187,25 +187,25 @@
         <div class="input-group">
           <div class="input-wrapper">
             <label for="StartingAge" data-i18n="Simulator.parameters.labels.startingAge.your">Your Current Age</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="StartingAge" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="StartingAge" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
           <div class="input-wrapper">
             <label for="P2StartingAge" data-i18n="Simulator.parameters.theirCurrentAge">Their Current Age</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="P2StartingAge" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="P2StartingAge" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
           <div class="input-wrapper">
             <label for="InitialSavings" data-i18n="Simulator.parameters.labels.initialSavings.your">Current Savings (Joint)</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="InitialSavings" class="currency" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="InitialSavings" class="currency" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
           <div class="input-wrapper">
             <label for="InitialPension" data-i18n="Simulator.parameters.labels.initialPension.your">Your Pension Fund</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="InitialPension" class="currency" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="InitialPension" class="currency" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
           <div class="input-wrapper">
             <label for="InitialPensionP2" data-i18n="Simulator.parameters.theirPensionFund">Their Pension Fund</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="InitialPensionP2" class="currency" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="InitialPensionP2" class="currency" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
         </div>
@@ -216,17 +216,17 @@
         <div class="input-group">
           <div class="input-wrapper">
             <label for="MarriageYear" data-i18n="Simulator.parameters.marriageYear">Marriage Year</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="MarriageYear" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="MarriageYear" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
           <div class="input-wrapper">
             <label for="OldestChildBorn" data-i18n="Simulator.parameters.oldestChildBirthYear">Oldest Child Birth Year</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="OldestChildBorn" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="OldestChildBorn" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
           <div class="input-wrapper">
             <label for="YoungestChildBorn" data-i18n="Simulator.parameters.youngestChildBirthYear">Youngest Child Birth Year</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="YoungestChildBorn" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="YoungestChildBorn" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
         </div>
@@ -237,21 +237,21 @@
         <div class="input-group">
           <div class="input-wrapper">
             <label for="RetirementAge" data-i18n="Simulator.parameters.labels.retirementAge.your">Your Retirement Age</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="RetirementAge" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="RetirementAge" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
           <div class="input-wrapper">
             <label for="P2RetirementAge" data-i18n="Simulator.parameters.theirRetirementAge">Their Retirement Age</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="P2RetirementAge" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="P2RetirementAge" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
           <div class="input-wrapper">
             <label for="TargetAge" data-i18n="Simulator.parameters.finalAge">Final Age</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="TargetAge" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="TargetAge" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
 
           <div class="input-wrapper">
             <label for="EmergencyStash" data-i18n="Simulator.parameters.emergencyFund">Emergency Fund</label>
-            <input type="text" inputmode="numeric" pattern="[0-9]*" id="EmergencyStash" class="currency" autocomplete="off">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="EmergencyStash" class="currency" autocomplete="off" data-1p-ignore="" data-op-ignore="" data-bwignore="true" data-lpignore="true" data-protonpass-ignore="true" data-form-type="other">
           </div>
         </div>
       </div>
@@ -404,7 +404,7 @@
               <th data-key="Year" title="Calendar year of the simulation" data-i18n="Simulator.tables.columns.year" data-i18n-attr="title:Simulator.tables.columns.yearTooltip">Year</th>
               <th data-key="GrossIncome" title="Gross income columns (dynamic)" data-i18n="Simulator.tables.columns.grossIncome" data-i18n-attr="title:Simulator.tables.columns.grossIncomeTooltip">Gross Income</th>
               <th data-key="PensionContribution" title="Amount contributed to private pensions (excluding employer match)" data-i18n="Simulator.tables.columns.pensionContribution" data-i18n-attr="title:Simulator.tables.columns.pensionContributionTooltip">P.Contrib</th>
-              <th data-key="NetIncome" title="Cash inflows after taxes (excludes pension contributions)" data-i18n="Simulator.tables.columns.inflows" data-i18n-attr="title:Simulator.tables.columns.inflowsTooltip">Inflows</th>
+              <th data-key="NetIncome" title="Cash inflows after taxes and pension contributions" data-i18n="Simulator.tables.columns.inflows" data-i18n-attr="title:Simulator.tables.columns.inflowsTooltip">Inflows</th>
               <th data-key="Expenses" title="Total annual expenses" data-i18n="Simulator.tables.columns.outflows" data-i18n-attr="title:Simulator.tables.columns.outflowsTooltip">Outflows</th>
               <th data-key="RealEstateCapital" title="Total value of your owned real estate" data-i18n="Simulator.tables.columns.realEstate" data-i18n-attr="title:Simulator.tables.columns.realEstateTooltip">R.Estate</th>
               <th data-key="WithdrawalRate" title="Percentage of liquid assets withdrawn to cover expenses" data-i18n="Simulator.tables.columns.withdrawalRate" data-i18n-attr="title:Simulator.tables.columns.withdrawalRateTooltip">Withdraw%</th>
@@ -444,6 +444,7 @@
   </div>
 
   <!-- SYSTEM UTILITIES SECTION -->
+  
   
   
   

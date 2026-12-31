@@ -1,0 +1,2499 @@
+LanguageSelector:
+  label: Lingua
+  auto: Auto
+  loadError: Impossibile caricare la lingua selezionata. La lingua attuale rimane invariata.
+LanguageNames:
+  en: inglese
+  es: spagnolo
+  fr: francese
+  de: tedesco
+  it: italiano
+CountryNames:
+  si: Slovenia
+  sk: Slovacchia
+  lt: Lituania
+  hu: Ungheria
+  gr: Grecia
+  br: Brasile
+  ro: Romania
+  mt: Malta
+  lv: Lettonia
+  cz: Cechia
+  cy: Cipro
+  lu: Lussemburgo
+  hr: Croazia
+  us: Stati Uniti
+  pl: Polonia
+  ee: Estonia
+  nl: Paesi Bassi
+  fi: Finlandia
+  dk: Danimarca
+  se: Svezia
+  it: Italia
+  fr: Francia
+  de: Germania
+  es: Spagna
+  xx: Ambiente di prova
+  at: Austria
+  be: Belgio
+  bg: Bulgaria
+  ie: Irlanda
+  ch: Svizzera
+  pt: Portogallo
+  ar: Argentina
+AppShell:
+  localTaxTerms: Termini locali
+Simulator:
+  common:
+    'true': Sì
+    'false': 'No'
+    max: Max
+    maxButton: MAX
+    maxContributionLabel: Versa il contributo massimo consentito
+    inflation: inflazione
+    version: Versione {version}
+    warningTitle: Avviso
+    information: Informazioni
+  pageTitle: Simulatore finanziario
+  accessibility:
+    toggleMobileMenu: Apri o chiudi il menu mobile
+    coffeeButton: Offrimi un caffè
+  status:
+    ready: Pronto
+    running: Esecuzione in corso...
+    successPrefix: 'Esito positivo '
+    runs: '{runs} esecuzioni'
+  actions:
+    runSimulation: Esegui simulazione
+    save: Salva
+    load: Carica
+    new: Nuovo
+    saveScenario: Salva scenario
+    loadScenario: Carica scenario
+    newScenario: Nuovo scenario
+    help: Aiuto
+    changeLog: Cronologia modifiche
+    feedback: Feedback
+    countryPlans: Piani per paese
+    recoverLicense: Recupera licenza
+    demo: Demo
+    addEvent: Aggiungi evento
+    showAnyway: Mostra comunque
+    cancel: Annulla
+    apply: Applica
+    ok: OK
+  options:
+    'Yes': Sì
+    'No': 'No'
+    Match: Contributo equivalente
+    'on': attivo
+    'off': disattivo
+  shell:
+    tooltipsLabel: 'Suggerimenti:'
+    runSimulationShort: Esegui
+    eventWizard: Procedura guidata per gli eventi
+    introWindow: Introduzione
+    presentValue: Valore a prezzi di oggi
+    customFees: Commissioni personalizzate
+  sections:
+    startingPosition: Situazione iniziale
+    personalCircumstances: Situazione personale
+    targets: Obiettivi
+    allocations: Allocazioni
+    drawdownPriorities: Priorità di decumulo
+    economy: Economia
+    events: Eventi
+    simulationData: Dati della simulazione
+  parameters:
+    currentCountry: Paese attuale
+    selectCountry: Seleziona un paese
+    theirCurrentAge: Età attuale del partner
+    theirPensionFund: Fondo pensione del partner
+    theirRetirementAge: Età di pensionamento del partner
+    marriageYear: Anno di matrimonio
+    oldestChildBirthYear: Anno di nascita del figlio maggiore
+    youngestChildBirthYear: Anno di nascita del figlio minore
+    finalAge: Età finale
+    emergencyFund: Fondo di emergenza
+    labels:
+      startingAge:
+        neutral: Età attuale
+        your: La tua età attuale
+      initialPension:
+        neutral: Fondo pensione
+        your: Il tuo fondo pensione
+      retirementAge:
+        neutral: Età di pensionamento
+        your: La tua età di pensionamento
+      initialSavings:
+        neutral: Risparmi attuali
+        your: Risparmi attuali (congiunti)
+    ageTooltips:
+      bornIn: 'Anno di nascita: {year}'
+      retireIn: Pensionamento nel {year}
+      targetYear: Anno {year}
+  allocations:
+    columns:
+      allocation: Alloc.
+      holding: Posizione
+      fees: Commissioni
+    feeTooltip: 'La commissione annuale riduce la crescita prevista. Valore predefinito: {default}.'
+    wrapperFeeLabel: Commissione del prodotto {label}
+    mix:
+      optionLabel: Mix...
+      optionDescription: Configura un’allocazione fissa o variabile nel tempo.
+      title: Strategia di allocazione
+      fixed: Fissa
+      glidePath: Allocazione variabile nel tempo
+      asset1: 'Attività 1:'
+      asset2: 'Attività 2:'
+      agePlaceholder: Età
+  economy:
+    growthRate: Tasso di crescita
+    volatility: Volatilità
+    bondGrowthHint: Rendimento annuo previsto delle obbligazioni
+    equityGrowthHint: Crescita annua prevista delle azioni
+    growthHint: Crescita annua prevista
+    inflation: Inflazione
+    inflationCountry: Inflazione ({country})
+  pensions:
+    pension: Pensione privata
+    yourPension: La tua pensione privata
+    theirPension: La sua pensione privata
+    yourWorkplace: '{scheme} (tu)'
+    theirWorkplace: '{scheme} (partner)'
+    contributionCapped: Limite ai contributi
+    statePension: Pensione pubblica ({period})
+    yourStatePension: La tua pensione pubblica ({period})
+    theirStatePension: Pensione pubblica del partner ({period})
+    periods:
+      weekly: Settimanale
+      monthly: Mensile
+      annual: Annuale
+    guidance:
+      state:
+        primary: Inserisci l’importo lordo della pensione pubblica che prevedi di ricevere per il periodo selezionato ({period}).
+        partner: Inserisci l’importo lordo della pensione pubblica che il tuo partner prevede di ricevere per il periodo selezionato ({period}).
+      contribution:
+        primary: Inserisci la percentuale del tuo stipendio lordo che prevedi di versare per la tua pensione privata.
+        partner: Inserisci la percentuale dello stipendio lordo che il tuo partner prevede di versare per la propria pensione privata.
+        household: Inserisci il contributo di ciascuna persona come percentuale del proprio stipendio lordo.
+      banded: La percentuale massima di contribuzione dipende dall’età.
+      fixed: L’aliquota contributiva massima è {rate}.
+      max: Usa Max per versare i contributi alla percentuale massima applicabile.
+      annualCap: Quando il limite ai contributi è attivo, il modello applica l’aliquota contributiva alla parte del reddito annuo che non supera {amount}.
+    capOptions:
+      'Yes': Ai contributi si applica il limite annuo configurato.
+      'No': Ai contributi non si applica il limite annuo configurato.
+      Match: Usa l’impostazione del limite ai contributi pensionistici del contributo collegato.
+  tables:
+    exportDescription: Esporta la tabella dei dati in formato CSV
+    rendering: Visualizzazione della tabella in corso
+    mobileMessage: 📊 La tabella dettagliata dei dati è disponibile sugli schermi più ampi.
+    withdrawalRateTooltip: Percentuale delle tue attività liquide ({assets} + pensione) che prelevi per coprire le tue spese.
+    groups:
+      grossIncome: Reddito lordo
+      deductions: Trattenute
+      netCashflow: Flusso di cassa netto
+      assets: Attività
+    columns:
+      age: Età
+      ageTooltip: La tua età in questo anno della simulazione
+      year: Anno
+      yearTooltip: Anno solare della simulazione
+      grossIncome: Reddito lordo
+      grossIncomeTooltip: Colonne del reddito lordo (dinamiche)
+      pensionContribution: Contr. pens.
+      pensionContributionTooltip: Importo versato per le pensioni private (escluso il contributo integrativo del datore di lavoro)
+      inflows: Entrate
+      inflowsTooltip: Entrate di cassa al netto delle imposte e dei contributi pensionistici
+      outflows: Uscite
+      outflowsTooltip: Spese annuali totali
+      realEstate: Patr. immob.
+      realEstateTooltip: Valore totale del tuo patrimonio immobiliare
+      withdrawalRate: Prelievo%
+      withdrawalRateTooltip: Percentuale delle attività liquide prelevata per coprire le spese
+      netWorth: Patrimonio netto
+      netWorthTooltip: Il tuo patrimonio netto totale (somma di tutte le attività)
+  graphs:
+    graph: Grafico
+    cashflow: Flusso di cassa
+    assets: Attività
+  visualizations:
+    settings: Impostazioni di visualizzazione
+    default: Predefinito
+    colorScheme: Schema di colori
+  tooltips:
+    simModeSingle: Modalità individuale
+    simModeCouple: Modalità coppia
+    ageYearModeAge: Mostra il tempo in base all’età
+    ageYearModeYear: Mostra il tempo in base all’anno solare
+    economyModeDeterministic: Crescita lineare (senza volatilità)
+    economyModeMonteCarlo: Modalità con volatilità (Monte Carlo)
+    eventWizardToggle: Attiva o disattiva la procedura guidata per creare eventi.
+    introWindowToggle: Scegli se mostrare sempre la finestra introduttiva all’avvio o solo tramite il pulsante Aiuto.
+    presentValueCurrency: Mostra tutti i valori in {currency} a prezzi di oggi (corretti per l’inflazione)
+  navigation:
+    unsavedTitle: Modifiche non salvate
+    unsavedMessage: Hai modifiche non salvate. Vuoi davvero lasciare la pagina e perderle?
+  checkout:
+    canceled: Il pagamento è stato annullato.
+  welcome:
+    title: Ti diamo il benvenuto nel tuo laboratorio di finanza personale
+    close: Chiudi
+    loadingTitle: Benvenuto
+    loadingDescription: Caricamento delle informazioni di benvenuto in corso...
+    renderErrors:
+      missingContent: Il contenuto non è disponibile.
+      failed: Impossibile visualizzare il contenuto di tipo {type}.
+      workflow: Il contenuto del flusso di lavoro non è disponibile.
+      bullets: Il contenuto dell’elenco puntato non è disponibile.
+      list: Il contenuto dell’elenco non è disponibile.
+      accordion: Il contenuto delle sezioni espandibili non è disponibile.
+      tutorials: Il contenuto dei tutorial non è disponibile.
+      text: Il contenuto testuale non è disponibile.
+  errors:
+    applicationTitle: Errore dell’applicazione
+    applicationMessage: Impossibile inizializzare la configurazione dell’applicazione. Riprova più tardi.
+    errorTitle: Errore
+    countryAccess: L’accesso per paese è temporaneamente non disponibile. Riprova.
+  titles:
+    countries: Paesi
+  validation:
+    validAges: Inserisci età valide
+    endBeforeStart: L’età finale non può essere inferiore all’età iniziale
+    required: Il campo {field} è obbligatorio
+    validNumber: Inserisci un numero valido
+    minimum: '{field} non può essere inferiore a {value}{unit}'
+    maximum: '{field} non può essere superiore a {value}{unit}'
+  wizard:
+    actions:
+      back: Indietro
+      next: Avanti
+      create: Crea evento
+      cancel: Annulla
+    validation:
+      required: Questo campo è obbligatorio
+      validAmount: Inserisci un importo valido
+      validPercentage: Inserisci una percentuale valida
+      validAge: Inserisci un’età valida
+      validNumber: Inserisci un numero valido
+      positive: Il valore deve essere positivo
+      comparison: Il valore deve essere {comparator} {field}
+      comparators:
+        lt: inferiore a
+        lte: inferiore o uguale a
+        gt: superiore a
+        gte: superiore o uguale a
+    progress: Fase {current} di {total}
+  notifications:
+    simulationFailed: Simulazione non riuscita. Consulta la console del browser per i dettagli tecnici.
+    errorStatus: Errore
+    changeLog:
+      title: Cronologia modifiche
+      seen: già visto
+      new: nuovo
+    errorTitle: Errore
+    warningTitle: Avviso
+    noChanges: Non è stata ancora registrata alcuna modifica.
+    changeLogTitle: Cronologia modifiche
+    version: ' (v{version})'
+    countryTaxUpdated: '{country} – Modello fiscale aggiornato{version}: {message}'
+  currencyControls:
+    local: Locale
+    label: 'Valuta '
+  visualizationPresets:
+    default:
+      name: Semplice
+      description: Nessuna evidenziazione a colori.
+    cashflow:
+      name: Flusso di cassa
+      description: |
+        ### Stato del flusso di cassa
+
+        Mostra i momenti critici del flusso di cassa nel tuo piano.
+
+        - **Verde**: Il reddito copre le spese senza vendere attività.
+        - **Rosso**: Occorre vendere attività per coprire le spese.
+        - **Intensità del colore**: L’entità dell’avanzo o del disavanzo.
+    failure:
+      name: Fallimento
+      description: |
+        ### Tasso di fallimento
+
+        Mostra in quali anni è più probabile che il tuo piano fallisca.
+
+        - **Verde**: Probabilmente non esaurirai i fondi nel corso dell’anno.
+        - **Rosso**: È più probabile che tu esaurisca i fondi nel corso dell’anno.
+    survival:
+      name: Sopravvivenza
+      description: |
+        ### Tasso di sopravvivenza
+
+        Mostra, anno per anno, la probabilità complessiva che il tuo piano abbia esito positivo.
+
+        - **Verde**: È più probabile che il tuo piano regga fino a quest’anno.
+        - **Rosso**: È più probabile che il tuo piano sia già fallito entro quest’anno.
+  charts:
+    datasets:
+      inflows: Entrate
+      outflows: Uscite
+      salaries: Stipendi
+      rental: Locazione
+      rsus: RSUs
+      privatePension: Pens. privata
+      statePension: Pens. pubblica
+      definedBenefit: Prest. definita
+      taxFree: Esente da imposte
+      cash: Liquidità
+      realEstate: Immobili
+      pension: Pensione
+    relocated: Trasferimento da {fromCountry} a {toCountry}
+  dynamicTable:
+    investmentIncomeTooltip: Reddito da {label}
+    investmentCapitalTooltip: Valore totale dei tuoi investimenti in {label}
+    columns:
+      incomeSalaries:
+        label: Stipendi
+        tooltip: Reddito totale da stipendi percepito quest’anno
+      incomeRentals:
+        label: Locazioni
+        tooltip: Reddito da locazione degli immobili
+      incomeRsus:
+        label: RSUs
+        tooltip: Reddito derivante dalla maturazione dei diritti sulle Restricted Stock Units (RSUs)
+      incomePrivatePension:
+        label: Pens. privata
+        tooltip: Prelievi dai fondi pensione privati
+      incomeStatePension:
+        label: Pens. pubblica
+        tooltip: Importi percepiti a titolo di pensione pubblica
+      incomeDefinedBenefit:
+        label: DBI
+        tooltip: Reddito da pensione a prestazione definita
+      incomeTaxFree:
+        label: Esente
+        tooltip: Reddito esente da imposte
+      incomeCash:
+        label: Liquidità
+        tooltip: Prelievi dai risparmi liquidi
+      pensionFund:
+        label: Pensione
+        tooltip: Valore totale dei fondi pensione privati
+      cash:
+        label: Liquidità
+        tooltip: Totale dei risparmi liquidi
+      realEstate:
+        label: Immobili
+        tooltip: Valore totale del tuo patrimonio immobiliare
+  feedback:
+    title: Feedback
+    messagePlaceholder: Cosa renderebbe FinSimLab più utile per te?
+    messageLabel: Messaggio
+    emailPlaceholder: Inserisci il tuo indirizzo email se desideri una risposta
+    emailLabel: Email per la risposta (facoltativa)
+    success: Grazie. Abbiamo ricevuto il tuo feedback.
+    actions:
+      close: Chiudi
+      cancel: Annulla
+      submit: Invia
+      submitting: Invio in corso...
+      ok: OK
+    errors:
+      messageRequired: Inserisci un messaggio.
+      submitFailed: Il feedback non è stato inviato.
+    verification:
+      success:
+        title: Indirizzo email verificato
+        message: Ora possiamo risponderti all’indirizzo email che hai fornito.
+      failure:
+        title: Verifica dell’email non riuscita
+        message: Il link di verifica del feedback non è valido, è scaduto o è già stato utilizzato.
+  events:
+    invalidEvent: Dati dell’evento non validi
+    tableView: Tabella
+    accordionView: Schede
+    age: Età
+    year: Anno
+    selectCountry: Seleziona un paese
+    selectMortgage: Seleziona un mutuo
+    selectProperty: Seleziona un immobile
+    emptyState: Non ci sono ancora eventi. Aggiungi eventi con la procedura guidata o con il pulsante Aggiungi evento.
+    noDetails: Nessun dettaglio
+    inflationPlaceholder: inflazione
+    relocationUnavailableTitle: Trasferimento non disponibile
+    relocationUnavailableMessage: Il trasferimento non è disponibile finché il paese attuale è Ambiente di prova.
+    sandboxDestination: Non puoi scegliere Ambiente di prova come destinazione del trasferimento.
+    relocationImpact: Impatto del trasferimento
+    headers:
+      type: Tipo di evento
+      eventType: Tipo di evento
+      name: Nome
+      amount: Importo
+      rate: Tasso
+      match: Datore
+      year: Anno
+      period: Periodo
+      age: Età
+      fromAge: Età iniziale
+      toAge: Età finale
+      fromYear: Anno iniziale
+      toYear: Anno finale
+    economicComparison:
+      title: Contesto economico
+      metric: Indicatore
+      from: Da
+      to: A
+      currency: Valuta
+      inflation: Inflazione (%)
+      fxRate: Cambio FX
+      pppRate: Cambio incrociato PPP
+      costOfLiving: Costo della vita (PPP/FX)
+      unavailable: N/A
+      conversionsFor: 'Conversioni per {amount} {currency}:'
+    splitTooltip:
+      latest: ultimo aggiornamento
+      summary: |-
+        {amount} in {currency} equivale a {fxAmount} ({date}).
+        A parità di potere d’acquisto, l’importo è ≈ {pppAmount}.
+    actions:
+      add: Aggiungi evento
+      expand: Espandi
+      collapse: Comprimi
+      delete: Elimina
+      launchWizard: Avvia la procedura guidata per creare un evento
+    view:
+      tableTooltip: La vista a tabella è ideale per gli schermi più grandi e quando hai già familiarità con questi eventi.
+      cardsTooltip: La vista a schede è più adatta agli schermi più piccoli e quando stai ancora imparando a usare gli eventi.
+    yearMode:
+      currentAgeTitle: Età attuale richiesta
+      currentAgeMessage: Inserisci la tua età attuale per passare alla modalità per anno.
+      currentAgeRequired: L’età attuale è obbligatoria
+    eventTypes:
+      salary:
+        - code: SI
+          singleLabel: Stipendio
+          jointLabel: Il tuo stipendio
+        - code: SInp
+          singleLabel: Stipendio (senza pensione privata)
+          jointLabel: Il tuo stipendio (senza pensione privata)
+        - code: SI2
+          jointLabel: Stipendio del partner
+        - code: SI2np
+          jointLabel: Il suo stipendio (senza pensione privata)
+      labels:
+        NOP: Nessuna operazione
+        UI: Reddito da RSU
+        yourRsus: Le tue RSU
+        partnerRsus: Le RSU del partner
+        RI: Reddito da locazione
+        DBI: Pensione a prestazione definita
+        FI: Reddito esente da imposte
+        E: Spesa
+        R: Patrimonio immobiliare
+        M: Mutuo
+        MO: Rimborso anticipato parziale del mutuo
+        MP: Estinzione totale del mutuo
+        MR: Mutuo inverso
+        SM: Mercato azionario
+        MV: Trasferimento
+      relocationDescription: Trasferimento in un altro paese
+    picker:
+      title: Scegli il tipo di evento
+      subtitle: 'Seleziona il tipo di evento che vuoi creare:'
+      property: Immobile
+      propertyTitle: Eventi immobiliari
+      propertySubtitle: 'Seleziona l’evento immobiliare che vuoi creare:'
+      back: Indietro
+      cancel: Annulla
+    validation:
+      validAmount: Inserisci un importo valido
+      validAge: Inserisci un’età valida
+      validPercentage: Inserisci una percentuale valida
+    period:
+      from: dall’{unit} {value}
+      at: all’{unit} {value}
+      range: '{unit} {from}-{to}'
+      units:
+        age: età
+        year: anno
+      pluralUnits:
+        age: età
+        year: anni
+  eventsWizard:
+    sandboxDestination: Non puoi scegliere l’ambiente di prova come destinazione di un trasferimento.
+    summaryUnavailable: Qui verranno mostrati i dettagli dell’evento.
+    unnamedEvent: Evento senza nome
+    fields:
+      destinationCountry: Paese di destinazione
+      eventName: Nome dell’evento
+      relocationCost: Spese di trasloco (0 se assenti)
+      amount: Importo
+      startAge: Età/anno iniziale
+    validation:
+      relocationCost: Inserisci un costo di trasferimento valido (inserisci 0 se non ci sono costi).
+      amount: Inserisci un importo valido
+      startAge: Inserisci un’età iniziale valida o un anno iniziale valido
+      endAge: Inserisci un’età finale valida o un anno finale valido
+      rate: Inserisci un tasso valido
+      marketGrowth: Il valore della crescita del mercato è obbligatorio
+      match: Inserisci una percentuale valida per il contributo del datore di lavoro
+      definedBenefitUnsupported: All’età iniziale selezionata, il reddito da pensione a prestazione definita non è supportato nel paese di residenza.
+    mortgage:
+      termYears: Durata (anni)
+      interestRate: Tasso d’interesse (%)
+      propertyValue: 'Valore dell’immobile:'
+      downPayment: 'Anticipo:'
+      loanAmount: 'Importo del mutuo:'
+      monthlyPayment: 'Rata mensile:'
+      annualPayment: 'Rata annuale:'
+    summary:
+      frequencies:
+        oneoff: una tantum
+        weekly: settimanale
+        monthly: mensile
+        yearly: annuale
+      inflationGrowth:
+        property: ', con una rivalutazione pari al tasso di inflazione'
+        other: ', con una crescita pari al tasso di inflazione'
+      annualGrowth:
+        propertyUp: ', con una rivalutazione annua del {rate}%'
+        propertyDown: ', con una svalutazione annua del {rate}%'
+        otherUp: ', con una crescita annua del {rate}%'
+        otherDown: ', con una diminuzione annua del {rate}%'
+      employerMatch: ', il datore di lavoro versa un contributo pari al tuo fino al {match}%'
+      period:
+        from: dall’{unit} {from}
+        at: all’{unit} {from}
+        range: dall’{unit} {from} all’{unit} {to}
+        units:
+          age: età
+          year: anno
+      labels:
+        startAge: Età {prefix}
+        startYear: Anno {prefix}
+        prefixes:
+          from: iniziale
+          to: finale
+  dataTable:
+    defaultScenarioName: scenario
+    exportFilename: '{scenario}_dati-simulazione.csv'
+    csvDescription: File CSV
+    noData: Nessun dato da esportare. Esegui prima una simulazione.
+    exportFailed: Impossibile esportare la tabella dei dati.
+    errorTitle: Errore
+  files:
+    defaultScenarioName: il mio scenario
+    demoScenarioName: demo
+    autosaveName: Salvataggio automatico
+    savePrompt: 'Nome del file dello scenario:'
+    shareText: Scenario FinSimLab
+    csvDescription: File CSV
+    ready: Pronto
+    confirmLoad:
+      title: Conferma caricamento
+      message: Il caricamento di un nuovo scenario sovrascriverà tutte le modifiche non salvate. Vuoi davvero procedere?
+    iosSave:
+      title: Salva scenario
+      instructions: Scegli un nome per il file, poi tocca Salva.
+    actions:
+      close: Chiudi
+      cancel: Annulla
+      save: Salva
+    errors:
+      title: Errore
+      save: Impossibile salvare lo scenario.
+      load: 'Errore durante il caricamento del file: assicurati che il file di salvataggio della simulazione sia valido.'
+      demo: Errore durante il caricamento dello scenario dimostrativo «{name}». Controlla la console del browser per maggiori dettagli.
+    access:
+      expired: Il tuo precedente pacchetto di accesso per paese è scaduto. Rinnova l’accesso per caricare questo scenario.
+      expiredTitle: Accesso per paese scaduto
+      requiredTitle: Serve un piano per paese
+      lockedCountries: 'Questo scenario richiede l’accesso a paesi bloccati: {countries}.'
+    relocation:
+      unresolvedEvent: Questo evento è contrassegnato come non risolto. Risolvi gli avvisi sull’impatto del trasferimento prima di eseguire la simulazione.
+      missingStartCountry: Questo scenario prevede un trasferimento ma non definisce StartCountry.
+      sandboxStart: Non puoi usare l’ambiente di prova come paese iniziale negli scenari con trasferimenti.
+      sandboxDestination: Non puoi usare l’ambiente di prova come destinazione di un trasferimento.
+      unlockTwo: Questo scenario prevede un trasferimento. Sblocca almeno due paesi per caricare scenari con trasferimenti.
+  relocation:
+    reviewTitle: Eventi da controllare
+    reviewMessage: Fai clic sulle icone di avviso (⚠️) degli eventi interessati per risolvere i problemi segnalati.
+    ageChanged: L’età al momento del trasferimento è passata da {fromAge} a {toAge}.
+    ageChangedUpdate: L’età al momento del trasferimento è passata da {fromAge} a {toAge}. Vuoi aggiornare gli eventi?
+    orphanSplit: Questa suddivisione non coincide più con la data di alcun trasferimento.
+    orphanRental: Questo reddito da locazione è stato creato per un trasferimento che non esiste più.
+    orphanSalePlan: Questo piano di vendita o di estinzione totale era collegato a un trasferimento che non esiste più.
+    orphanSaleTiming: La data prevista per questa vendita era collegata a un trasferimento che non esiste più.
+    part2Suggestion: 'L’importo della parte 1 è cambiato. Valore suggerito per la parte 2: {value}.'
+    suggestionDrifted: L’ultima volta hai scelto di mantenere il valore originale della parte 2, ma ora il valore suggerito se ne discosta ancora di più.
+    suggestionFormulaChanged: Il valore suggerito per la parte 2 è cambiato perché è cambiata la formula usata per calcolarlo.
+    suggestionEconomicDataChanged: Il valore suggerito per la parte 2 è cambiato in seguito all’aggiornamento dei dati economici.
+    pensionConflict: Questo stipendio è associato a {destinationCountry}, dove non esiste un sistema di pensioni private.
+    dbiConflictWithOrigin: Questo reddito da un piano a prestazione definita è associato a {destinationCountry}, dove il DBI non è supportato. Può continuare solo se è collegato al paese di residenza immediatamente precedente ({originCountry}) e se quel paese supporta il DBI.
+    dbiConflict: Questo reddito da un piano a prestazione definita è associato a {destinationCountry}, dove il DBI non è supportato.
+    boundaryQuestion: Come vuoi gestire l’evento «{noun}» dopo il trasferimento in {destinationCountry}?
+    jurisdictionChange: L’evento «{noun}» è passato da {originCountry} a {destinationCountry}. Vuoi mantenere la valuta {originCurrency} o passare a {destinationCurrency}?
+    nonPensionableSalary: Dopo il trasferimento in {destinationCountry}, vuoi interrompere i contributi alla pensione privata su questo stipendio?
+    propertyRelevant: L’evento «{noun}» in {country} è ancora rilevante?
+    eventRelevant: L’evento «{noun}» è ancora rilevante dopo il trasferimento in {destinationCountry}?
+    impactDetected: È stato rilevato un impatto del trasferimento su questo evento.
+    nouns:
+      expense: spesa
+      property: immobile
+      mortgage: mutuo
+      income: reddito
+  relocationAssistant:
+    beforeMove: Prima del trasferimento
+    afterMove: Dopo il trasferimento
+    inCountry: In {country}
+    destinationCountry: paese di destinazione
+    firstHalfAmount: l’importo della prima metà
+    impactDetected: È stato rilevato un impatto del trasferimento su questo evento.
+    resolutionActionsLabel: Azioni disponibili
+    conversion:
+      latest: più recente
+      detailsTitle: 'Dettagli della conversione:'
+      fxSeries: • La conversione FX usa tassi di cambio specifici per ciascun anno (funzione a gradini). Se i dati per l’anno non sono disponibili, usa il tasso FX di base (dati aggiornati al {date}).
+      fxBase: • La conversione FX usa il tasso di base (dati aggiornati al {date}) perché non è disponibile una serie di tassi annuali.
+      pppSeries: • La conversione PPP usa i valori specifici per ciascun anno, se disponibili. In caso contrario, li estrapola dal valore PPP di base usando i differenziali del CPI.
+      pppBase: • La conversione PPP usa il valore di base corretto in funzione dei differenziali del CPI.
+      projection: • Le proiezioni future oltre il periodo coperto dai dati disponibili usano una media ponderata su {years} anni.
+      summary: |-
+        Convertendo {amount} in {currency} ottieni {fxAmount} (dati aggiornati al {date}).
+        A parità di potere d’acquisto, l’importo è ≈ {pppAmount}.
+    actions:
+      keepProperty:
+        label: Tieni l’immobile
+        tooltip: Tieni questo immobile dopo il trasferimento.
+      rentOut:
+        label: Dai in affitto
+        tooltip: 'Tieni l’immobile e inizia a darlo in affitto dopo il trasferimento. Reddito da locazione stimato: {amount} {currency}.'
+      sellProperty:
+        label: Vendi l’immobile
+        tooltip: Vendi l’immobile al momento del trasferimento.
+      keepDebt:
+        label: Mantieni il debito
+        tooltip: Continua a pagare il mutuo in {currency}. Risentirai delle oscillazioni del tasso di cambio.
+      payOff:
+        label: Estingui il mutuo
+        tooltip: Rimborsa interamente il debito residuo del mutuo al momento del trasferimento.
+      splitEvent:
+        label: Dividi l’evento
+        tooltip: Divide questo evento al momento del trasferimento. La seconda parte avrà un valore iniziale di {amount} {currency}, adeguato in base alla PPP.
+      cutShort:
+        label: Anticipa la fine
+        tooltip: Termina questo evento prima del trasferimento.
+      keepEvent:
+        label: Lascia invariato
+        tooltip: Lascia che questo evento prosegua senza modifiche dopo il trasferimento (mantenendo il valore corrente di {amount} {currency}).
+      convertSalary:
+        label: Converti in "Stipendio (senza pensione privata)"
+        tooltip: I contributi alla pensione privata su questo stipendio cessano. Potrebbe comunque applicarsi l’iscrizione automatica.
+      removeEvent:
+        label: Rimuovi
+        tooltip: Elimina questo evento.
+      linkOrigin:
+        label: Collega al paese di origine
+        tooltip: Collega questo reddito a prestazione definita a {country} affinché possa continuare a essere trattato come DBI del paese di origine.
+      keepRenting:
+        label: Continua a dare in affitto
+        tooltip: Mantieni invariato questo evento di reddito da locazione.
+      removeRental:
+        label: Rimuovi
+        tooltip: Elimina questo evento di reddito da locazione.
+      keepReviewed:
+        label: Lascia invariato
+        tooltip: Ignora questo effetto e lascia invariato l’evento.
+      changePropertyCountry:
+        label: Passa a {country}
+        tooltip: Imposta {country} come giurisdizione e aggiorna il valore a {amount} {currency} in base ai dati sul prezzo medio delle abitazioni al metro quadrato.
+      changePropertyCountryNoData:
+        label: Passa a {country}
+        tooltip: Imposta {country} come giurisdizione. L’importo rimane invariato perché i dati sui prezzi delle abitazioni non sono disponibili.
+      linkIncome:
+        label: Collega a {country}
+        tooltip: Collega questo flusso di reddito a {country} ai fini dell’imposizione nel paese di origine del reddito. L’importo rimane invariato.
+      applySuggested:
+        label: Applica l’importo suggerito
+        tooltip: Aggiorna l’importo a {amount} ({currency}) in modo che rifletta il potere d’acquisto in {country}.
+      keepCurrentValue:
+        label: Lascia invariato
+        tooltip: Mantiene il valore corrente ({amount}) in {currency}. Non verrà effettuata alcuna conversione.
+      keepCurrency:
+        label: Mantieni in {currency}
+        tooltip: Mantiene {currency} come valuta di questo evento, collegato a {country}.
+      joinPrevious:
+        label: Unisci al precedente
+        tooltip: Riunisce questo segmento al precedente mantenendo collegati i segmenti successivi.
+      changeCurrency:
+        label: Passa a {currency}
+        tooltip: Cambia la valuta in {currency} e collega l’evento a {country}.
+      updateSplitFormula:
+        label: Aggiorna il valore
+        tooltip: Aggiorna il valore della parte 2 a {amount} {currency} usando la formula più recente per calcolare l’importo suggerito per la divisione.
+      updateSplitPpp:
+        label: Aggiorna il valore
+        tooltip: Aggiorna il valore della parte 2 a {amount} {currency} in base ai dati PPP attuali.
+      leaveSplitValue:
+        label: Lascia invariato
+        tooltip: Mantieni il valore corrente della parte 2.
+      adaptSplitAge:
+        label: Adegua l’età di divisione
+        tooltip: Aggiorna la parte 1 in modo che termini a {part1Age} anni e la parte 2 in modo che inizi a {part2Age} anni.
+      leaveSplitAge:
+        label: Lascia invariato
+        tooltip: Mantieni le età attuali per entrambe le parti. Le due parti resteranno collegate e la divisione verrà contrassegnata come verificata.
+      adaptSaleAge:
+        label: Adegua l’età di vendita
+        tooltip: Fa coincidere la vendita con il trasferimento impostando il campo «Età finale» su {age}.
+      leaveSaleAge:
+        label: Lascia invariato
+        tooltip: Mantieni il momento attualmente previsto per la vendita e contrassegna questo effetto come verificato.
+      keepSaleTiming:
+        label: Mantieni la data di vendita
+        tooltip: Mantieni la tempistica attuale e scollega questa procedura relativa all’immobile dal trasferimento eliminato.
+      restoreMortgage:
+        label: Ripristina il piano del mutuo
+        tooltip: Ripristina le scadenze originarie del mutuo e, se possibile, rimuove le righe di estinzione totale collegate al trasferimento.
+      joinHalves:
+        label: Riunisci le parti
+        tooltip: Ripristina un unico evento dai {fromAge} ai {toAge} anni con un importo di {amount}.
+WelcomeTabs:
+  - id: start
+    title: Inizia qui
+    content:
+      intro: Scopri come potrebbero evolversi le tue finanze nel corso della vita.
+      contextPrefix: ', usando '
+      contextSuffix: .
+      quick:
+        title: Configurazione rapida
+        subtitle: Crea una bozza del tuo piano per capire come funziona il simulatore.
+        badge: circa 5 min
+      full:
+        title: Configurazione completa
+        subtitle: Crea un piano dettagliato con una guida passo dopo passo.
+        badge: circa 15 min
+      tours:
+        label: Prima esplora il simulatore.
+        items:
+          - id: quick-tour
+            title: Visita guidata rapida
+            subtitle: le sezioni principali · 2 min
+          - id: full-tour
+            title: Visita guidata completa
+            subtitle: tutti i campi · al tuo ritmo
+      chipFree: regole fiscali di esempio
+      chipSingle: il modello fiscale ({CountryName})
+      chipMulti: il modello fiscale dei paesi sbloccati
+  - id: tutorials
+    title: Tutorial
+    content:
+      progressActionLabel: Modifica lo stato del tutorial
+      fullscreenPlayLabel: Riproduci a schermo intero
+      fullscreenCloseLabel: Chiudi il video
+      fullscreenDialogLabel: Video tutorial
+      progressLabels:
+        notStarted: Non iniziato
+        inProgress: In corso
+        completed: Completato
+      items:
+        - id: tour
+          title: Visita guidata del simulatore
+          duration: 4 min
+          videoTitle: Visita guidata del simulatore
+          description: |
+            - A cosa serve ogni sezione principale dello schermo
+            - Come si passa dai dati inseriti ai risultati di uno scenario
+        - id: starting-position
+          title: Inserire la situazione iniziale
+          duration: 5 min
+          videoTitle: Inserire la situazione iniziale
+          description: |
+            - Quali campi descrivono la tua situazione finanziaria attuale
+            - Come età, attività, pensioni e obiettivi influenzano ogni esecuzione
+        - id: adding-events
+          title: Aggiungere eventi
+          duration: 6 min
+          videoTitle: Aggiungere eventi
+          description: |
+            - Quando usare la tabella degli eventi
+            - Come stipendi, spese, entrate inattese e shock finanziari influenzano la sequenza temporale
+        - id: property-mortgages
+          title: Acquisto di immobili e mutui
+          duration: 7 min
+          videoTitle: Acquisto di immobili e mutui
+          description: |
+            - Come si collegano gli eventi di acquisto e di mutuo
+            - Come vengono visualizzate nei risultati le vendite di immobili e le estinzioni totali dei mutui
+        - id: investments-pensions
+          title: Investimenti, pensioni e allocazioni
+          duration: 6 min
+          videoTitle: Investimenti, pensioni e allocazioni
+          description: |
+            - Come viene allocata la liquidità in avanzo
+            - Qual è la differenza tra contributi previdenziali e veicoli d’investimento
+        - id: charts-tables
+          title: Grafici, tabelle e valore a prezzi di oggi
+          duration: 5 min
+          videoTitle: Grafici, tabelle e valore a prezzi di oggi
+          description: |
+            - Come leggere i grafici e la tabella dei dati dettagliati
+            - Quando usare i valori nominali o la visualizzazione a prezzi di oggi
+        - id: monte-carlo
+          title: Simulazioni Monte Carlo e stress test
+          duration: 6 min
+          videoTitle: Simulazioni Monte Carlo e stress test
+          description: |
+            - Cosa significa la probabilità di esito positivo
+            - Come individuare i punti deboli di un piano in presenza di rendimenti variabili
+        - id: relocation
+          title: Trasferimenti e scenari con più paesi
+          duration: 8 min
+          videoTitle: Trasferimenti e scenari con più paesi
+          description: |
+            - Come gli eventi di trasferimento determinano la residenza fiscale nel tempo
+            - Quando contano i collegamenti ai paesi, la valuta e le imposte transfrontaliere
+  - id: faq
+    title: F.A.Q.
+    content:
+      items:
+        - question: Qual è il modo più rapido per prendere dimestichezza con il simulatore?
+          answer:
+            - Inizia con la <a href="#quick-tour" data-orientation-action="quick-tour">visita guidata rapida</a>. Caricherà ed eseguirà uno scenario dimostrativo (se non hai già inserito uno scenario) e ti illustrerà le aree principali dell’interfaccia utente.
+            - Esplora liberamente lo scenario dimostrativo, modifica i dati ed eseguilo per vedere cosa succede. Dai un’occhiata anche ai tutorial.
+            - Ti consiglio poi di usare la <a href="#quick-setup" data-tier="quick">configurazione rapida</a> per un’introduzione guidata alla creazione di uno scenario molto semplice.
+            - Quando ti senti pronto, puoi usare la <a href="#full-setup" data-tier="full">configurazione completa</a> per creare uno scenario completo con una guida passo passo. Oppure usa direttamente l’interfaccia per inserire tutti i tuoi dati.
+        - question: Si tratta di consulenza finanziaria, di investimento, fiscale o legale?
+          answer:
+            - No. È un ambiente di prova a scopo didattico per esplorare scenari e capire come diverse ipotesi possono influire su un piano a lungo termine.
+            - Non prendere decisioni importanti in ambito finanziario, di investimento, fiscale o legale basandoti solo su una simulazione. Consulta un professionista con le qualifiche adeguate per le decisioni importanti.
+        - question: I miei dati finanziari sono al sicuro?
+          answer:
+            - Sì. Le informazioni che inserisci non lasciano mai il tuo dispositivo. Vengono elaborate interamente nel browser, senza essere inviate ad alcun server né archiviate online.
+            - Puoi chiudere questa scheda del browser. Quando la riaprirai, ritroverai i tuoi dati, a meno che tu non cancelli i dati memorizzati nel browser.
+            - Per sicurezza, è meglio salvare il tuo scenario in un file su disco. Usa il pulsante [Salva] per farlo.
+        - question: Cosa conservi sui tuoi server?
+          answer:
+            - Se usi solo il piano gratuito, ricevo soltanto il tuo indirizzo IP pubblico.
+            - Se acquisti un piano per paese, la tua licenza e l’indirizzo email che hai fornito a Stripe vengono conservati sui miei server. Conservo il tuo indirizzo email per poter identificare la tua licenza e inviartela nel caso in cui tu debba recuperarla.
+            - Se mi invii un commento, lo conservo sui miei server. Conserverò anche il tuo indirizzo email se decidi di condividerlo con me per consentirmi di risponderti.
+            - Ti prometto che non ti invierò spam. Ti consiglio di usare un servizio gratuito di indirizzi email usa e getta (io uso 33mail.com) così potrai bloccarmi se mai dovessi infrangere la mia promessa.
+        - question: Il piano gratuito si basa su un paese reale?
+          answer:
+            - No. Il piano gratuito usa regole fiscali fittizie e semplici per permetterti di imparare a usare il simulatore o di insegnare le basi dell’educazione finanziaria senza acquistare un piano per paese.
+            - Solo i piani a pagamento sbloccano un modello delle regole fiscali e dei veicoli di investimento specifici di ciascun paese. Per il trasferimento servono almeno due paesi reali sbloccati.
+        - question: Quanto dura un piano per paese e cosa succede alla scadenza?
+          answer:
+            - Un piano per paese offre un anno di accesso e non si rinnova automaticamente. Puoi rinnovarlo con uno sconto (consulta <a href="#country-plans" data-country-plans-action>Piani per paese</a> per i dettagli). Se rinnovi mentre l’accesso è ancora attivo, la proroga decorre dalla data di scadenza attuale.
+            - Alla scadenza dell’accesso puoi continuare a usare l’ambiente di prova gratuito. Non potrai caricare gli scenari che richiedono modelli bloccati di paesi reali finché non rinnoverai l’accesso necessario.
+        - question: Posso cambiare i paesi, passare a un piano superiore o ottenere un rimborso?
+          answer:
+            - Durante il periodo di tolleranza del tuo piano puoi cambiare i paesi selezionati oppure annullare l’acquisto e richiedere un rimborso dalla sezione <a href="#country-plans" data-country-plans-action>Piani per paese</a>. Dopo questo periodo, i paesi dei piani Paese di residenza o Trasferimento restano invariati fino alla fine del periodo di accesso.
+            - Puoi passare da un piano attivo a un piano superiore in qualsiasi momento. Il prezzo del passaggio è proporzionale al periodo di accesso residuo. Non puoi passare a un piano inferiore durante il periodo di validità del piano attivo, ma puoi scegliere un piano diverso alla scadenza dell’accesso attuale.
+            - Il piano Mondo sblocca tutti i paesi supportati, quindi la selezione dei paesi determina solo quali paesi compaiono nel simulatore e può essere modificata in qualsiasi momento.
+        - question: Quanto sono accurate le proiezioni con i modelli fiscali dei paesi reali?
+          answer:
+            - I modelli fiscali dei paesi reali cercano di rappresentare il più fedelmente possibile il sistema fiscale effettivo di ciascun paese considerato, ma includono semplificazioni e approssimazioni e possono contenere errori. Se riscontri un problema, segnalamelo e farò del mio meglio per correggerlo.
+            - Le proiezioni sono stime basate sui dati che inserisci e sulle tue ipotesi riguardo alle condizioni economiche future. Non sono previsioni di ciò che accadrà.
+        - question: Questa app usa l’AI?
+          answer:
+            - L’app in sé non usa l’AI per funzionare.
+            - Ho usato l’AI come supporto per svilupparla, applicando la mia esperienza di ingegnere del software e le migliori pratiche per ridurre gli errori.
+            - I modelli dei paesi sono stati creati con l’AI. Puoi leggere come si è svolto il processo sul mio blog. È stata la sfida principale e quella che ha richiesto più tempo. Il risultato, però, non è perfetto.
+        - question: Come si usa la tabella degli eventi?
+          answer:
+            - Nella tabella degli eventi vanno inserite le voci che hanno una data di inizio e una data di fine, come il tuo reddito, le tue spese o un mutuo.
+            - Usa la procedura guidata per gli eventi facendo clic su [🌟 Aggiungi evento 🌟]. Ti guiderà passo passo. Oppure, se conosci già gli eventi, puoi disattivare la procedura guidata nel menu ☰.
+            - Puoi ordinare gli eventi facendo clic sul titolo di una colonna. Puoi visualizzare gli eventi sotto forma di tabella ({icon:table}) o di schede comprimibili ({icon:rectangle-list}) e visualizzare la cronologia per età o per anno.
+        - question: Come posso creare un piano per una coppia anziché per una sola persona?
+          answer:
+            - Usa il selettore del numero di persone nella parte superiore del pannello Situazione iniziale per passare dalla modalità individuale ({icon:user}) alla modalità coppia ({icon:user-friends}) e viceversa. La modalità coppia aggiunge impostazioni separate per l’età, i contributi pensionistici e la pensione pubblica della seconda persona, mentre il reddito e le spese del nucleo familiare restano condivisi.
+        - question: Posso usare gli anni anziché le età nella tabella degli eventi?
+          answer:
+            - Sì. La tabella degli eventi ha un selettore che permette di passare dalla pianificazione per età a quella per anno e viceversa.
+            - Tieni presente che nella modalità coppia le età si riferiscono a ciascuna persona separatamente, quindi la stessa età può corrispondere ad anni diversi a seconda della persona a cui si riferisce l’evento. Passa dalla modalità per età a quella per anno e viceversa per chiarire eventuali dubbi.
+        - question: Come posso simulare l’acquisto di immobili?
+          answer:
+            - Usa il tipo di evento "Patrimonio immobiliare". Puoi inserirlo direttamente oppure usare la procedura guidata per gli eventi.
+            - Se lo inserisci direttamente, indica un nome per l’immobile, il prezzo (o l’anticipo se ricorri a un mutuo), la data di acquisto (che può essere nel passato), la data di vendita prevista (lascia il campo vuoto se non intendi venderlo) e il tasso di rivalutazione previsto. Puoi poi creare un evento "Mutuo" per lo stesso immobile, con la stessa data di inizio, e inserire l’importo annuo delle rate del mutuo, la data di fine e il tasso di interesse.
+            - Puoi aggiungere più immobili al tuo piano.
+        - question: Perché gli importi sono molto più alti di quanto mi aspettassi?
+          answer:
+            - A meno che tu non imposti l’inflazione a 0, gli importi cresceranno di anno in anno al tasso di inflazione.
+            - I valori che inserisci nei vari campi devono però essere espressi a prezzi di oggi. Ad esempio, se prevedi di acquistare un immobile tra 10 anni, devi inserire il valore corrente dell’immobile, non quello che prevedi avrà tra 10 anni.
+            - Se preferisci vedere tutti i valori a prezzi di oggi, senza gli aumenti dovuti all’inflazione (pur mantenendo un tasso di inflazione realistico), attiva l’opzione Valore a prezzi di oggi nel menu (☰). Tutti gli importi visualizzati verranno automaticamente corretti per l’inflazione e saranno quindi più facili da capire e confrontare.
+        - question: Cos’è la visualizzazione a prezzi di oggi e come si usa?
+          answer:
+            - La visualizzazione a prezzi di oggi mostra tutti gli importi delle proiezioni (reddito, spese, investimenti, imposte, ecc.) in termini di potere d’acquisto della valuta di oggi.
+            - "Anziché vedere gli importi nominali aumentati per effetto dell’inflazione (ad esempio, uno stipendio di 500.000\_€ tra 30 anni), vedi quanto valgono a prezzi di oggi. Questo ti aiuta a confrontare i valori di anni diversi e a capire l’impatto reale delle tue decisioni finanziarie."
+            - Puoi attivare la visualizzazione a prezzi di oggi usando il selettore nel menu ☰. Quando è attiva, tutti i valori nella tabella dei dati e nei grafici vengono automaticamente depurati dall’effetto dell’inflazione per mostrare i loro equivalenti a prezzi di oggi. Disattivala per vedere i valori nominali originali (comprensivi dell’inflazione).
+            - Tieni presente che i calcoli della simulazione restano invariati e cambia solo la visualizzazione. L’esportazione in CSV della tabella dei dati conterrà i valori visualizzati al momento dell’esportazione.
+        - question: Perché anche i crediti d’imposta e i limiti vengono adeguati all’inflazione?
+          answer:
+            - Alcuni parametri fiscali non cambiano ogni anno, ma molti in genere sì. La situazione varia da paese a paese.
+            - Devo ipotizzare un adeguamento periodico e l’inflazione è il miglior parametro di riferimento che mi venga in mente. Accetto volentieri suggerimenti su come migliorare questo metodo.
+        - question: Perché nella tabella dei dati della simulazione vedo un numero che non mi aspettavo?
+          answer:
+            - Molte celle della tabella hanno una piccola «i» nell’angolo in basso a destra. Indica che per quella cella è disponibile un riquadro informativo.
+            - Per vedere da dove viene il numero, puoi passare il puntatore sulla cella, fare clic su di essa o tenerla premuta.
+        - question: I tassi di crescita degli investimenti sono al lordo o al netto dell’inflazione e delle commissioni?
+          answer:
+            - I tassi di crescita degli investimenti nel pannello Economia sono nominali (al lordo dell’inflazione) e al lordo delle commissioni.
+            - L’opzione «Valore a prezzi di oggi» cambia il modo in cui vengono visualizzati i risultati. I calcoli della crescita, delle commissioni e delle imposte restano invariati.
+        - question: Qual è la differenza tra crescita fissa e variabile e che cos’è la simulazione Monte Carlo?
+          answer:
+            - La modalità «Crescita fissa» usa le tue ipotesi di crescita annua per produrre una proiezione ripetibile con esito positivo o negativo.
+            - In modalità «Crescita variabile», il tuo scenario viene eseguito centinaia di volte con variazioni casuali dei rendimenti degli investimenti.
+            - Il simulatore calcola quindi la percentuale di esecuzioni in cui hai raggiunto l’età obiettivo senza esaurire i fondi.
+            - Il risultato mostra la probabilità di esito positivo del tuo scenario nelle condizioni che hai definito.
+        - question: Come fa il simulatore a modellare l’andamento delle azioni e delle obbligazioni?
+          answer:
+            - In modalità «Crescita variabile», ogni anno simulato ha un contesto economico comune ad azioni e obbligazioni (crescita, recessione o stagnazione) che può durare diversi anni. Il modello è calibrato per rispettare le ipotesi di crescita e volatilità a lungo termine che hai inserito.
+            - 'Il contesto economico influisce diversamente sulle due attività: le azioni tendono ad avere rendimenti migliori nelle fasi di crescita e peggiori durante le recessioni, mentre le obbligazioni tendono a compensare in parte queste oscillazioni.'
+            - Entrambe mantengono le proprie oscillazioni casuali, quindi non si muovono sempre in direzioni opposte.
+        - question: Che cosa succede alla liquidità in eccesso e cosa accade quando il reddito non copre le spese?
+          answer:
+            - Quando il reddito supera le spese, il simulatore accumula prima liquidità fino a raggiungere l’importo previsto per il tuo fondo di emergenza, adeguato all’inflazione. La liquidità che supera tale importo viene investita secondo le percentuali indicate nel pannello Allocazioni. Se la somma delle percentuali è inferiore al 100%, il resto rimane in liquidità.
+            - Quando il reddito non copre le spese, il simulatore usa la liquidità e gli investimenti nell’ordine impostato nel pannello Priorità di decumulo.
+            - Se il reddito disponibile e le attività accessibili continuano a non bastare per coprire le spese, la simulazione segnala il fallimento del piano.
+        - question: Come posso mettere alla prova la tenuta del mio piano?
+          answer:
+            - 'Prova ipotesi economiche più sfavorevoli: aumenta l’inflazione, riduci la crescita degli investimenti o aggiungi eventi di crollo dei mercati alla sequenza temporale e verifica quanto è solido il tuo piano.'
+        - question: Come posso individuare i punti deboli del mio piano?
+          answer:
+            - Dopo aver eseguito una simulazione, usa il menu a discesa per la scelta della combinazione di colori nella tabella dei dati ({icon:palette}) per evidenziare i periodi critici. I colori indicano quando il flusso di cassa lascia poco margine o i risparmi iniziano a scarseggiare.
+            - • <b>Flusso di cassa:</b>  mostra i momenti critici per il flusso di cassa del tuo piano, quando il reddito non copre le spese e devi usare la liquidità o vendere investimenti.
+            - • <b>Fallimento:</b> mostra gli anni in cui è più probabile che il tuo piano fallisca (esaurimento dei fondi).
+            - • <b>Sopravvivenza:</b> mostra la probabilità che il tuo piano abbia esito positivo fino a quel momento.
+        - question: Come funzionano gli eventi di trasferimento?
+          answer:
+            - Un evento di tipo «Trasferimento» cambia il tuo paese di residenza a partire da un momento preciso, consentendo al simulatore di applicare il modello fiscale e le condizioni economiche del nuovo paese.
+            - 'Dopo che hai aggiunto un evento di trasferimento, alcuni eventi potrebbero risentirne e mostrare icone di avviso ({icon:triangle-exclamation}). Segui i suggerimenti accanto agli eventi per risolvere i problemi: dividi gli eventi, mantieni le valute originali, collega gli eventi a un paese, converti i valori, ecc.'
+            - Negli scenari che coinvolgono più paesi, le aree di inserimento dei dati mostrano le bandiere dei paesi per i campi specifici di ciascun paese. Possono inoltre comparire selettori di valuta per i grafici e la tabella dei dati.
+        - question: Come funziona la conversione delle valute nei grafici e nelle tabelle?
+          answer:
+            - Negli scenari con più valute, puoi scegliere se visualizzare le valute locali nei grafici e nelle tabelle o convertire tutto in un’unica valuta di riferimento.
+            - “Il simulatore parte da tassi di cambio di riferimento (aggiornati ogni mese) e li proietta nel futuro in base alle differenze di inflazione tra i paesi.”
+            - La parità di potere d’acquisto (PPP) serve a suggerire valori equivalenti quando risolvi i problemi degli eventi interessati da un trasferimento.
+        - question: Perché potrei dover recuperare la mia licenza?
+          answer:
+            - Una copia della tua licenza è conservata nella memoria locale del browser.
+            - Se cancelli i dati memorizzati dal browser, perdi l’accesso alla tua licenza.
+            - Inoltre, se accedi a questo sito da un altro browser o dispositivo, lì non sarà presente una copia della tua licenza.
+            - In questi casi, usa il pulsante [Recupera licenza] nel menu (☰) e il sistema ripristinerà la licenza cercando il tuo indirizzo email sui miei server.
+        - question: Posso usare la mia licenza su più dispositivi?
+          answer:
+            - 'Sì: usa il pulsante [Recupera licenza] nel menu (☰), inserisci l’indirizzo email che usi con Stripe e riceverai un’email con un link per il recupero.'
+        - question: Posso accedere ai miei scenari salvati da un altro dispositivo?
+          answer:
+            - Sì, ma devi copiare i file degli scenari sull’altro dispositivo.
+            - Gli scenari salvati si trovano solo sui dispositivi su cui li hai salvati. Se li perdi, non puoi più recuperarli. Io non ne ho una copia.
+CountryAccessCheckout:
+  modal:
+    title: Piani di accesso ai modelli fiscali
+    active: Attivo
+    disclaimer: '**AVVERTENZA:** Solo a scopo didattico. Le norme fiscali sono semplificate. Le informazioni non costituiscono consulenza finanziaria, fiscale, legale o in materia di investimenti.'
+    normalPricingBanner: I piani a pagamento offrono un anno di accesso, senza rinnovo automatico. Rinnova in qualsiasi momento con uno sconto del {renewalDiscountPercent}%.
+    normalPricingWhyLabel: Perché?
+    normalPricingWhyTitle: 'Altre opzioni:'
+    normalPricingWhyDescription: |
+      <ol class="annual-access-options">
+        <li><b>Abbonamento:</b> Nessuno lo vuole.</li>
+        <li><b>Accesso a vita:</b> I modelli fiscali richiedono manutenzione.</li>
+        <li><b>Aggiornamenti a pagamento:</b> L’app deve funzionare con i modelli fiscali nuovi <i>e</i> con quelli precedenti.</li>
+      </ol>
+      <p>Nessuna di queste opzioni sembra equa.</p>
+    foundingPricingBanner: 'Offerta per i fondatori: paga una sola volta per avere accesso a vita. Tutti gli aggiornamenti inclusi.'
+    pricing:
+      oneTimeSuffix: ' una tantum'
+    billing:
+      paused: 'Gli acquisti sono sospesi. Puoi ancora gestire il tuo account.'
+      pending: 'Rimborso richiesto. Il tuo accesso resta attivo mentre Stripe elabora la richiesta.'
+      refundFailed: 'Rimborso non riuscito.'
+      refundCanceled: 'Rimborso annullato.'
+      refundAction: 'Stripe richiede altre informazioni per procedere al rimborso.'
+      refundReview: 'Rimborso in verifica.'
+      refundHelp: 'L’assistenza ti scriverà dopo aver verificato il pagamento con Stripe.'
+      review: 'Verifica in corso. Contatta l’assistenza se hai bisogno di aiuto con il pagamento.'
+      purchase: 'Acquista un piano'
+      renew: 'Rinnova il piano'
+      tier_upgrade: 'Passa a un piano superiore'
+      changed: 'Le condizioni sono cambiate.'
+      price: 'Prezzo {full} · Sconto {discount} · Totale {due}'
+      annual: '12 mesi dal pagamento'
+      grace: '{days} giorni di prova'
+      promo: 'Il pagamento sostituisce subito l’accesso gratuito. Il periodo promozionale residuo non dà diritto a un credito.'
+      adjustments: 'Stripe mostrerà eventuali imposte e la conversione di valuta prima del pagamento. Continuare?'
+      recheck: 'Verifica di nuovo il pagamento'
+      support: 'Verifica prima di pagare di nuovo o [scrivi all’assistenza](mailto:admin@finsimlab.com).'
+      lapsed: 'Licenza recuperata. Scegli un piano per riattivare l’accesso.'
+    recoveryNudgeTitle: Recupera la tua licenza
+    recoveryNudge: Hai già effettuato un acquisto? Recupera la tua licenza prima del pagamento per evitare di creare una licenza duplicata su un nuovo dispositivo.
+    confirmCancelRefundTitle: Annullare e richiedere il rimborso?
+    confirmCancelRefund: 'Richiedere il rimborso di questo pagamento? L’accesso cambierà solo dopo lo storno completo.'
+    actions:
+      close: Chiudi
+      recoverLicense: Recupera licenza
+      manageBilling: Dati di fatturazione
+      cancelRefund: Annulla e richiedi il rimborso
+      canceling: Annullamento...
+      saveCountries: Salva modifiche
+      upgradeTier: Passa a un piano superiore
+      changeTier: Passa a un piano superiore
+      continueToStripe: Vai al pagamento
+      renewWithStripe: Rinnova con Stripe
+      extendOneYearUntil: Estendi di 1 anno → fino al {date}
+      continuePromoWithStripe: Continua con Stripe
+      openingStripe: Apertura di Stripe...
+      disabledCheckoutTitle: Seleziona un piano a pagamento e i paesi richiesti per continuare.
+    promo:
+      expired:
+        title: La tua promozione sui piani di accesso per paese è terminata
+        messageAllCountries: 'Il tuo accesso promozionale ai piani per paese è terminato il {date}. Continua con Stripe per mantenere lo stesso piano: "{planName}".'
+        messageWithCountries: 'Il tuo accesso promozionale ai piani per paese è terminato il {date}. Continua con Stripe per mantenere lo stesso piano "{planName}" e gli stessi paesi: {countries}.'
+        errorTitle: Pagamento non disponibile
+        actions:
+          close: Chiudi
+          continueWithStripe: Continua con Stripe
+          openCountryPlans: Apri i piani per paese
+          openingStripe: Apertura di Stripe...
+    accessExpired:
+      title: Il tuo piano di accesso per paese è scaduto
+      message: Il tuo piano di accesso per paese "{planName}" è scaduto il {date}. Rinnovalo per ripristinare l’accesso ai paesi selezionati e ai tuoi scenari.
+      actions:
+        close: Chiudi
+        openCountryPlans: Apri i piani per paese
+    recovery:
+      title: Recupera licenza
+      errorTitle: Recupero della licenza non riuscito
+      copy: Inserisci lo stesso indirizzo email che hai usato con Stripe e ti invieremo un link di recupero se corrisponde a una licenza valida.
+      emailLabel: Email usata con Stripe
+      emailPlaceholder: nome@example.com
+      validationError: Inserisci l’indirizzo email che hai usato per il pagamento.
+      sentToast: 'Se l’indirizzo corrisponde, invieremo un link. Se hai cambiato l’email di fatturazione, attendi qualche minuto, riprova con il nuovo indirizzo e contatta l’assistenza se necessario.'
+      rateLimited: È stato inviato di recente un link di recupero. Attendi qualche minuto prima di richiederne un altro.
+      requestFailed: Impossibile completare la richiesta di recupero. Riprova.
+      tokenExpired: Questo link di recupero è scaduto. Apri il menu (☰) e scegli Recupera licenza per richiedere un nuovo link di recupero.
+      tokenUsed: Questo link di recupero è già stato utilizzato. Apri il menu (☰) e scegli Recupera licenza per richiedere un nuovo link di recupero.
+      cooldownActive: Questa licenza è stata ripristinata di recente su un altro browser o dispositivo. Riprova dopo il {date}.
+      failed: Non è stato possibile ripristinare la tua licenza tramite questo link di recupero.
+      actions:
+        cancel: Annulla
+        send: Invia link
+        sending: Invio...
+    currentAccess:
+      founding: Accesso a vita per i fondatori
+      expires: 'Scadenza: {date}'
+    gift:
+      title: Riscatta codice promozionale
+      copyAbove: Inserisci il tuo indirizzo email e ti invieremo un link sicuro per completare il riscatto di questo codice promozionale.
+      copyBelow: Ci serve per identificare la tua licenza se usi un altro dispositivo o cancelli i dati memorizzati nel browser.
+      emailLabel: Email
+      emailPlaceholder: nome@example.com
+      validationError: Inserisci un indirizzo email valido.
+      sentToast: Controlla la posta elettronica per trovare il link sicuro con cui completare il riscatto del codice promozionale.
+      invalidCode: Questo codice promozionale non è valido o è scaduto.
+      checkoutPrompt: Hai un acquisto in attesa di pagamento su Stripe. Non hai ancora usato il codice promozionale. Vuoi annullare l’acquisto e attivare la promozione?
+      keepCheckout: Mantieni l’acquisto
+      cancelCheckout: Annulla l’acquisto
+      checkoutPending: È in corso un acquisto. Non hai ancora usato il codice promozionale. Verifica lo stato del pagamento prima di riaprire il link della promozione.
+      paidActive: Il tuo piano a pagamento è attivo. Non hai ancora usato il codice promozionale.
+      activeSubscriptionExists: In questo browser è già attivo un piano di accesso per paese. Apri «Piani per paese» per gestirlo oppure usa un altro browser o dispositivo per questa promozione.
+      rateLimited: È stato inviato di recente un link sicuro. Attendi qualche minuto prima di richiederne un altro.
+      actions:
+        cancel: Annulla
+        continue: Invia link
+        redeeming: Invio in corso...
+    toasts:
+      countriesUpdated: Paesi aggiornati
+      tierChangeSubmitted: Richiesta di cambio piano inviata
+      planCanceledAndRefunded: 'Stripe ha confermato il rimborso. Il tuo accesso è stato aggiornato.'
+    errorTitles:
+      gift: Codice promozionale non disponibile
+      checkout: Pagamento non disponibile
+      tierChange: Cambio piano non riuscito
+      countryUpdate: Aggiornamento dei paesi non riuscito
+      billingPortal: Portale di fatturazione non disponibile
+      cancelRefund: Annullamento non riuscito
+    errorMessages:
+      checkout: Il pagamento è temporaneamente non disponibile. Riprova.
+      tierChange: Non è stato possibile completare il cambio di piano. Riprova.
+      countryUpdate: Non è stato possibile aggiornare la selezione dei paesi. Riprova.
+      billingPortal: I dati di fatturazione sono temporaneamente non disponibili. Riprova.
+      cancelRefund: Non è stato possibile completare l’annullamento. Riprova.
+    success:
+      eyebrow: Pagamento completato
+      message: I paesi selezionati sono pronti. Per usare questa licenza su un altro dispositivo, apri il menu (☰) su quel dispositivo, scegli [Recupera licenza] e inserisci il tuo indirizzo email.
+      allCountries: Tutti i paesi supportati
+      availableCountry: disponibile
+      unknownPlan: Piani per paese
+      action: Inizia a pianificare
+      videoTitle: Visita guidata del simulatore
+      activation:
+        eyebrow: Attivazione...
+        message: In attesa della conferma di Stripe. Di solito bastano pochi secondi.
+      recovery:
+        eyebrow: Licenza ripristinata
+        message: I tuoi paesi sono di nuovo disponibili.
+        action: Continua a pianificare
+      gift:
+        eyebrow: Promozione attivata
+        message: Il tuo codice promozionale è stato confermato e i tuoi paesi sono pronti.
+        action: Inizia a pianificare
+        activation:
+          eyebrow: Attivazione della promozione
+          message: In attesa della conferma della promozione. Di solito bastano pochi secondi.
+  countryList:
+    addCountries: Il tuo piano ora include più paesi. Scegli quali aggiungere. Una volta salvata, la scelta è definitiva.
+    empty: Nessun paese corrisponde ai filtri impostati.
+    sortSelected: Paesi selezionati in cima
+    pendingRenewal: In attesa di rinnovo
+    hideNotes: Nascondi le note sul modello ({country})
+    showNotes: Mostra le note sul modello ({country})
+    bulk:
+      all: Tutti i paesi in elenco sono selezionati. Fai clic per deselezionarli tutti
+      none: Nessun paese in elenco è selezionato. Fai clic per selezionarli singolarmente
+      individual: Seleziona i paesi singolarmente. Fai clic per selezionare tutti i paesi in elenco
+    aria:
+      selected: selezionato
+      changesAtRenewal: le modifiche si applicano al rinnovo
+      pendingRenewal: in attesa di rinnovo
+      selectionLimit: limite di selezione raggiunto
+      notesExpanded: note sul modello espanse
+      notesAvailable: note sul modello disponibili
+  tiers:
+    free:
+      label: Ambiente di prova gratuito
+      price: "0\_€"
+      lines: |
+        - Un paese fittizio.
+        - Regole fiscali semplici.
+        - Ideale per imparare le basi.
+      description: |
+        #### Usa questo piano:
+        - Per familiarizzare con il simulatore.
+        - Come strumento didattico.
+        #### Limitazioni:
+        - Nessun modello fiscale di paesi reali.
+        - Nessuna mobilità internazionale.
+        #### Passa a un piano superiore per:
+        - Fare proiezioni usando i modelli fiscali di paesi reali.
+        - Vedere cosa succede se ti trasferisci in altri paesi.
+        - Ricevere aggiornamenti dei modelli fiscali finché il tuo accesso è attivo.
+    country_1:
+      label: Il tuo paese
+      lines: |
+        - Ottieni il modello fiscale di un paese.
+        - Hai un periodo di tolleranza di {countryAccessGracePeriodDays} giorni per:
+          - Provare diversi paesi.
+          - Annullare l’acquisto e ottenere un rimborso.
+      description: |
+        Scegli un paese per sbloccare il suo modello fiscale (puoi cambiare paese durante il periodo di tolleranza)
+    country_2:
+      label: Trasferimento
+      lines: |
+        - Sblocca fino a {maxCountries} paesi.
+        - Simula scenari di trasferimento.
+        - Periodo di tolleranza di {countryAccessGracePeriodDays} giorni.
+      description: |
+        Scegli fino a {maxCountries} paesi per sbloccare i loro modelli fiscali. Puoi cambiare la selezione durante il periodo di tolleranza.
+    country_all:
+      label: Il mondo
+      lines: |
+        - Sblocca tutti i {countryCount} paesi supportati.
+        - Ottieni l’accesso ai nuovi paesi man mano che vengono aggiunti.
+        - Trasferisciti in qualsiasi parte del mondo!
+        - Hai {countryAccessGracePeriodDays} giorni per richiedere un rimborso.
+      description: |
+        Scegli quali paesi visualizzare nei menu a discesa per la selezione del paese (puoi modificare la scelta in qualsiasi momento)
+LegacyScenarioMigrationModal:
+  title: Scenario aggiornato
+  body: |
+    Questo file di scenario è stato creato con una versione precedente del software e conteneva ipotesi di crescita e volatilità per pensioni, fondi e azioni irlandesi. Ho adattato questi valori alla configurazione attuale degli investimenti per mantenere i risultati il più possibile simili a quelli originali. Puoi controllare le posizioni generate e le relative commissioni nel pannello Allocazioni.<br>
+    Se salvi questo scenario, il file conterrà la nuova configurazione. Ti consiglio di farlo per evitare che questo messaggio compaia ogni volta che carichi lo scenario.
+  actions:
+    confirm: Ho capito
+CustomFeesDisableWarningModal:
+  title: Vuoi usare le commissioni predefinite?
+  body: Questo scenario prevede commissioni personalizzate. Se le disattivi, i risultati cambieranno.
+  actions:
+    cancel: Mantieni le commissioni personalizzate
+    confirm: Usa le commissioni predefinite
+PensionContributionTooltip:
+  noRelief: Il modello non applica agevolazioni fiscali ai contributi.
+  unlimitedRelief: Nessun limite ai contributi. I contributi sono deducibili fino a ${maxAmount} all’anno.
+  reliefFloor: La deduzione è calcolata su un reddito minimo di ${floor}.
+  tableHeaders:
+    maximum:
+      - Età
+      - Contrib.
+    entered:
+      - Età
+      - Max
+      - Tu
+    available:
+      - Età
+      - Max
+TourControls:
+  previous: Prec.
+  next: Avanti
+  close: Chiudi
+  done: Fine
+WizardSteps:
+  - popover:
+      content:
+        description: 'Pulsanti delle azioni principali:'
+        items:
+          - title: Esegui
+            description: calcola le proiezioni
+          - title: Avanzamento / risultato
+            description: ottieni osservazioni in parole semplici
+          - title: Salva
+            description: salva il tuo scenario in un file
+          - title: Carica
+            description: riapri uno scenario salvato
+          - title: Nuovo
+            description: crea un nuovo scenario
+          - title: Piani per paese
+            description: ottieni i modelli fiscali di paesi reali
+          - title: Aiuto
+            description: ottieni aiuto generale o assistenza per un campo
+  - popover:
+      content:
+        description: Qui verrà mostrato l’esito della simulazione.
+        items:
+          - title: Crescita lineare
+            description: se hai specificato tassi di crescita lineare ({icon:chart-line}), qui vedrai «Esito positivo» oppure l’età in cui hai esaurito il denaro
+          - title: Con volatilità
+            description: se hai specificato un livello di volatilità ({icon:chart-variable}), qui vedrai la probabilità di esito positivo del tuo scenario
+          - title: Osservazioni
+            description: Dopo ogni simulazione, in questo riquadro appare una piccola icona ⓘ. Fai clic sull’icona per leggere osservazioni sui tuoi risultati formulate in parole semplici
+  - popover:
+      content:
+        description: 'Pannelli dei parametri:'
+        items:
+          - title: Inserisci i dati
+            description: inserisci la tua situazione attuale, gli obiettivi, le allocazioni degli investimenti e le ipotesi economiche
+          - title: Aiuto
+            description: fai clic sulle icone informative ({icon:info}) per ottenere assistenza dettagliata su qualsiasi pannello o campo
+  - popover:
+      content:
+        text: Qui descrivi la tua situazione finanziaria attuale. È il punto di partenza della simulazione.
+  - popover:
+      description: <p>Modalità di simulazione individuale.</p><p>Usa questa modalità per la pianificazione finanziaria individuale. Inserirai solo i tuoi dati finanziari e il simulatore pianificherà il futuro finanziario di una sola persona.</p>
+  - popover:
+      description: <p>Modalità coppia.</p><p>Puoi inserire separatamente il capitale previdenziale accumulato, l’età di pensionamento e i dati pensionistici di ciascun componente della coppia.</p><p>Puoi assegnare gli eventi di reddito all’una o all’altra persona.</p>
+  - popover:
+      description: <p>Seleziona il tuo attuale paese di residenza.</p><p>Questa scelta determina il modello fiscale attivo per i calcoli. Puoi aggiungere un evento di trasferimento per spostarti in un altro paese (se disponibile). Da quel momento si applicherà il modello fiscale del nuovo paese.</p>
+  - popover:
+      description: <p>Inserisci la tua età attuale.</p>
+  - popover:
+      description: <p>Inserisci l’età attuale del tuo partner.</p>
+  - popover:
+      description: <p>Inserisci i tuoi risparmi attuali.</p><p>Includi tutto il denaro che tieni sui conti bancari o in una cassetta di sicurezza (o sotto il materasso) e che non produce interessi significativi. In modalità coppia, questo importo rappresenta i risparmi complessivi di entrambe le persone.</p>
+  - popover:
+      description: <p>L’importo totale nei tuoi fondi pensione privati.</p><p>Se non hai ancora versato contributi a un fondo pensione, inserisci '0' o lascia il campo vuoto. Se hai più fondi pensione, inserisci qui l’importo complessivo.</p>
+  - popover:
+      description: <p>L’importo totale nei fondi pensione privati del tuo partner.</p><p>Se il tuo partner non ha ancora versato contributi a un fondo pensione, inserisci '0' o lascia il campo vuoto.</p>
+  - popover:
+      description: <p>Il valore corrente dei tuoi investimenti in ${investmentType.label}, se ne hai.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>Descrivi qui la tua situazione personale, perché incide sul calcolo delle imposte durante tutta la simulazione. Includi la situazione attuale o i progetti futuri relativi al matrimonio o all’unione civile e ai figli, che possono influire sugli scaglioni d’imposta e sui crediti d’imposta.</p>
+  - popover:
+      description: <p>L’anno del matrimonio o dell’unione civile, anche se ancora in programma (lascia il campo vuoto se non è il tuo caso).</p><p>In caso di matrimonio o unione civile, le soglie dei tuoi scaglioni dell’imposta sul reddito possono cambiare.</p>
+  - popover:
+      description: <p>Inserisci l’anno di nascita effettivo o previsto del tuo figlio maggiore. Lascia il campo vuoto se non è il tuo caso.</p><p>Le norme fiscali del tuo paese di residenza determinano in che modo i figli a carico incidono sul calcolo.</p>
+  - popover:
+      description: <p>Inserisci l’anno di nascita effettivo o previsto del tuo figlio più piccolo. Lascia il campo vuoto se hai un solo figlio.</p><p>Le norme fiscali del tuo paese di residenza determinano se e per quanto tempo i figli sono considerati a carico.</p>
+  - popover:
+      description: <p>L’importo del credito d’imposta personale a cui hai diritto in base alla tua situazione personale (vedovanza, assistenza a terzi, ecc.).</p><p>Questo credito è distinto dai crediti d’imposta legati al lavoro e non include quelli per i figli a carico.</p><p>Usa [questa risorsa fiscale ufficiale](${taxRules.helpResources.personalTaxInputs.url}) per calcolare l’importo.</p>
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: <p>Qui descrivi i tuoi obiettivi.</p>
+  - popover:
+      description: <p>L’età in cui prevedi di andare in pensione.</p>
+  - popover:
+      description: <p>L’età in cui il tuo partner prevede di andare in pensione.</p>
+  - popover:
+      description: <p>Questa è la tua aspettativa di vita.</p><p>La simulazione terminerà a questa età e avrà esito positivo se la raggiungerai senza esaurire il denaro.</p>
+  - popover:
+      description: <p>L’importo che prevedi di tenere a disposizione come liquidità per coprire le spese impreviste.</p><p>Questo importo verrà adeguato all’inflazione.</p>
+  - popover:
+      description: <p>Qui decidi quanto destinare a ciascun tipo di investimento.</p>
+  - popover:
+      description: <p>La percentuale del tuo portafoglio che prevedi di destinare a ${investmentType.label}.</p><p>${investmentType.helpText}</p><p>La liquidità residua dopo aver finanziato il fondo di emergenza verrà investita secondo queste proporzioni. Se la somma delle percentuali è inferiore al 100%, conserverai la parte restante come liquidità.</p>
+  - popover:
+      description: <p>Seleziona lo strumento globale in cui investe <b>${investmentType.label}</b>.</p><p>Usa <b>Mix...</b> per ripartire l’investimento tra due strumenti (allocazione fissa o variabile nel tempo).</p>
+  - popover:
+      description: '<p>La commissione annuale che la tua banca o il tuo intermediario applica per la custodia dei tuoi investimenti. Valore predefinito: ${investmentType.defaultFeeText}.</p>'
+  - popover:
+      description: <p>Scegli l’attività globale in cui investire il capitale di questa pensione.</p><p>Usa <b>Mix...</b> per ripartire il capitale tra due strumenti nel tempo (allocazione fissa o variabile nel tempo).</p>
+  - popover:
+      description: <p>Scegli l’attività globale in cui investire il capitale di questa pensione per il tuo partner.</p><p>Usa <b>Mix...</b> per ripartire il capitale tra due strumenti nel tempo (allocazione fissa o variabile nel tempo).</p>
+  - popover:
+      description: '<p>La commissione annuale applicata dal tuo ente previdenziale per la gestione della tua pensione. Valore predefinito: ${investmentType.defaultFeeText}.</p>'
+  - popover:
+      description: '<p>La commissione annuale applicata dall’ente previdenziale del tuo partner per la gestione della sua pensione. Valore predefinito: ${investmentType.defaultFeeText}.</p>'
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: ${pensionGuidance}
+  - popover:
+      description: '<p>Limite al tuo contributo pensionistico. L’agevolazione fiscale si applica solo fino al massimale annuo definito nel modello fiscale attuale.<ul><li><b>Sì</b>: fermati al massimale di ${taxRules.pensionRules.contributionLimits.annualCap,currency} (adeguato all’inflazione).</li><li><b>No</b>: paga le imposte sugli importi che superano il massimale di ${taxRules.pensionRules.contributionLimits.annualCap,currency}.</li><li><b>Contributo equivalente</b>: versa solo la quota a cui il tuo datore di lavoro aggiunge un contributo di pari importo (ad es. 4% tu + 4% il datore di lavoro).</li></ul></p>'
+  - popover:
+      description: <p>Imposta l’ordine di prelievo dalle tue attività:</p><ul><li>Trascina le voci per riordinarle. Quella in cima viene usata per prima.</li><li>Le priorità sono importanti per coprire le spese quando il reddito non basta, ad esempio per i prelievi durante gli anni in pensione.</li></ul>
+  - popover:
+      description: <p>Qui puoi fare ipotesi sull’andamento medio futuro dell’economia.</p><p>Usa l’interruttore in alto a destra per passare dalla modalità a crescita fissa a quella a crescita variabile e viceversa.</p><p>Puoi inserire tassi di crescita prudenti per mettere alla prova il tuo scenario.</p>
+  - popover:
+      description: <p>Modalità a crescita fissa.</p><p>In questa modalità, la simulazione usa tassi di crescita fissi senza volatilità. Ottieni così un unico risultato prevedibile in base ai tassi di crescita che hai specificato. In questa modalità i campi della volatilità sono nascosti.</p>
+  - popover:
+      description: <p>Modalità a crescita variabile.</p><p>In questa modalità, il simulatore esegue centinaia di simulazioni con tassi di crescita che variano in base alla volatilità che specifichi. Ottieni così una probabilità di esito positivo anziché un unico risultato, tenendo conto dell’incertezza e delle oscillazioni dei mercati. Almeno uno dei valori di volatilità deve essere superiore allo 0%.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per <b>${investmentType.label}</b>, indipendente dall’inflazione.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>La deviazione standard prevista del tasso di crescita annuo di <b>${investmentType.label}</b>.</p><p>Questo campo viene usato solo nella modalità di simulazione a tassi variabili.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per <b>${investmentType.label}</b>, indipendente dall’inflazione.</p><p>${investmentType.helpText}</p>
+  - popover:
+      description: <p>La deviazione standard prevista del tasso di crescita annuo di <b>${investmentType.label}</b>.</p><p>Questo campo viene usato solo nella modalità di simulazione a tassi variabili.</p><p>${investmentType.helpText}</p>
+  - defaultTooltip: Il tasso di inflazione predefinito [per ${countryName}], basato su 20 anni di dati storici e sulle previsioni a breve termine.
+    popover:
+      description: '<p>Il tasso di inflazione medio annuo previsto.</p><p>Nelle economie stabili, le banche centrali puntano a un tasso di inflazione annuo compreso tra il 2% e il 3%. Tuttavia, gli scostamenti dovuti a eventi improvvisi (ad esempio pandemie, guerre, ecc.) tendono a essere al rialzo.</p><p>Suggerimento: attiva l’interruttore Valore a prezzi di oggi nel menu (☰) per visualizzare tutti i valori delle proiezioni a prezzi di oggi e comprendere più facilmente il potere d’acquisto reale nel corso degli anni.</p>'
+  - popover:
+      description: <p>Aggiungi, rimuovi e modifica gli eventi che compongono il tuo scenario.</p><ul><li>Un evento è qualsiasi elemento che ha una collocazione temporale e un impatto finanziario, come un reddito, una spesa o un crollo del mercato.</li><li>Seleziona un tipo di evento e premi Aiuto o il tasto «?» per i dettagli.</li><li>Puoi creare eventi con la procedura guidata e passare dalla vista tabella alla vista schede e viceversa.</li><li>Ordina ⇅ la tabella facendo clic sull’intestazione di una colonna.</li></ul>
+  - popover:
+      description: <p>Fai clic su questo pulsante per avviare la procedura guidata per gli eventi, che ti aiuterà a compilare i campi di un evento vuoto.</p>
+  - popover:
+      description: '<p>Scegli il tipo di evento rappresentato da questa riga: reddito, spesa, immobile, crollo del mercato, ecc. Gli altri campi si adatteranno automaticamente alla tua scelta.</p>'
+  - popover:
+      description: <p>L’opzione «Nessuna operazione» ti permette di disattivare un evento senza eliminarlo.</p><p>Se la selezioni, la simulazione ignorerà l’evento.</p>
+  - popover:
+      description: <p>Il tuo stipendio lordo.</p><p>Questo reddito può contribuire alla tua pensione privata in base alla percentuale di contributi pensionistici che hai impostato.</p>
+  - popover:
+      description: <p>Inserisci il tuo stipendio lordo.</p><p>Su questo stipendio non si applicano contributi alla pensione privata. Può comunque essere prevista l’iscrizione automatica a un piano pensionistico aziendale.</p>
+  - popover:
+      description: <p>Lo stipendio lordo del tuo partner.</p><p>Questo reddito può contribuire alla pensione privata del tuo partner in base alla sua percentuale di contributi pensionistici.</p>
+  - popover:
+      description: <p>Inserisci lo stipendio lordo del tuo partner.</p><p>Su questo stipendio non si applicano contributi alla pensione privata. Può comunque essere prevista l’iscrizione automatica a un piano pensionistico aziendale.</p>
+  - popover:
+      description: <p>Il valore lordo annuo delle Restricted Stock Units al momento della maturazione. Alcuni datori di lavoro le includono nel pacchetto retributivo.</p>
+  - popover:
+      description: <p>Il reddito lordo da locazione di un immobile collegato.</p>
+  - popover:
+      description: <p>Un piano pensionistico professionale che eroga un reddito fisso durante gli anni in pensione.</p>
+  - popover:
+      description: <p>Questo evento ti permette di aggiungere un reddito netto derivante, ad esempio, da una donazione o da un’eredità.</p><p>Si presume che le eventuali imposte siano già state pagate. Puoi quindi usare questo evento generico per aggiungere liquidità alle tue entrate.</p>
+  - popover:
+      description: <p>Una voce di spesa. Puoi aggiungere un evento di spesa per il costo della vita annuo complessivo e altri eventi per spese temporanee o una tantum, come le tasse universitarie, l’acquisto di un’auto, ecc.</p>
+  - popover:
+      description: <p>Un crollo o una bolla del mercato azionario. Puoi usare questo evento per mettere alla prova il tuo piano.</p>
+  - popover:
+      description: <p>La proprietà di un immobile.</p><p>Se finanzi l’acquisto, aggiungi anche un evento Mutuo e collegalo all’immobile usando il selettore nella colonna del nome delle righe relative al mutuo. In alternativa, usa la procedura guidata per gli eventi, che crea entrambi gli eventi insieme.</p>
+  - popover:
+      description: <p>Un mutuo su un immobile.</p><p>Usa il selettore nella colonna del nome per scegliere l’immobile a cui si riferisce il mutuo. In alternativa, usa la procedura guidata per gli eventi, che crea insieme gli eventi di acquisto dell’immobile e di accensione del mutuo. </p>
+  - popover:
+      description: <p>Un rimborso anticipato parziale del capitale, oltre alle normali rate del mutuo.</p>
+  - popover:
+      description: <p>Un evento di estinzione totale del mutuo in un’unica soluzione. Salda il debito residuo del mutuo.</p>
+  - popover:
+      description: <p>Un mutuo inverso che eroga liquidità mentre si accumula un debito garantito dal valore dell’immobile.</p>
+  - popover:
+      description: <p>Un evento di trasferimento. Cambia il tuo paese di residenza a un’età specifica e verifica se negli eventi interessati ci sono problemi relativi alla valuta, al collegamento con il paese o alla suddivisione degli intervalli di età.</p>
+  - popover:
+      description: <p>Il nome dell’evento.</p><p>Nei normali campi di testo puoi inserire un’etichetta a tua scelta come riferimento personale.</p>
+  - popover:
+      description: <p>Gli eventi Nessuna operazione ignorano tutti i campi.</p>
+  - popover:
+      description: <p>Il nome del reddito da locazione.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Il nome del tuo stipendio.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Dai un nome a questo lavoro.</p><p>Usalo per identificare lo stipendio senza contributi alla pensione privata.</p>
+  - popover:
+      description: <p>Il nome dello stipendio del tuo partner.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Dai un nome al lavoro del tuo partner.</p><p>Usalo per identificare lo stipendio senza contributi alla pensione privata.</p>
+  - popover:
+      description: <p>Il nome del reddito da RSU.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Il nome del reddito da pensione a prestazione definita.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Il nome del reddito esente da imposte.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Il nome della spesa.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Il nome dell’evento relativo al mercato azionario.</p><p>Puoi inserire il nome che preferisci. Serve solo come riferimento personale.</p>
+  - popover:
+      description: <p>Il nome dell’immobile.</p><p>Puoi inserire il nome che preferisci. Gli eventi relativi al mutuo si collegheranno a questo immobile tramite il rispettivo selettore nella colonna del nome.</p>
+  - popover:
+      description: <p>Questa cella ti permette di selezionare l’immobile collegato.</p><p>Scegli dall’elenco a discesa l’immobile a cui si riferisce questo mutuo.</p>
+  - popover:
+      description: <p>Questa cella ti permette di selezionare il mutuo o l’immobile collegato.</p><p>Scegli a quale mutuo applicare questo rimborso anticipato parziale.</p>
+  - popover:
+      description: <p>Questa cella ti permette di selezionare il mutuo o l’immobile collegato.</p><p>Scegli quale mutuo estinguere con questo pagamento.</p>
+  - popover:
+      description: <p>Questa cella ti permette di selezionare l’immobile collegato.</p><p>Scegli l’immobile a cui è collegato questo mutuo inverso.</p>
+  - popover:
+      description: <p>Questa cella ti permette di selezionare il paese di destinazione.</p><p>Scegli il paese in cui ti trasferisci. Il simulatore applicherà il modello fiscale ed economico di quel paese a partire dall’età del trasferimento.</p>
+  - popover:
+      description: <p>Questa cella ti permette di selezionare il paese di destinazione.</p><p>Scegli il paese in cui ti trasferisci. Il simulatore applicherà le regole fiscali ed economiche di quel paese a partire dall’età del trasferimento.</p>
+  - popover:
+      description: '<p>L’importo annuo dell’evento, espresso a prezzi di oggi.</p><p>Per gli eventi «Patrimonio immobiliare», inserisci l’importo versato al momento dell’acquisto: il prezzo intero se acquisti senza finanziamento o l’anticipo se ricorri a un finanziamento. Per gli eventi «Mutuo», inserisci l’importo che rimborserai ogni anno.</p>'
+  - popover:
+      description: <p>Il costo una tantum del trasferimento.</p><p>Inserisci 0 se non prevedi spese di trasferimento.</p>
+  - popover:
+      description: <p>Gli eventi «Nessuna operazione» ignorano tutti i campi.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi del reddito annuo lordo da locazione dell’immobile.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi del tuo stipendio annuo lordo.</p>
+  - popover:
+      description: <p>Il tuo stipendio annuo lordo a prezzi di oggi. Questo stipendio esclude i contributi alla pensione privata e può soddisfare i requisiti per l’iscrizione automatica.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi dello stipendio annuo lordo del tuo partner.</p>
+  - popover:
+      description: <p>Lo stipendio annuo lordo del tuo partner a prezzi di oggi. Questo stipendio esclude i contributi alla pensione privata e può soddisfare i requisiti per l’iscrizione automatica.</p>
+  - popover:
+      description: <p>Il valore lordo a prezzi di oggi delle unità azionarie vincolate che maturano ogni anno.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi del reddito annuo lordo derivante dal piano pensionistico a prestazione definita.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi del reddito annuo esente da imposte.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi della spesa annua.</p>
+  - popover:
+      description: <p>Gli eventi «Mercato azionario» non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi dell’anticipo per l’acquisto dell’immobile.</p><p>Se acquisti l’immobile senza mutuo, inserisci qui l’intero prezzo di acquisto.</p>
+  - popover:
+      description: <p>Il valore a prezzi di oggi dell’importo annuo che rimborserai per il mutuo.</p><p>Puoi ottenere questo importo usando un calcolatore di mutui online e moltiplicando la rata mensile per 12. In alternativa, puoi usare la procedura guidata per gli eventi, che calcolerà questo valore per te.</p>
+  - popover:
+      description: <p>L’importo annuo aggiuntivo versato oltre alle rate del mutuo.</p>
+  - popover:
+      description: <p>L’importo da versare in un’unica soluzione per l’estinzione totale del mutuo (si aggiorna automaticamente quando cambiano le condizioni del mutuo collegato). Puoi usare la procedura guidata per gli eventi per calcolare questo valore.</p>
+  - popover:
+      description: <p>L’importo annuo in denaro che ricevi dal mutuo inverso. Puoi usare la procedura guidata per gli eventi per calcolare questo valore.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizia l’evento.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui ti trasferisci nel nuovo paese.</p>
+  - popover:
+      description: <p>Gli eventi «Nessuna operazione» ignorano tutti i campi.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizi a percepire il reddito.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui si inizia a percepire lo stipendio.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui si inizia a percepire lo stipendio.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui si inizia a percepire lo stipendio.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui si inizia a percepire lo stipendio.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizi a percepire il reddito da RSU.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizi a percepire il reddito da pensione a prestazione definita.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizi a percepire il reddito esente da imposte.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizi a sostenere la spesa.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizia l’evento «Mercato azionario».</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui acquisti l’immobile.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui inizia il mutuo. Deve coincidere con il valore del campo «Dall’{{age_or_year}}» dell’evento «Patrimonio immobiliare» corrispondente.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui iniziano i rimborsi anticipati parziali.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui estingui il mutuo con un pagamento in un’unica soluzione.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} in cui iniziano le erogazioni del mutuo inverso.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui prosegue l’evento (limite incluso).</p>
+  - popover:
+      description: <p>Gli eventi «Trasferimento» non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi «Nessuna operazione» ignorano tutti i campi.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui percepisci il reddito da locazione (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui si percepisce lo stipendio (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui si percepisce lo stipendio (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui si percepisce lo stipendio (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui si percepisce lo stipendio (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui percepisci il reddito da RSU (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui percepisci il reddito da pensione a prestazione definita (limite incluso). Puoi lasciare il campo vuoto se non prevedi di trasferire la pensione a un altro regime previdenziale.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui percepisci il reddito esente da imposte (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui sostieni la spesa (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui prosegue l’evento «Mercato azionario» (limite incluso).</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui mantieni la proprietà dell’immobile (limite incluso).</p><p>Il valore totale dell’immobile sarà calcolato tenendo conto dei rimborsi del mutuo e della rivalutazione prevista. L’immobile sarà venduto dopo l’{{age_or_year}} che inserisci qui. Il ricavato sarà investito secondo l’allocazione che hai scelto o utilizzato per acquistare un altro immobile l’anno successivo.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui rimborsi il mutuo (limite incluso). Il rimborso deve concludersi entro la vendita dell’immobile corrispondente.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui effettui i rimborsi anticipati parziali (limite incluso).</p>
+  - popover:
+      description: <p>Gli eventi «Estinzione totale del mutuo» non utilizzano questo campo.</p>
+  - popover:
+      description: <p>L’{{age_or_year}} fino a cui proseguono le erogazioni del mutuo inverso (limite incluso).</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per l’evento.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p><p>Per gli eventi «Mercato azionario», inserisci il tasso di variazione del mercato azionario nell’intero periodo specificato. Questo valore sostituirà tutti i tassi di crescita che hai inserito nel pannello «Economia» per quel periodo.</p>
+  - popover:
+      description: <p>Gli eventi «Trasferimento» non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi «Nessuna operazione» ignorano tutti i campi.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per il reddito da locazione.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per lo stipendio.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per lo stipendio.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per lo stipendio.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per lo stipendio.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per il reddito da RSU.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per il reddito da pensione a prestazione definita.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per il reddito esente da imposte.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>Il tasso di crescita medio annuo previsto per la spesa.</p><p>Se lasci il campo vuoto, verrà utilizzato il tasso di inflazione.</p>
+  - popover:
+      description: <p>La percentuale complessiva di calo o rialzo del mercato nel periodo specificato.</p><p>Ad esempio, per simulare a 30 anni un crollo dell’indice S&P500 come quello della bolla delle dot-com, inserisci 30 come età iniziale, 35 come età finale e -40% come tasso (il mercato ha perso circa il 40% in due anni). Per quei due anni, la crescita del mercato specificata nei parametri economici verrà sostituita da un calo annuo di circa il 29%. Per simulare una fase di rialzo, usa una percentuale di crescita positiva.</p><p>Tieni presente che valori elevati di volatilità implicano già bolle e crolli, ma è interessante vedere cosa succede se il crollo si verifica nel momento peggiore, ad esempio [proprio quando vai in pensione](https://en.wikipedia.org/wiki/Retirement_spend-down){sequence risk,retirement,withdrawal,market,returns}.</p>
+  - popover:
+      description: <p>Il tasso annuo di rivalutazione previsto per l’immobile.</p><p>Per gli immobili acquistati in passato, puoi calcolare la rivalutazione usando il prezzo di acquisto originale e il valore di mercato corrente.</p>
+  - popover:
+      description: <p>Il tasso di interesse del mutuo.</p><p>Puoi ottenere questo valore da un calcolatore di mutui online.</p>
+  - popover:
+      description: <p>Gli eventi «Rimborso anticipato parziale del mutuo» non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi «Estinzione totale del mutuo» non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Il tasso di interesse applicato al debito residuo del mutuo inverso.</p>
+  - popover:
+      description: <p>Per gli eventi Stipendio, inserisci la percentuale dei tuoi contributi previdenziali che il datore di lavoro verserà a sua volta.</p><p>Molti datori di lavoro versano un importo pari ai tuoi contributi fino a una certa percentuale del tuo stipendio.</p>
+  - popover:
+      description: <p>Gli eventi Nessuna operazione ignorano tutti i campi.</p>
+  - popover:
+      description: <p>Gli eventi Reddito da locazione non utilizzano questo campo.</p>
+  - popover:
+      description: <p>La percentuale dello stipendio fino alla quale il datore di lavoro versa un importo pari ai tuoi contributi alla pensione privata.</p><p>Molti datori di lavoro versano un importo pari ai tuoi contributi fino a una certa percentuale del tuo stipendio. Se versi meno, il datore di lavoro verserà solo quanto versi tu. Se il datore di lavoro non offre questa possibilità, lascia il campo vuoto o inserisci 0.</p>
+  - popover:
+      description: <p>Su questo stipendio non si applica il contributo del datore di lavoro commisurato al tuo contributo alla pensione privata.</p>
+  - popover:
+      description: <p>La percentuale dello stipendio fino alla quale il datore di lavoro del tuo partner versa un importo pari ai contributi del tuo partner alla pensione privata.</p><p>Molti datori di lavoro versano un importo pari ai contributi del tuo partner fino a una certa percentuale del suo stipendio. Se il tuo partner versa meno, il datore di lavoro verserà solo quanto versato dal tuo partner. Se il suo datore di lavoro non offre questa possibilità, lascia il campo vuoto o inserisci 0.</p>
+  - popover:
+      description: <p>Su questo stipendio non si applica il contributo del datore di lavoro commisurato al contributo del dipendente alla pensione privata.</p>
+  - popover:
+      description: <p>Gli eventi Reddito da RSU non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi Reddito da pensione a prestazione definita non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi Reddito esente da imposte non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi Spesa non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi Mercato azionario non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi Patrimonio immobiliare non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi Mutuo non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi di rimborso anticipato parziale del mutuo non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi di estinzione totale del mutuo non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Gli eventi Mutuo inverso non utilizzano questo campo.</p>
+  - popover:
+      description: <p>Fai clic sull’icona ⇅ di una colonna qualsiasi per mantenere la tabella ordinata in base a quella colonna. Fai clic una volta per l’ordine crescente ▲, due volte per l’ordine decrescente ▼ e una terza volta per disattivare l’ordinamento.</p>
+  - popover:
+      description: <p>Seleziona questa opzione per visualizzare gli eventi in una tabella.</p><p>Questa vista è ideale se usi uno schermo grande e hai già familiarità con questi eventi. È simile a un foglio di calcolo, dove puoi vedere tutti i dati a colpo d’occhio e modificarli direttamente.</p>
+  - popover:
+      description: <p>Seleziona questa opzione per visualizzare gli eventi in pannelli espandibili.</p><p>Questa vista è particolarmente adatta se usi uno schermo piccolo o stai imparando a usare gli eventi. Quando espandi il pannello, le informazioni sull’evento si presentano come un modulo, con etichette chiare che ti aiutano a capire a cosa servono i vari campi.</p>
+  - popover:
+      description: <p>Seleziona questa opzione per visualizzare l’inizio e la fine degli eventi in base all’età.</p><p>In modalità individuale, tutti gli eventi faranno riferimento alla tua età. In modalità coppia, alcuni eventi faranno riferimento all’età dell’altra persona (ad esempio il suo stipendio). Puoi controllare a quale anno corrisponde un’età passando alla modalità Anno oppure posizionando il puntatore su un campo dell’età. Apparirà un suggerimento con l’anno corrispondente.</p>
+  - popover:
+      description: <p>Seleziona questa opzione per visualizzare l’inizio e la fine degli eventi in base all’anno.</p><p>In questa modalità, per vedere l’età corrispondente a un determinato anno, posiziona il puntatore su un campo dell’anno. Apparirà un suggerimento con l’età corrispondente, che può essere la tua o quella dell’altra persona a seconda del tipo di evento e della modalità selezionata, individuale o coppia.</p>
+  - popover:
+      description: '<p>Le tue proiezioni finanziarie nel tempo.</p><ul><li><strong>Flusso di cassa</strong>: reddito e spese per categoria, con una linea per il flusso di cassa netto e un’altra per le spese totali.</li><li><strong>Attività</strong>: crescita del patrimonio e distribuzione tra i diversi tipi di attività.</li></ul>'
+  - popover:
+      description: <p>Il <strong>flusso di cassa</strong> è il denaro che entra ed esce dal tuo nucleo familiare ogni anno. Se le entrate superano le uscite, puoi risparmiare o investire la differenza. Se le entrate sono inferiori alle uscite, devi coprire il disavanzo con le tue attività.</p><p>Questo grafico mostra la composizione del tuo reddito e confronta le entrate totali con le uscite totali nel tempo.</p><p>Negli scenari con più valute, la visualizzazione unificata converte gli importi usando il modello FX del simulatore. Posiziona il puntatore sui punti del grafico per vedere i valori nella valuta originale.</p>
+  - popover:
+      description: <p>Le <strong>attività</strong> sono ciò che possiedi e che ha un valore economico, come liquidità, investimenti, pensioni e immobili. A differenza del flusso di cassa, che misura i movimenti di denaro nel corso di un anno, le attività mostrano quanto hai accumulato in ogni momento.</p><p>Questo grafico mostra come si prevede che cambino nel tempo il valore e la composizione delle tue attività.</p><p>Negli scenari con più valute, la visualizzazione unificata converte gli importi usando il modello FX del simulatore. Posiziona il puntatore sui punti del grafico per vedere i valori nella valuta originale.</p>
+  - popover:
+      description: <p>I valori calcolati dal simulatore anno per anno, dalla tua età attuale all’età finale.</p><p>Sugli schermi più piccoli la tabella è nascosta, ma puoi toccare «Mostra comunque» per visualizzarla.</p><p>Per visualizzare un suggerimento con informazioni più dettagliate, puoi posizionare il puntatore su qualsiasi cella contrassegnata da una piccola «i», fare clic sulla cella o toccarla.</p><p>Negli scenari con più valute, la visualizzazione unificata converte gli importi usando il modello FX del simulatore.</p>
+  - popover:
+      description: <p>Cambia la combinazione di colori usata per evidenziare le righe della tabella dei dati.</p><p>Le diverse combinazioni di colori ti aiutano a visualizzare vari aspetti del tuo piano finanziario, come l’andamento del flusso di cassa e le possibili criticità. I colori vengono applicati alle righe della tabella in base ai dati finanziari dell’anno corrispondente. Per maggiori informazioni su ciascuna combinazione di colori, fai clic sull’icona e posiziona il puntatore sul nome di ogni combinazione.</p>
+  - popover:
+      description: <p>Esporta la tabella dei dati della simulazione come file CSV.</p><p>In questo modo puoi salvare i dati finanziari dettagliati anno per anno per analizzarli in applicazioni per fogli di calcolo come Excel o Fogli Google.</p>
+  - popover:
+      title: Visita guidata completata!
+      description: |
+        <p><b>Congratulazioni!</b> Hai completato la visita guidata di Finance Simulation Lab.</p> <p>Ricorda che, se hai dubbi mentre compili un campo, puoi sempre ottenere assistenza facendo clic su Aiuto o premendo il tasto «?».</p> <p><b>Buona pianificazione!</b> 🎯</p>
+      demoEpilogue: |
+        <p>Hai esplorato un piano di esempio. Seleziona Nuovo quando vuoi iniziare a creare il tuo piano.</p>
+      prevBtnText: Indietro
+      nextBtnText: Fine
+CoreCopy:
+  common:
+    unknown: Sconosciuto
+    unknownCountry: Paese sconosciuto
+  status:
+    running: In esecuzione
+    runningProgress: In esecuzione...
+    success: Esito positivo!
+    monteCarloSuccess: 'Esito positivo: {percent}%'
+    madeItTo: Hai raggiunto l’età di {age} anni
+    failedAtAge: Esito negativo a {age} anni
+    checkErrors: Controlla gli errori
+    initializing: Inizializzazione
+    preparingToSave: Preparazione al salvataggio
+  errors:
+    configurationLoad: Impossibile caricare il file di configurazione
+    globalTaxModelLoad: Impossibile caricare il file di configurazione del modello fiscale globale
+    missingRulesetCurrency: 'Valuta mancante nelle regole fiscali del paese: {country}'
+    currencyCountryMismatch: 'Incongruenza tra valuta e paese: {currency} non corrisponde a {country} ({expectedCurrency})'
+    currencyConversion: Conversione valutaria non riuscita - controlla i dati economici per la conversione da {sourceCurrency} a {targetCurrency}
+    noCachedRulesetCountry: 'Nessun paese con regole fiscali in cache trovato per la valuta {currency} (paese preferito: {preferredCountry})'
+    startCountryRequired: StartCountry è obbligatorio
+    unknownRelocationCountry: 'Paese di trasferimento sconosciuto: {countries}'
+    missingCountryInputs: Dati mancanti per paese ({details})
+    missingCountryAllocations: 'allocazioni: {countries}'
+    missingCountryPensionContributions: 'contributi pensionistici: {countries}'
+    economicRegimeConfiguration: Impossibile caricare la configurazione del regime economico.
+    definedBenefitTaxModelUnsupported: 'Errore nel modello fiscale: la gestione delle pensioni a prestazione definita non è supportata per {country}.'
+    definedBenefitTaxTreatmentUnknown: 'Errore nel modello fiscale: trattamento DBI sconosciuto ''{treatment}''.'
+  notifications:
+    taxModelUpdatedTitle: 'Modello fiscale aggiornato per {country}:'
+  modes:
+    age: età
+    year: anno
+  fields:
+    pensionContributionPercentage: Contributi pensionistici (%)
+    partnerPensionContributionPercentage: Contributi pensionistici del partner (%)
+    wrapperFee: Commissione sul prodotto finanziario
+  investmentBaseTypes:
+    globalEquity:
+      label: Mercati azionari
+      shortLabel: Mercati az.
+      mixLabel: Az
+      helpText: Rappresenta investimenti azionari ampiamente diversificati, come i fondi indicizzati globali o gli ETF. Come riferimento, negli ultimi 30 anni il tasso di crescita medio dell’S&P500 è stato di circa il 10%.
+    globalBonds:
+      label: Mercati obbligazionari
+      shortLabel: Mercati obblig.
+      mixLabel: Ob
+      helpText: Rappresenta investimenti obbligazionari diversificati (titoli di Stato o obbligazioni societarie). Le obbligazioni offrono generalmente rendimenti inferiori a quelli delle azioni, ma con una volatilità minore.
+  eventTypes:
+    noOperation: 'Nessuna operazione: fai in modo che la simulazione ignori un evento senza dover rimuovere la riga'
+    salarySingle: Stipendio
+    salaryP1: Il tuo stipendio
+    salaryNoPensionSingle: Stipendio (senza pensione privata)
+    salaryNoPensionP1: Il tuo stipendio (senza pensione privata)
+    salaryP2: Stipendio pensionabile del partner
+    salaryNoPensionP2: Stipendio del partner (senza pensione privata)
+    rsuIncome: Reddito da RSU
+    rentalIncome: Reddito da locazione
+    definedBenefitIncome: Pensione a prestazione definita
+    taxFreeIncome: Reddito esente da imposte
+    expense: Spesa
+    realEstate: Patrimonio immobiliare
+    mortgage: Mutuo
+    mortgageOverpay: Rimborso anticipato parziale del mutuo
+    mortgagePayoff: Estinzione totale del mutuo
+    reverseMortgage: Mutuo inverso
+    stockMarket: Mercato azionario
+    relocation: Trasferimento
+  validation:
+    requiredField: Campo obbligatorio
+    customPercent: Inserisci una percentuale compresa tra 0% e {max}% per {field}.
+    occupationalPensionMinimumAge: Solo i regimi pensionistici professionali consentono di andare in pensione prima di compiere {age} anni.
+    privatePensionMinimumAge: Di norma, le pensioni private non consentono di andare in pensione prima di compiere {age} anni.
+    p1RetirementAgeRequired: L’età di pensionamento della persona 1 è obbligatoria se hai indicato l’età attuale della persona 1.
+    p1CurrentAgeRequired: L’età attuale della persona 1 è obbligatoria se hai indicato l’età di pensionamento della persona 1.
+    p2CurrentAgeRequired: L’età attuale della persona 2 è obbligatoria se hai inserito dati relativi alla persona 2.
+    p2RetirementAgeRequired: L’età di pensionamento della persona 2 è obbligatoria se hai inserito dati relativi alla persona 2.
+    preLaunchHolding: '{label} sarà disponibile dal {year}. Inserisci zero come saldo iniziale. Puoi comunque allocare i risparmi futuri.'
+    allocationsMaximum: La somma delle allocazioni per {labels} non può superare il 100%
+    volatilityRequired: In modalità di crescita variabile, almeno un tasso di volatilità deve essere superiore allo 0%
+    volatilityRequiredForAssets: 'In modalità di crescita variabile, la volatilità deve essere > 0% per almeno una delle seguenti voci: pensione, {labels}'
+    eventMissingColon: 'Formato dell’evento non valido: mancano i due punti.'
+    invalidEventType: 'Tipo di evento non valido. I tipi validi sono: {validTypes}'
+    relocationDestinationRequired: Il paese di destinazione del trasferimento è obbligatorio.
+    propertyNameDuplicate: Il nome «{property}» è già in uso. Ogni immobile deve avere un nome univoco.
+    propertyPurchaseMissing: Nessun evento di acquisto di un immobile trovato per «{property}».
+    propertyPurchaseMultiple: Esistono più eventi di acquisto di un immobile con il nome «{property}». Mantienine uno solo.
+    mortgageStartAge: Il mutuo deve iniziare alla stessa età in cui acquisti l’immobile.
+    mortgageEndAge: L’età finale del mutuo non può essere superiore all’età di vendita dell’immobile.
+    mortgageDuplicate: È consentito un solo evento di mutuo per «{property}».
+    mortgageOverpayRequiresMortgage: Per un rimborso anticipato parziale del mutuo deve esserci esattamente un evento di mutuo per «{property}».
+    mortgageOverpayStart: Il rimborso anticipato parziale del mutuo non può iniziare prima dell’inizio del mutuo.
+    mortgageOverpayEnd: Il rimborso anticipato parziale del mutuo non può proseguire oltre la fine del mutuo.
+    mortgagePayoffRequiresMortgage: Per l’estinzione totale del mutuo deve esserci esattamente un evento di mutuo per «{property}».
+    mortgagePayoffOneOff: L’estinzione totale del mutuo deve essere un evento una tantum (l’età iniziale e l’età finale devono coincidere).
+    mortgagePayoffAge: L’età di estinzione totale del mutuo deve coincidere con l’età finale del mutuo.
+    mortgagePayoffDuplicate: È consentito un solo evento di estinzione totale del mutuo per «{property}».
+    reverseMortgageRequiresProperty: Per un mutuo inverso deve esserci esattamente un evento di acquisto di un immobile per «{property}».
+    reverseMortgageStart: Il mutuo inverso non può iniziare prima dell’acquisto dell’immobile.
+    reverseMortgageEnd: Il mutuo inverso non può proseguire oltre la vendita dell’immobile.
+    reverseMortgageOverlap: Il mutuo inverso inizia prima dell’estinzione totale del mutuo ordinario.
+    reverseMortgageDuplicate: È consentito un solo evento di mutuo inverso per «{property}».
+    rentalPropertyMissing: Nessun evento immobiliare trovato per il reddito da locazione «{property}».
+    rentalPropertyMultiple: Sono stati trovati più eventi immobiliari con il nome «{property}».
+    rentalIncomeStart: Il reddito da locazione non può iniziare prima dell’acquisto dell’immobile.
+    rentalIncomeEnd: Il reddito da locazione non può proseguire oltre la vendita dell’immobile.
+    rentalIncomeDuplicate: Ogni immobile può avere un solo evento di reddito da locazione. L’immobile «{property}» ne ha già uno.
+    eventEndBeforeStart: Il valore finale di {mode} non può essere inferiore al valore iniziale di {mode}
+    nonNegativeNumber: Inserisci un numero valido non negativo
+    eventTimeFarFuture: Il valore di {mode} sembra riferirsi a un futuro molto lontano (tra {years} anni)
+    eventTimeFarPast: Il valore di {mode} sembra riferirsi a un passato molto lontano ({years} anni fa)
+    targetAfterCurrentAge: L’età obiettivo deve essere superiore all’età attuale
+    p1PensionContributionOverMaximum: Puoi versare contributi superiori al 100%, ma non beneficerai di agevolazioni fiscali sulla parte eccedente
+    p2PensionContributionOverMaximum: La persona 2 può versare contributi superiori al 100%, ma non beneficerà di agevolazioni fiscali sulla parte eccedente
+    number: Inserisci un numero valido
+    percentageMinimum: '{field} non può essere inferiore a {value}{unit}'
+    percentageMaximum: '{field} non può essere superiore a {value}{unit}'
+    eventRequired: È obbligatorio inserire almeno un evento (ad esempio, uno stipendio o delle spese)
+    definedBenefitLinkedCountryUnsupported: L’evento Reddito da pensione a prestazione definita «{event}» è collegato a {linkedCountry}, che non supporta il DBI.
+    definedBenefitMissingOrigin: L’evento Reddito da pensione a prestazione definita «{event}» non è supportato in {residenceCountry} e non è collegato al paese di provenienza dell’ultimo trasferimento.
+    definedBenefitStaleOrigin: L’evento Reddito da pensione a prestazione definita «{event}» è collegato a {linkedCountry}, ma solo il collegamento al paese di provenienza dell’ultimo trasferimento ({originCountry}) consente di mantenere il DBI in {residenceCountry}.
+    definedBenefitResidenceUnsupported: L’evento Reddito da pensione a prestazione definita «{event}» non è supportato in {residenceCountry}, che non supporta il DBI.
+  table:
+    pensionContributionShort: Contr. prev.
+    pensionContributionTooltip: Importo dei contributi versati per le pensioni private (escluso il contributo integrativo del datore di lavoro)
+    foreignTaxLabel: '{label} ({country})'
+    foreignTaxTooltip: '{tooltip} (versamento a {country})'
+    taxPaidToCountry: Imposta versata a {country}
+  attribution:
+    people:
+      you: Tu
+      partner: Il tuo partner
+    descriptors:
+      labelWithDescriptor: '{label} – {descriptor}'
+      salary: stipendio
+      rsuIncome: reddito da RSU
+      rentalIncome: reddito da locazione
+      privatePensionIncome: reddito da pensione privata
+      statePensionIncome: reddito da pensione pubblica
+      cashWithdrawal: prelievo di liquidità
+      definedBenefitIncome: reddito da pensione a prestazione definita
+      pensionContribution: contributo pensionistico
+      sharedHouseholdIncome: reddito condiviso del nucleo familiare
+      sourceForPerson: '{source} (P{person})'
+    income:
+      salary: Stipendio
+      rental: Locazione
+      sharedHousehold: Reddito condiviso del nucleo familiare
+      cashWithdrawal: Prelievo di liquidità
+    pension:
+      private: Pensione privata
+      privateForPerson: Pensione privata P{person}
+      state: Pensione pubblica
+      yourPrivate: La tua pensione privata
+      partnerPrivate: La pensione privata del partner
+      yourState: La tua pensione pubblica
+      partnerState: La pensione pubblica del partner
+      yourRelief: Agevolazione sui tuoi contributi pensionistici
+      partnerRelief: Agevolazione sui contributi pensionistici del partner
+      lumpSum: Pensione P{person} – pagamento in un’unica soluzione
+      lumpSumExcess: Pensione P{person} – eccedenza del pagamento in un’unica soluzione
+      drawdown: Decumulo del capitale previdenziale P{person}
+      withdrawal: Prelievo dal capitale previdenziale P{person}
+    investment:
+      income: '{label} – reddito'
+      disposalGain: '{label} – plusvalenza da cessione'
+      sale: '{label} – vendita'
+      simulation: '{label} – simulazione'
+      deemedIncome: '{label} – reddito presunto'
+      accrual: '{label} – proventi maturati'
+      interest: '{label} – interessi'
+      dividend: '{label} – dividendo'
+      deemedDisposal: Cessione presunta
+    realEstate:
+      sale: Vendita ({property})
+      mortgageSettlement: Saldo del mutuo ({property})
+      reverseMortgageSettlement: Saldo del mutuo inverso ({property})
+      reverseMortgageWriteOff: Stralcio del debito del mutuo inverso ({property})
+      propertySale: Vendita di un immobile ({property})
+      propertySaleTax: Imposta sulla vendita di un immobile ({property})
+      cashPurchase: Acquisto con fondi propri ({property})
+      downpayment: Anticipo ({property})
+      purchase: Acquisto ({property})
+      relocation: Trasferimento ({event})
+      mortgage: Mutuo ({property})
+      mortgagePayoff: Estinzione totale del mutuo ({property})
+      mortgageOverpay: Rimborso anticipato parziale del mutuo ({property})
+      reverseMortgage: Mutuo inverso ({property})
+    tax:
+      generic: Imposta
+      incomeTax: Imposta sul reddito
+      incomeTaxForSource: Imposta sul reddito ({source})
+      program: Imposta {program}
+      programForSource: Imposta {program} ({source})
+      label: Imposta {label}
+      describedLabel: Imposta {label} ({descriptor})
+      interestWithholding: Ritenuta alla fonte sugli interessi
+      dividendWithholding: Ritenuta alla fonte sui dividendi
+      capitalGainsWithholding: Ritenuta alla fonte sulle plusvalenze
+      externalTax: Imposta esterna
+      withholding: Ritenuta alla fonte
+      annualWrapperTax: Imposta annuale sul veicolo d’investimento
+      foreignTaxCredit: Credito per le imposte pagate all’estero
+      taxCredit: Credito d’imposta
+      returnClawback: Recupero d’imposta al rientro
+      capitalGainsTax: Imposta sulle plusvalenze
+      cgtRelief: Agevolazione CGT
+      emigrationExitTax: Exit Tax in caso di emigrazione
+    capital:
+      bought: Acquistato
+      sold: Venduto
+      principal: Capitale
+      profitLoss: P/L
+      gains: Plusvalenze {label}
+      cash: Liquidità
+      pensions: Pensioni
+      realEstate: Patrimonio immobiliare
+      realEstateCountry: Patrimonio immobiliare {country}
+      investment: Investimento {investment}
+    netIncome:
+      grossIncome: Reddito lordo
+      cashWithdrawals: Prelievi di liquidità
+      deductions: Trattenute
+EventWizards:
+  - eventType: SI
+    name: Reddito
+    steps:
+      - stepId: incomeType
+        title: Tipo di reddito
+        content:
+          text: Di che tipo di reddito si tratta?
+          choices:
+            - value: salary
+              title: Stipendio
+              description: Reddito regolare da lavoro dipendente
+            - value: rsu
+              title: RSU
+              description: Unità azionarie vincolate
+            - value: rental
+              title: Locazione
+              description: Reddito da locazione di un immobile
+            - value: defined_benefit
+              title: Prestazione definita
+              description: Pensione o piano a prestazione definita
+            - value: tax_free
+              title: Reddito esente da imposte
+              description: Reddito non soggetto a tassazione
+      - stepId: person
+        title: Per chi?
+        content:
+          text: Chi percepirà questo reddito?
+          choices:
+            - value: person1
+              title: Tu
+              description: Ricevi tu il pagamento
+            - value: person2
+              title: Il tuo partner
+              description: Il tuo partner riceve il pagamento
+      - stepId: name
+        title: Nome del reddito
+        content:
+          text: 'Assegna un nome descrittivo a questo reddito:'
+      - stepId: rental_property
+        title: Immobile collegato
+        content:
+          text: 'Seleziona l’immobile da cui deriva questo reddito da locazione:'
+      - stepId: amount
+        title: Importo annuo
+        content:
+          text: 'Inserisci l’importo annuo di questo reddito:'
+          help: Inserisci l’importo annuo lordo, prima delle imposte e delle trattenute.
+      - stepId: period
+        title: Periodo di percezione del reddito
+        content:
+          text: Quando percepirai questo reddito?
+          help: Indica da quale età e fino a quale età percepirai questo reddito.
+      - stepId: growth
+        title: Tasso di crescita
+        content:
+          text: Quale tasso di crescita annuo ti aspetti?
+          help: Lascia il campo vuoto per usare il tasso di inflazione.
+      - stepId: pensionContribution
+        title: Contributi alla pensione privata
+        content:
+          text: Questo stipendio finanzia una pensione privata?
+          choices:
+            - value: 'yes'
+              title: Sì
+              description: Applica i contributi alla pensione privata a questo stipendio.
+            - value: 'no'
+              title: 'No'
+              description: A questo stipendio non si applicano contributi alla pensione privata. Potrebbe comunque essere prevista l’iscrizione automatica.
+      - stepId: match
+        title: Contributo del datore di lavoro
+        content:
+          text: Il tuo datore di lavoro versa contributi previdenziali pari ai tuoi? Se sì, fino a quale percentuale?
+          help: Lascia il campo vuoto se il tuo datore di lavoro non versa contributi previdenziali pari ai tuoi.
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: stipendio lordo di {amount} all’anno {periodPhrase}{growthPart}{matchPart}.'
+            - template: '{name}: stipendio lordo di {amount} all’anno {periodPhrase}{growthPart}.'
+            - template: '{name}: reddito di tipo «{incomeType}» pari a {amount} all’anno {periodPhrase}{growthPart}.'
+  - eventType: E
+    name: Spesa
+    description: Aggiungi una spesa ricorrente o una tantum
+    difficulty: semplice
+    steps:
+      - stepId: frequency
+        title: Frequenza della spesa
+        content:
+          text: Con quale frequenza sostieni questa spesa?
+          choices:
+            - value: oneoff
+              title: Una tantum
+              description: Spesa che si sostiene una sola volta
+            - value: weekly
+              title: Settimanale
+              description: Si ripete ogni settimana
+            - value: monthly
+              title: Mensile
+              description: Si ripete ogni mese
+            - value: yearly
+              title: Annuale
+              description: Si ripete una volta all’anno
+      - stepId: name
+        title: Nome della spesa
+        content:
+          text: 'Assegna un nome descrittivo a questa spesa:'
+      - stepId: cost
+        title: Costo
+        content:
+          text: Qual è il costo {frequency} di questa spesa?
+      - stepId: period
+        title: Periodo della spesa
+        content:
+          text: In quale periodo sosterrai questa spesa?
+      - stepId: timing
+        title: Quando sosterrai questa spesa?
+        content:
+          text: A che età sosterrai questa spesa una tantum?
+      - stepId: growth
+        title: Crescita del costo
+        content:
+          text: Di quanto prevedi che aumenti questa spesa ogni anno?
+          help: Lascia il campo vuoto per usare il tasso di inflazione.
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: spesa una tantum di {amount} a {fromAge} anni{growthPart}.'
+            - template: '{name}: spesa di {amount} {frequencyText} (≈ {annualAmount} all’anno) {periodPhrase}{growthPart}.'
+  - eventType: R
+    name: Acquisto di un immobile
+    steps:
+      - stepId: financing
+        title: Come finanzierai l’acquisto?
+        content:
+          text: 'Scegli la modalità di finanziamento:'
+          choices:
+            - value: cash
+              title: Con fondi propri
+              description: Acquista l’immobile pagando l’intero prezzo senza ricorrere a un mutuo
+            - value: mortgage
+              title: Con mutuo
+              description: Acquista l’immobile versando un anticipo e finanziando il resto con un mutuo
+      - stepId: name
+        title: Nome dell’immobile
+        content:
+          text: 'Dai un nome a questo immobile:'
+          why: Nella simulazione, questo nome collega l’immobile ai dettagli del mutuo, della locazione e della vendita.
+      - stepId: cash_purchase_price
+        title: Prezzo di acquisto
+        content:
+          text: Qual è il prezzo di acquisto totale dell’immobile?
+          why: Nel tuo piano, questo importo rappresenta sia il valore dell’immobile sia il costo di acquisto.
+      - stepId: mortgage_property_price
+        title: Valore dell’immobile
+        content:
+          text: Qual è il prezzo di acquisto totale dell’immobile?
+          why: Questo importo determina il valore dell’immobile usato per calcolare l’importo del mutuo.
+      - stepId: down_payment
+        title: Anticipo
+        content:
+          text: Quanto verserai come anticipo?
+          why: La parte restante del prezzo di acquisto costituisce il capitale del mutuo.
+      - stepId: timing
+        title: Quando acquistare e vendere
+        content:
+          text: Quando acquisterai e venderai questo immobile?
+          help: Se non prevedi di venderlo, lascia vuoto il secondo campo.
+          why: L’età iniziale determina quando avviene l’acquisto nella simulazione, mentre l’età finale determina quando avviene l’eventuale vendita successiva.
+      - stepId: appreciation
+        title: Rivalutazione dell’immobile
+        content:
+          text: Quale tasso di rivalutazione annuo prevedi?
+          why: Lascia il campo vuoto per far crescere il valore dell’immobile al ritmo dell’inflazione.
+      - stepId: mortgage_setup
+        title: Dettagli del mutuo
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: acquisto dell’immobile con fondi propri per {amount} {periodPhrase}{growthPart}.'
+            - template: '{name}: acquisto per {propertyValue} con un anticipo di {amount} ({downPaymentPct}) {periodPhrase}{growthPart}. Mutuo di {mortgageTerm} anni al tasso del {mortgageRate} (≈ {mortgageMonthlyPayment} al mese, {mortgageAnnualPayment} all’anno).'
+  - eventType: M
+    name: Mutuo
+    steps:
+      - stepId: name
+        title: Immobile collegato
+        content:
+          text: 'Seleziona l’immobile a cui si riferisce questo mutuo:'
+      - stepId: property_value
+        title: Valore dell’immobile
+        content:
+          text: Qual è il valore totale dell’immobile?
+      - stepId: down_payment
+        title: Anticipo
+        content:
+          text: Quanto verserai come anticipo?
+      - stepId: start_age
+        title: Inizio del mutuo
+        content:
+          text: A che età o in quale anno inizia questo mutuo?
+      - stepId: mortgage_setup
+        title: Dettagli del mutuo
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: mutuo su un immobile del valore di {propertyValue} con un anticipo di {amount} ({downPaymentPct}). Inizio (età/anno): {fromAge}. Durata di {mortgageTerm} anni al tasso del {mortgageRate} (≈ {mortgageMonthlyPayment} al mese, {mortgageAnnualPayment} all’anno).'
+  - eventType: MO
+    name: Rimborso anticipato parziale del mutuo
+    steps:
+      - stepId: name
+        title: Mutuo collegato
+        content:
+          text: 'Seleziona il mutuo a cui si applica il rimborso:'
+      - stepId: amount
+        title: Importo annuo
+        content:
+          text: Quanto verserai in più ogni anno?
+      - stepId: period
+        title: Periodo del rimborso
+        content:
+          text: Quando inizia e quando termina questo rimborso anticipato parziale?
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: rimborso anticipato parziale di {amount} all’anno {periodPhrase}.'
+  - eventType: MP
+    name: Estinzione totale del mutuo
+    steps:
+      - stepId: name
+        title: Mutuo collegato
+        content:
+          text: 'Seleziona il mutuo da estinguere:'
+      - stepId: timing
+        title: Quando estinguere il mutuo
+        content:
+          text: A quale età o in quale anno estinguerai il mutuo?
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: estinzione totale del mutuo in un’unica soluzione (età/anno: {fromAge}).'
+  - eventType: MR
+    name: Mutuo inverso
+    steps:
+      - stepId: name
+        title: Immobile collegato
+        content:
+          text: 'Seleziona l’immobile per questo mutuo inverso:'
+      - stepId: amount
+        title: Erogazione annuale
+        content:
+          text: Quanto riceverai ogni anno con questo mutuo inverso?
+      - stepId: period
+        title: Periodo del mutuo inverso
+        content:
+          text: In quale periodo sarà attivo questo mutuo inverso?
+      - stepId: rate
+        title: Tasso d’interesse
+        content:
+          text: Quale tasso d’interesse si applica al saldo del mutuo inverso?
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: il mutuo inverso eroga {amount} all’anno {periodPhrase} con un tasso d’interesse pari a {rate}.'
+  - eventType: SM
+    name: Mercato
+    steps:
+      - stepId: name
+        title: Nome dell’evento
+        content:
+          text: 'Dai un nome descrittivo a questo scenario di mercato:'
+      - stepId: period
+        title: Periodo dello scenario
+        content:
+          text: A quali età o in quali anni si applica questo scenario di mercato?
+      - stepId: growth
+        title: Crescita del mercato
+        content:
+          text: Quanto guadagna o perde il mercato in quel periodo?
+          help: Usa percentuali negative per i cali.
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: '{name}: {direction} del mercato pari a {rate} {periodPhrase}.'
+  - eventType: MV
+    name: Trasferimento
+    steps:
+      - stepId: destination
+        title: Paese di destinazione
+        content:
+          text: In quale paese ti trasferirai?
+          placeholder: Seleziona un paese
+      - stepId: cost
+        title: Costo del trasferimento
+        content:
+          text: Qual è il costo una tantum del trasferimento, espresso in {relocationCostCurrencyLabel}?
+          help: Includi le spese di trasloco, i costi per i visti, le spese di viaggio, ecc. Inserisci 0 se il trasferimento non comporta costi.
+      - stepId: timing
+        title: Età al trasferimento
+        content:
+          text: A quale età ti trasferirai?
+          help: Questa è l’età alla quale prevedi di trasferirti nel nuovo paese.
+      - stepId: summary
+        title: Controlla e crea
+        content:
+          templates:
+            - template: 'Destinazione: {destCountryName}. Trasferimento a {fromAge} anni, senza costi.'
+            - template: 'Destinazione: {destCountryName}. Trasferimento a {fromAge} anni, con un costo una tantum di {amount}.'
+WizardConfig:
+  copy:
+    fieldNotes:
+      required: Obbligatorio.
+      optional: Facoltativo.
+  modal:
+    maxHeight: 80vh
+  animation:
+    easing: ease-in-out
+FieldLabels:
+  defaults:
+    eventType: Tipo di evento
+    name: Nome dell’evento
+    amount: Importo
+    fromAge: ${timeUnit} iniziale
+    toAge: ${timeUnit} finale
+    rate: Tasso di crescita
+    match: Contributo del datore di lavoro
+    placeholders:
+      rate: inflazione
+  eventTypes:
+    SI:
+      amount: Stipendio annuo
+      rate: Crescita dello stipendio
+      placeholders:
+        rate: inflazione
+    SInp:
+      amount: Stipendio annuo
+      rate: Crescita dello stipendio
+      placeholders:
+        rate: inflazione
+    SI2:
+      amount: Stipendio annuo
+      rate: Crescita dello stipendio
+      placeholders:
+        rate: inflazione
+    SI2np:
+      amount: Stipendio annuo
+      rate: Crescita dello stipendio
+      placeholders:
+        rate: inflazione
+    UI:
+      amount: Valore annuo delle RSU
+      rate: Crescita delle RSU
+      placeholders:
+        rate: inflazione
+    RI:
+      name: Immobile in locazione
+      amount: Reddito annuo da locazione
+      rate: Crescita del canone
+      placeholders:
+        rate: inflazione
+    DBI:
+      amount: Pensione annua
+      fromAge: ${timeUnit} di inizio pensione
+      toAge: ${timeUnit} finale
+      rate: Crescita della pensione
+      placeholders:
+        rate: inflazione
+    FI:
+      amount: Reddito annuo
+      rate: Crescita del reddito
+      placeholders:
+        rate: inflazione
+    E:
+      amount: Costo annuo
+      rate: Crescita del costo
+      placeholders:
+        rate: inflazione
+    E1:
+      amount: Costo totale
+      fromAge: ${timeUnit} dell’evento
+      rate: Crescita del costo
+      placeholders:
+        rate: inflazione
+    R:
+      amount: Prezzo di acquisto
+      fromAge: ${timeUnit} di acquisto
+      toAge: ${timeUnit} di vendita
+      rate: Tasso di rivalutazione
+      placeholders:
+        rate: inflazione
+    M:
+      name: Immobile
+      amount: Rimborso annuo
+      fromAge: ${timeUnit} di inizio mutuo
+      toAge: ${timeUnit} di fine mutuo
+      rate: Tasso di interesse
+    MO:
+      name: Mutuo
+      amount: Rimborso anticipato parziale annuo
+      fromAge: ${timeUnit} di inizio dei rimborsi anticipati
+      toAge: ${timeUnit} di fine dei rimborsi anticipati
+    MP:
+      name: Mutuo
+      amount: Importo di estinzione totale
+      fromAge: ${timeUnit} dell’evento
+      toAge: ${timeUnit} di estinzione totale
+    MR:
+      name: Immobile
+      amount: Erogazione annua
+      fromAge: ${timeUnit} di inizio mutuo inverso
+      toAge: ${timeUnit} di fine mutuo inverso
+      rate: Tasso di interesse
+    MV:
+      name: Paese di destinazione
+      amount: Costo del trasferimento
+    SM:
+      fromAge: ${timeUnit} iniziale
+      toAge: ${timeUnit} finale
+      rate: Variazione del mercato
+GuidedCopy:
+  chrome:
+    next: Avanti
+    runSimulation: Esegui simulazione
+    exit: Esci
+    exitConfirm: Vuoi uscire dalla configurazione guidata? Tutti i dati che hai inserito resteranno invariati.
+    exitConfirmTitle: Esci dalla configurazione guidata
+  fieldNotes:
+    required: Questo campo è necessario per creare il piano.
+    optionalZero: Facoltativo. Puoi compilarlo più tardi nel pannello.
+    reassurance: Va bene anche una stima approssimativa. Puoi perfezionarla più tardi.
+  interviewOpeners:
+    free: Vanno bene anche cifre approssimative o inventate. Questo ambiente di prova usa regole fiscali fittizie.
+    entitled: Vanno bene cifre indicative. Puoi perfezionare tutto più tardi.
+  events:
+    singleSalaryName: Stipendio
+    salaryName: Il tuo stipendio
+    partnerSalaryName: Stipendio del partner
+    expensesName: Spese quotidiane
+    rentName: Affitto
+    homeName: Abitazione
+GuidedSections:
+  startingPosition:
+    title: Situazione iniziale
+    questions:
+      planFor: Per chi è questo piano?
+      country: In quale paese vivi?
+      ages: Che età avete tu e il tuo partner?
+      startingAge: Quanti anni hai?
+      p2StartingAge: Quanti anni ha il tuo partner?
+      initialSavings: A quanto ammontano all’incirca i tuoi risparmi attuali? Basta una stima.
+      pensionPots: A quanto ammonta il capitale previdenziale già accumulato?
+      initialPension: Hai già accumulato un capitale previdenziale? A quanto ammonta all’incirca? Se hai dubbi, lascia il campo vuoto.
+      initialPensionP2: Il tuo partner ha già accumulato un capitale previdenziale? A quanto ammonta all’incirca? Se hai dubbi, lascia il campo vuoto.
+      currentBalances: Quanto è già investito al di fuori dei piani pensionistici?
+    why:
+      planFor: In molti paesi le coppie sono tassate diversamente.
+      country: Ogni paese ha le proprie regole fiscali, che modelliamo per elaborare le proiezioni.
+      ages: Le età sono il riferimento per la cronologia e determinano le date degli eventi, gli scaglioni d’imposta e le regole pensionistiche applicabili.
+      initialSavings: La liquidità iniziale costituisce il saldo di apertura della simulazione.
+      pensionPots: Il capitale previdenziale accumulato cresce in esenzione d’imposta e diventa disponibile al pensionamento. Anche il capitale che hai già accumulato contribuisce al totale.
+      currentBalances: I saldi iniziali degli investimenti permettono di partire dal tuo portafoglio effettivo per la prima proiezione.
+    choices:
+      justMe: Solo io
+      couple: Per me e il mio partner
+  personalCircumstances:
+    title: Situazione personale
+    questions:
+      marriageYear: Qual è l’anno del tuo matrimonio, effettivo o previsto? Se la domanda non ti riguarda, lascia il campo vuoto.
+      hasChildren: Hai figli o prevedi di averne?
+      childrenBirthYears: Quando sono nati o nasceranno i tuoi figli?
+      oldestChildBorn: In che anno è nato o nascerebbe il tuo primo figlio?
+      youngestChildBorn: E il più piccolo? Salta questa domanda se hai un solo figlio.
+    why:
+      marriageYear: Il matrimonio può modificare i crediti d’imposta e gli scaglioni d’imposta a partire da quell’anno.
+      hasChildren: Avere figli può incidere sui crediti d’imposta e, in alcuni paesi, sulle prestazioni sociali.
+      childrenBirthYears: I crediti d’imposta e le prestazioni sociali per i figli spettano solo finché i figli rientrano nei limiti di età previsti.
+    choices:
+      'true': Sì
+      'false': 'No'
+  targets:
+    title: Obiettivi
+    questions:
+      retirementAges: 'Parliamo di quando vorresti andare in pensione:'
+      retirementAge: A che età vorresti smettere di lavorare?
+      p2RetirementAge: E il tuo partner?
+      targetAge: Quanto deve durare il piano? La simulazione proseguirà fino a questa età.
+      emergencyStash: Quanto vorresti tenere da parte per le emergenze? Se hai dubbi, salta questa domanda.
+    why:
+      retirementAges: A queste età cessano gli stipendi e può iniziare il decumulo del capitale previdenziale accumulato. Andare in pensione prima significa meno anni di lavoro e un periodo di decumulo più lungo.
+      targetAge: Ipotizza di vivere a lungo per verificare se puoi arrivare a un’età avanzata senza esaurire i fondi.
+      emergencyStash: Il simulatore mantiene questo importo in liquidità prima di investire gli avanzi.
+  moneyHabits:
+    title: Abitudini finanziarie
+    questions:
+      pensionContribution: Una parte del tuo stipendio viene versata come contributo pensionistico? Se hai dubbi, lascia il campo vuoto.
+      pensionContributionLabel: La tua %
+      pensionContributionP2Label: '% del partner'
+      surplusDestination: Di solito, cosa fai con il denaro che ti rimane dopo le spese?
+      investedShare: All’incirca quale quota del denaro che ti rimane viene investita? Basta una stima.
+      allocationSplit: Come viene ripartito il denaro che ti rimane tra i diversi tipi di investimento?
+    why:
+      pensionContribution: Questo incide sulle imposte di oggi e sul capitale previdenziale accumulato in futuro.
+      surplusDestination: Questa scelta determina se il denaro che ti rimane resta liquido o ha la possibilità di crescere.
+      investedShare: Ripartiremo questa quota tra tutti i tipi di investimento (è una semplificazione per procedere più rapidamente, non una raccomandazione). Puoi modificare la ripartizione nel pannello.
+      allocationSplit: La ripartizione è importante perché ogni tipo di investimento può avere una crescita e un trattamento fiscale diversi.
+    allocationStatus:
+      cashSurplus: 'Resta in liquidità: {value}%'
+      exceeded: Riduci le allocazioni del {value}% per non superare il 100%
+    choices:
+      bank: Resta sul mio conto bancario
+      invested: Una parte viene investita
+  events:
+    title: I tuoi eventi
+    intro: 'Gli eventi raccontano la tua vita finanziaria: reddito, spese, abitazione. Aggiungiamo gli eventi essenziali.'
+    questions:
+      salary: Percepisci uno stipendio?
+      salaryDetails: Quanto guadagni e fino a quando?
+      salaryAmount: All’incirca quanto guadagni all’anno, al lordo delle imposte?
+      salaryUntilAge: Fino a che età?
+      salaryMatch: Anche il tuo datore di lavoro versa contributi per la tua pensione? Fino a quale percentuale dello stipendio versa un contributo pari al tuo? Salta la domanda se non versa nulla o se non lo sai.
+      partnerSalary: Il tuo partner percepisce uno stipendio?
+      partnerSalaryDetails: Quanto guadagna il tuo partner e fino a quando?
+      partnerSalaryAmount: Quanto guadagna all’incirca il tuo partner all’anno, al lordo delle imposte?
+      partnerSalaryUntilAge: Fino a che età il tuo partner percepirà uno stipendio?
+      partnerSalaryMatch: Anche il datore di lavoro del tuo partner versa contributi per la sua pensione? Fino a quale percentuale dello stipendio versa un contributo pari a quello del tuo partner? Salta la domanda se non versa nulla o se non lo sai.
+      expensesRent: Quanto spende all’incirca il tuo nucleo familiare all’anno, escluso l’affitto? Basta una stima approssimativa.
+      expensesMortgage: Quanto spende all’incirca il tuo nucleo familiare all’anno, escluse le rate del mutuo? Basta una stima approssimativa.
+      expensesOwn: Quanto spende all’incirca il tuo nucleo familiare all’anno? Basta una stima approssimativa.
+      housing: La tua abitazione è in affitto o di proprietà?
+      rent: Quanto paghi di affitto al mese?
+      ownOutright: Se prevedi di vendere la tua abitazione o di acquistare un altro immobile, puoi aggiungere l’evento in qualsiasi momento dalla tabella degli eventi.
+      ownOutrightValue: Quanto vale oggi la tua abitazione? Basta una stima approssimativa.
+      quickMortgage: A quanto ammonta la rata attuale del mutuo e quanti anni mancano alla scadenza?
+    why:
+      housing: La spesa per l’abitazione è di solito la più elevata e l’abitazione è una delle attività di cui il simulatore tiene conto.
+      rent: La spesa per l’abitazione è di solito la più elevata e l’affitto è una delle spese di cui il simulatore tiene conto.
+      ownOutrightValue: L’aggiungeremo come immobile già di tua proprietà prima dell’inizio di questo piano.
+      quickMortgage: Per simulare il mutuo residuo bastano una stima della rata e il numero di anni rimanenti.
+      salaryDetails: Il tuo reddito ci aiuta a stimare le imposte e la tua capacità di risparmio.
+      salaryMatch: I contributi del datore di lavoro sono somme che ricevi senza costi e che crescono per decenni grazie alla capitalizzazione composta.
+      partnerSalary: Il reddito del tuo nucleo familiare ci aiuta a stimare le imposte e la capacità di risparmio.
+      partnerSalaryDetails: Il reddito del tuo nucleo familiare ci aiuta a stimare le imposte e la capacità di risparmio.
+      partnerSalaryMatch: I contributi del datore di lavoro sono somme che ricevi senza costi e che crescono per decenni grazie alla capitalizzazione composta.
+      expenses: Le spese annuali determinano quanto resta da risparmiare o investire.
+    placeholders:
+      salaryAmount: Importo lordo
+      partnerSalaryAmount: Importo lordo
+      expensesRent: Escludi l’affitto
+      expensesMortgage: Escludi le rate del mutuo
+    notes:
+      quickMortgage: Ipotizzeremo un mutuo tipico con una durata di 25 anni e un anticipo del 20%. Puoi precisarne i dettagli in qualsiasi momento nella tabella degli eventi.
+    homeName: Abitazione
+    mortgageFields:
+      monthlyPayment: Rata mensile
+      yearsLeft: Anni rimanenti
+      rate: Tasso di interesse
+    choices:
+      'true': Sì
+      'false': 'No'
+      rent: Vivo in affitto
+      ownOutright: Di proprietà senza mutuo
+      mortgage: Di proprietà con mutuo
+  drawdownPriorities:
+    title: Priorità di decumulo
+    body:
+      - Quando il tuo reddito non copre le spese, dobbiamo sapere in quale ordine effettuare i prelievi dai tuoi risparmi e investimenti.
+      - Questo ordine indica al simulatore da dove prelevare il denaro in caso di disavanzo. La prima voce dell’elenco ha la precedenza.
+    animationCaption: Puoi modificare l’ordine dell’elenco nel pannello successivo.
+    button: Controlla l’ordine
+  economy:
+    title: Economia
+    body:
+      - Per ora ipotizziamo condizioni economiche neutre (rendimenti e volatilità).
+      - Queste sono ipotesi predefinite, non previsioni né raccomandazioni. Puoi modificarle quando vuoi.
+    button: Controlla le ipotesi
+    questions:
+      inflation: Quale tasso di inflazione vuoi usare per questo piano?
+      growthAssumptions: Conferma o modifica le ipotesi iniziali sulla crescita delle azioni e sul rendimento delle obbligazioni.
+    why:
+      inflation: L’inflazione incide sul valore del denaro futuro a prezzi di oggi.
+      growthAssumptions: Le ipotesi di crescita determinano le proiezioni degli investimenti a lungo termine, ma non costituiscono raccomandazioni.
+InsightsCopy:
+  icon:
+    ariaLabel: Cos’è successo in questa simulazione
+  panel:
+    title: Osservazioni sulla simulazione
+    footer: FinSimLab descrive ciò che emerge dalla simulazione. Non fornisce mai consigli finanziari.
+    close: Chiudi
+    showMe: Mostrami quegli anni
+    autoOpenHint: 'Suggerimento: dopo ogni simulazione, fai clic sull’icona ⓘ nel riquadro dei risultati in alto per rivedere queste osservazioni.'
+  insights:
+    failure_downpayment: I fondi del piano si esauriscono a {failAge} anni. In quell’anno la liquidità disponibile non è bastata a coprire l’anticipo per {eventName}.
+    failure_spike: I fondi del piano si esauriscono a {failAge} anni. In quell’anno le spese aumentano bruscamente. La spesa maggiore è {sourceName}.
+    failure_chronic: I fondi del piano si esauriscono a {failAge} anni. A partire da {fromAge} anni, il reddito non copre più le spese e si attinge ai risparmi e agli investimenti fino a esaurirli.
+    failure_chronic_no_buffer: I fondi del piano si esauriscono a {failAge} anni. A partire da {fromAge} anni, il reddito non copre più le spese.
+    downpayment_shortfall: A {age} anni, la liquidità disponibile non copre interamente l’anticipo per {eventName}.
+    cashflow_gap_det: Nella fascia d’età tra {fromAge} e {toAge} anni, il reddito non copre le spese. Per coprire la differenza si attinge ai risparmi e agli investimenti. La spesa maggiore in quegli anni è {topExpense}.
+    cashflow_gap_det_no_buffer: Nella fascia d’età tra {fromAge} e {toAge} anni, il reddito non copre le spese. La spesa maggiore in quegli anni è {topExpense}.
+    cashflow_gap_mc: La quota di percorsi simulati in cui il reddito non copre le spese è di circa {pct}% tra {fromAge} e {toAge} anni.
+    cashflow_gap_mc_most: In quasi tutti i percorsi simulati, il reddito non copre le spese nella fascia d’età tra {fromAge} e {toAge} anni.
+    cashflow_gap_mc_all: In tutti i percorsi simulati, il reddito non copre le spese nella fascia d’età tra {fromAge} e {toAge} anni.
+    retirement_income_drop: Al pensionamento il reddito netto registra un calo di circa {pct}% (a {age} anni).
+    pension_depleted: Entro l’età di {age} anni, il capitale previdenziale accumulato viene prelevato per intero.
+    volatility_dependence: Con una crescita costante il piano funziona, ma con le oscillazioni del mercato la percentuale di percorsi simulati in cui i fondi si esauriscono è di circa {failPct}%.
+    volatility_dependence_most_fail: Con una crescita costante il piano funziona, ma con le oscillazioni del mercato i fondi si esauriscono in quasi tutti i percorsi simulati.
+    volatility_dependence_all_fail: Con una crescita costante il piano funziona, ma con le oscillazioni del mercato i fondi si esauriscono in tutti i percorsi simulati.
+    mc_failure_downpayment: In una quota pari a circa {pct}% dei percorsi con esito negativo, i fondi si esauriscono a {age} anni, quando la liquidità non basta per l’anticipo di {eventName}.
+    mc_failure_downpayment_most: In quasi tutti i percorsi con esito negativo, i fondi si esauriscono a {age} anni, quando la liquidità disponibile non basta a coprire l’anticipo per {eventName}.
+    mc_failure_downpayment_all: In tutti i percorsi simulati con esito negativo, i fondi si esauriscono a {age} anni, quando la liquidità disponibile non basta a coprire l’anticipo per {eventName}.
+    mc_failure_spike: Nei percorsi con esito negativo, i fondi si esauriscono più spesso all’età di circa {peakAge} anni, quando le spese aumentano bruscamente. La spesa maggiore è {sourceName}.
+    mc_failure_peak: Nei percorsi con esito negativo, i fondi si esauriscono più spesso all’età di circa {peakAge} anni. È il momento in cui è più probabile incontrare difficoltà.
+    mc_failure_spread: Gli esiti negativi non si concentrano in un solo anno. Nei percorsi con esito negativo, i fondi si esauriscono a età diverse, tra {fromAge} e {toAge} anni. Il primo caso si registra a circa {onsetAge} anni.
+    outcome_all_fail: I fondi si esauriscono in tutti i percorsi simulati. Il primo caso si registra a {worstAge} anni.
+    outcome_most_fail: I fondi si esauriscono in quasi tutti i percorsi simulati. Il primo caso si registra a {worstAge} anni.
+    outcome_range: La percentuale di percorsi simulati in cui i fondi si esauriscono è di circa {failPct}%. Il primo caso si registra a {worstAge} anni.
+    outcome_most_survive: In quasi tutti i percorsi simulati si arriva a {targetAge} anni senza esaurire i fondi. Il primo caso di esaurimento dei fondi si registra a {worstAge} anni.
+    outcome_range_all_ok: In nessun percorso simulato i fondi si esauriscono prima dell’età di {targetAge} anni.
+    all_clear: Il reddito copre le spese in ogni anno della simulazione.
