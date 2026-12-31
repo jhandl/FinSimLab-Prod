@@ -1,9 +1,9 @@
 {
   "packId": "tax-bg",
   "country": "bg",
-  "deployId": "f93f31016accb02a0e63d4b85d27fbbe90ef94ae",
+  "deployId": "1591d961ce4d1e873c264b0fd2897cc254035f26",
   "algorithm": "AES-256-GCM",
   "payload": "payload.enc",
-  "nonce": "mvYAgnDiTHUpyE1P",
-  "payloadSha256": "c85ddf0f78f5c7b3e9e4ea9dcb4f27c2a6736ceb00157e93bed3677fefec1f74"
+  "nonce": "F_JjMrD8If6D3e_5",
+  "payloadSha256": "08850471b8451a00b457ada626af3219d72fc1469ef815d0a558ee9ead34bf08"
 }
