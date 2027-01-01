@@ -1093,6 +1093,11 @@ CountryAccessCheckout:
       emailPlaceholder: name@example.com
       validationError: Gib eine gültige E-Mail-Adresse ein.
       sentToast: Prüfe dein E-Mail-Postfach. Dort findest du einen sicheren Link, mit dem du deinen Aktionscode abschließend einlösen kannst.
+      fullyRedeemed:
+        title: Das Einlöselimit für diesen Aktionscode ist erreicht
+        copyAbove: Alle Plätze sind vergeben. Wenn du diesen Code bereits eingelöst hast, kannst du hier deinen Zugang wiederherstellen.
+        copyBelow: Gib die E-Mail-Adresse ein, mit der du den Code eingelöst hast.
+        sentToast: Wenn du diesen Code mit dieser E-Mail-Adresse eingelöst hast, senden wir dir einen Link zur Wiederherstellung deines Zugangs.
       invalidCode: Dieser Aktionscode ist ungültig oder abgelaufen.
       checkoutPrompt: Du hast bei Stripe noch einen offenen Kauf. Dein Aktionscode ist noch ungenutzt. Möchtest du den Kauf abbrechen und stattdessen den Aktionscode einlösen?
       keepCheckout: Kauf offen lassen

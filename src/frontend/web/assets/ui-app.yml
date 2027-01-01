@@ -217,6 +217,7 @@ CountryAccessCheckout:
       actions: {}
     currentAccess: {}
     gift:
+      fullyRedeemed: {}
       actions: {}
     toasts:
       title: ''
