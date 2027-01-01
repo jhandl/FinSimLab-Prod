@@ -1095,9 +1095,7 @@ CountryAccessCheckout:
       sentToast: Check your email for a secure link to finish redeeming your promo code.
       fullyRedeemed:
         title: This promo code has been fully redeemed
-        copyAbove: All available places have been claimed. If you’ve already redeemed this code, you can recover your access here.
-        copyBelow: Enter the email address you used to redeem the code.
-        sentToast: If you redeemed this code with that email address, we’ll send you a recovery link.
+        message: All available places for this promotion have been claimed.
       invalidCode: This promo code is not valid or has expired.
       checkoutPrompt: You have an unpaid checkout open in Stripe. Your promo code is still unused. Cancel checkout and activate the promo instead?
       keepCheckout: Keep checkout
@@ -1903,6 +1901,68 @@ CoreCopy:
     definedBenefitStaleOrigin: Defined Benefit Income event "{event}" links to {linkedCountry}, but only the immediate origin country ({originCountry}) can continue DBI in {residenceCountry}.
     definedBenefitResidenceUnsupported: Defined Benefit Income event "{event}" is not supported in {residenceCountry}, which does not support DBI.
   table:
+    taxHeadings:
+      pensionDeductions: Pension deductions
+      socialInsurance: Social insurance
+      incomeTax: Income tax
+      investmentIncome: Investment income
+      capitalGains: Capital gains
+      socialAndHealth: Social + health
+      rentalIncome: Rental tax
+      dividends: Dividends
+      directFederalTax: Federal tax
+      cantonAndCommune: Canton + commune
+      propertyGains: Property gains
+      wealthTax: Wealth tax
+      irsRent: IRS on rent
+      irsDividends: IRS on dividends
+      irsInterest: IRS on interest
+      employeeContributions: Employee contrib.
+      irpfIncome: Income tax (IRPF)
+      regionalAdjustment: Regional adj.
+      savingsTax: Savings tax
+      capitalIncome: Capital income
+      irIncome: Income tax (IR)
+      contributionsAndCsg: Contrib. + CSG
+      otherTaxes: Other taxes
+      pensionLevy: Pension levy
+      pensionsAndRent: Pensions and rent
+      deemedIncome: Deemed income
+      amAndAtp: AM + ATP
+      shareIncome: Share income
+      shareGains: Share gains
+      askTax: ASK tax
+      pensionReturns: Pension returns
+      earnedIncome: Earned income
+      otherLevies: Other levies
+      box1: Box 1
+      unemploymentAndPillarII: Unemp. + pillar II
+      zusContributions: ZUS contrib.
+      healthAndOther: Health + other
+      federalIncomeTax: Federal income tax
+      socialSecurityAndMedicare: SS + Medicare
+      stateAndLocal: State + local
+      municipalTax: City income tax
+      employeeSocialContributions: Employee contrib.
+      sdcDividends: SDC on dividends
+      sdcInterest: SDC on interest
+      iinIncome: Income tax (IIN)
+      vsaoi: VSAOI
+      otherIin: Other IIN charges
+      iinSurtax: High-income surtax
+      socialContributions: Social contrib.
+      cassRentAndInvestments: CASS rent + inv.
+      securitiesGains: Securities gains
+      szjaIncome: Income tax (SZJA)
+      tbContribution: Social insurance
+      interest: Interest
+      gpmIncome: Income tax (GPM)
+      sodraContributions: Sodra contrib.
+      otherGpm: Other GPM
+      gpmGains: GPM on gains
+      gpmDividends: GPM dividends
+      gpmInterest: GPM interest
+      irpfThirteenthInss: IRPF 13th INSS
     pensionContributionShort: P.Contrib
     pensionContributionTooltip: Amount contributed to private pensions (excluding employer match)
     foreignTaxLabel: '{label} ({country})'

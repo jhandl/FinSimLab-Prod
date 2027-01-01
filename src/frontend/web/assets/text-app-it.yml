@@ -1095,9 +1095,7 @@ CountryAccessCheckout:
       sentToast: Controlla la posta elettronica per trovare il link sicuro con cui completare il riscatto del codice promozionale.
       fullyRedeemed:
         title: Questo codice promozionale ha raggiunto il limite di utilizzi
-        copyAbove: Tutti i posti disponibili sono stati assegnati. Se hai già riscattato questo codice, puoi recuperare l’accesso qui.
-        copyBelow: Inserisci l’indirizzo email che hai usato per riscattare il codice.
-        sentToast: Se hai riscattato questo codice con questo indirizzo email, ti invieremo un link per recuperare l’accesso.
+        message: Tutti i posti disponibili per questa promozione sono stati assegnati.
       invalidCode: Questo codice promozionale non è valido o è scaduto.
       checkoutPrompt: Hai un acquisto in attesa di pagamento su Stripe. Non hai ancora usato il codice promozionale. Vuoi annullare l’acquisto e attivare la promozione?
       keepCheckout: Mantieni l’acquisto
@@ -1903,6 +1901,68 @@ CoreCopy:
     definedBenefitStaleOrigin: L’evento Reddito da pensione a prestazione definita «{event}» è collegato a {linkedCountry}, ma solo il collegamento al paese di provenienza dell’ultimo trasferimento ({originCountry}) consente di mantenere il DBI in {residenceCountry}.
     definedBenefitResidenceUnsupported: L’evento Reddito da pensione a prestazione definita «{event}» non è supportato in {residenceCountry}, che non supporta il DBI.
   table:
+    taxHeadings:
+      pensionDeductions: Tratt. pensione
+      socialInsurance: Contributi
+      incomeTax: Reddito
+      investmentIncome: Redditi finanziari
+      capitalGains: Plusvalenze
+      socialAndHealth: Contrib. e sanità
+      rentalIncome: Affitti
+      dividends: Dividendi
+      directFederalTax: Imposta federale
+      cantonAndCommune: Cantone e comune
+      propertyGains: Utili immobiliari
+      wealthTax: Sostanza
+      irsRent: IRS affitti
+      irsDividends: IRS sui dividendi
+      irsInterest: IRS interessi
+      employeeContributions: Quota dipendente
+      irpfIncome: IRPF
+      regionalAdjustment: Rettifica reg.
+      savingsTax: IRPF risparmio
+      capitalIncome: Redditi finanziari
+      irIncome: Reddito (IR)
+      contributionsAndCsg: Contr. + CSG ded.
+      otherTaxes: Altre imposte
+      pensionLevy: Quota previd.
+      pensionsAndRent: Pensioni e affitti
+      deemedIncome: Reddito figurativo
+      amAndAtp: AM + ATP
+      shareIncome: Reddito da azioni
+      shareGains: Plusv. azionarie
+      askTax: Imposta ASK
+      pensionReturns: PAL pensioni
+      earnedIncome: Reddito da lavoro
+      otherLevies: Altri prelievi
+      box1: Box 1
+      unemploymentAndPillarII: Disocc. + pil. II
+      zusContributions: Contributi ZUS
+      healthAndOther: Sanità e altro
+      federalIncomeTax: Imposta federale
+      socialSecurityAndMedicare: Soc. Sec./Medicare
+      stateAndLocal: Statale e locale
+      municipalTax: Imposta comunale
+      employeeSocialContributions: Quota dipendente
+      sdcDividends: ΕΑΕ sui dividendi
+      sdcInterest: ΕΑΕ interessi
+      iinIncome: IIN
+      vsaoi: VSAOI
+      otherIin: Altri oneri IIN
+      iinSurtax: Addizionale IIN
+      socialContributions: Contributi
+      cassRentAndInvestments: CASS affitti/inv.
+      securitiesGains: Plusv. su titoli
+      szjaIncome: Reddito (SZJA)
+      tbContribution: Contributi (Tb)
+      interest: Interessi
+      gpmIncome: GPM
+      sodraContributions: Contributi Sodra
+      otherGpm: GPM altri redditi
+      gpmGains: GPM titoli
+      gpmDividends: GPM sui dividendi
+      gpmInterest: GPM interessi
+      irpfThirteenthInss: IRPF 13ª INSS
     pensionContributionShort: Contr. prev.
     pensionContributionTooltip: Importo dei contributi versati per le pensioni private (escluso il contributo integrativo del datore di lavoro)
     foreignTaxLabel: '{label} ({country})'

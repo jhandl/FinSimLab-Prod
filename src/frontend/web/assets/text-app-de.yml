@@ -1095,9 +1095,7 @@ CountryAccessCheckout:
       sentToast: Prüfe dein E-Mail-Postfach. Dort findest du einen sicheren Link, mit dem du deinen Aktionscode abschließend einlösen kannst.
       fullyRedeemed:
         title: Das Einlöselimit für diesen Aktionscode ist erreicht
-        copyAbove: Alle Plätze sind vergeben. Wenn du diesen Code bereits eingelöst hast, kannst du hier deinen Zugang wiederherstellen.
-        copyBelow: Gib die E-Mail-Adresse ein, mit der du den Code eingelöst hast.
-        sentToast: Wenn du diesen Code mit dieser E-Mail-Adresse eingelöst hast, senden wir dir einen Link zur Wiederherstellung deines Zugangs.
+        message: Alle Plätze für diese Aktion sind vergeben.
       invalidCode: Dieser Aktionscode ist ungültig oder abgelaufen.
       checkoutPrompt: Du hast bei Stripe noch einen offenen Kauf. Dein Aktionscode ist noch ungenutzt. Möchtest du den Kauf abbrechen und stattdessen den Aktionscode einlösen?
       keepCheckout: Kauf offen lassen
@@ -1903,6 +1901,68 @@ CoreCopy:
     definedBenefitStaleOrigin: Das Ereignis „{event}“ vom Typ „Leistungsorientierte Rente“ ist mit {linkedCountry} verknüpft. Nur DBI aus dem unmittelbaren Herkunftsland ({originCountry}) kann in {residenceCountry} fortgeführt werden.
     definedBenefitResidenceUnsupported: Das Ereignis „{event}“ vom Typ „Leistungsorientierte Rente“ ist in {residenceCountry} nicht verfügbar, da dort DBI nicht unterstützt wird.
   table:
+    taxHeadings:
+      pensionDeductions: Pensionsabzüge
+      socialInsurance: Sozialabgaben
+      incomeTax: Einkommensteuer
+      investmentIncome: Kapitalerträge
+      capitalGains: Kapitalgewinne
+      socialAndHealth: Sozialabgaben
+      rentalIncome: Mieteinnahmen
+      dividends: Dividenden
+      directFederalTax: Bundessteuer
+      cantonAndCommune: Kanton + Gemeinde
+      propertyGains: Grundstückgewinn
+      wealthTax: Vermögenssteuer
+      irsRent: IRS auf Mieten
+      irsDividends: IRS auf Dividenden
+      irsInterest: IRS auf Zinsen
+      employeeContributions: AN-Beiträge
+      irpfIncome: ESt (IRPF)
+      regionalAdjustment: Reg. Anpassung
+      savingsTax: IRPF Kapital
+      capitalIncome: Kapitalerträge
+      irIncome: ESt (IR)
+      contributionsAndCsg: Beiträge + CSG
+      otherTaxes: Weitere Steuern
+      pensionLevy: Rentenbeitrag
+      pensionsAndRent: Renten + Mieten
+      deemedIncome: Pauschalertrag
+      amAndAtp: AM + ATP
+      shareIncome: Aktieneinkünfte
+      shareGains: Aktiengewinne
+      askTax: ASK-Steuer
+      pensionReturns: Vorsorgeerträge
+      earnedIncome: Erwerbseinkommen
+      otherLevies: Sonstige Abgaben
+      box1: Box 1
+      unemploymentAndPillarII: ALV + 2. Säule
+      zusContributions: ZUS-Beiträge
+      healthAndOther: KV + Sonstiges
+      federalIncomeTax: Bundessteuer
+      socialSecurityAndMedicare: Soc. Sec./Medicare
+      stateAndLocal: Staat + Kommune
+      municipalTax: Stadtsteuer
+      employeeSocialContributions: AN-Beiträge
+      sdcDividends: ΕΑΕ auf Dividenden
+      sdcInterest: ΕΑΕ auf Zinsen
+      iinIncome: IIN
+      vsaoi: VSAOI
+      otherIin: Sonstige IIN
+      iinSurtax: IIN-Zuschlag
+      socialContributions: Sozialbeiträge
+      cassRentAndInvestments: CASS Miete/Kapital
+      securitiesGains: Kursgewinne
+      szjaIncome: ESt (SZJA)
+      tbContribution: Tb-Beitrag
+      interest: Zinsen
+      gpmIncome: ESt (GPM)
+      sodraContributions: Sodra-Beiträge
+      otherGpm: Sonstige GPM
+      gpmGains: GPM Wertpapiere
+      gpmDividends: GPM auf Dividenden
+      gpmInterest: GPM auf Zinsen
+      irpfThirteenthInss: IRPF 13. INSS
     pensionContributionShort: Rentenbeitr.
     pensionContributionTooltip: Beiträge zu privaten Renten (ohne Arbeitgeberzuschuss)
     foreignTaxLabel: '{label} ({country})'

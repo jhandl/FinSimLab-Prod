@@ -2017,7 +2017,8 @@ CoreCopy:
     globalBonds: {}
   eventTypes: {}
   validation: {}
-  table: {}
+  table:
+    taxHeadings: {}
   attribution:
     people: {}
     descriptors: {}

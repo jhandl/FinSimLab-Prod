@@ -1066,9 +1066,7 @@ CountryAccessCheckout:
       sentToast: Consultez votre messagerie pour obtenir un lien sécurisé et terminer l’activation de votre code promotionnel.
       fullyRedeemed:
         title: Ce code promo a atteint sa limite d’utilisation
-        copyAbove: Toutes les places ont été prises. Si vous avez déjà utilisé ce code, vous pouvez récupérer votre accès ici.
-        copyBelow: Saisissez l’adresse e-mail utilisée pour activer le code.
-        sentToast: Si vous avez utilisé ce code avec cette adresse e-mail, nous vous enverrons un lien pour récupérer votre accès.
+        message: Toutes les places disponibles pour cette offre ont été prises.
       invalidCode: Ce code promotionnel est invalide ou a expiré.
       checkoutPrompt: Vous avez un achat en attente de paiement sur Stripe. Votre code promo est toujours disponible. Voulez-vous annuler cet achat et activer la promotion à la place ?
       keepCheckout: Garder l’achat
@@ -1856,6 +1854,68 @@ CoreCopy:
     definedBenefitStaleOrigin: "L’événement de type «\_Pension à prestations définies\_» nommé «\_{event}\_» est lié au pays {linkedCountry}, mais seul le pays de résidence immédiatement précédent ({originCountry}) peut assurer la continuité des DBI dans le pays {residenceCountry}."
     definedBenefitResidenceUnsupported: "L’événement de type «\_Pension à prestations définies\_» nommé «\_{event}\_» n’est pas pris en charge dans le pays {residenceCountry}, qui ne prend pas en charge les DBI."
   table:
+    taxHeadings:
+      pensionDeductions: Retenues pension
+      socialInsurance: Cotisations
+      incomeTax: Revenu
+      investmentIncome: Rev. du capital
+      capitalGains: Plus-values
+      socialAndHealth: Cotis. + santé
+      rentalIncome: Loyers
+      dividends: Dividendes
+      directFederalTax: Impôt fédéral
+      cantonAndCommune: Canton + commune
+      propertyGains: Gains immobiliers
+      wealthTax: Fortune
+      irsRent: IRS loyers
+      irsDividends: IRS dividendes
+      irsInterest: IRS intérêts
+      employeeContributions: Part salariale
+      irpfIncome: IRPF
+      regionalAdjustment: Ajust. régional
+      savingsTax: IRPF épargne
+      capitalIncome: Rev. du capital
+      irIncome: IR
+      contributionsAndCsg: Cotis. + CSG déd.
+      otherTaxes: Autres impôts
+      pensionLevy: Cotis. retraite
+      pensionsAndRent: Pensions et loyers
+      deemedIncome: Rendement forf.
+      amAndAtp: AM + ATP
+      shareIncome: Revenus d’actions
+      shareGains: Gains sur actions
+      askTax: Impôt ASK
+      pensionReturns: PAL retraite
+      earnedIncome: Rev. du travail
+      otherLevies: Autres charges
+      box1: Box 1
+      unemploymentAndPillarII: Chômage + 2ᵉ pil.
+      zusContributions: Cotisations ZUS
+      healthAndOther: Santé + autres
+      federalIncomeTax: Impôt fédéral
+      socialSecurityAndMedicare: Soc. Sec./Medicare
+      stateAndLocal: État et communes
+      municipalTax: Impôt municipal
+      employeeSocialContributions: Part salariale
+      sdcDividends: ΕΑΕ dividendes
+      sdcInterest: ΕΑΕ intérêts
+      iinIncome: IIN
+      vsaoi: VSAOI
+      otherIin: Compléments d’IIN
+      iinSurtax: Surtaxe IIN
+      socialContributions: Cotisations
+      cassRentAndInvestments: CASS loyers + inv.
+      securitiesGains: Gains sur titres
+      szjaIncome: Revenu (SZJA)
+      tbContribution: Cotisations
+      interest: Intérêts
+      gpmIncome: Revenu (GPM)
+      sodraContributions: Cotis. Sodra
+      otherGpm: GPM autres rev.
+      gpmGains: GPM sur titres
+      gpmDividends: GPM dividendes
+      gpmInterest: GPM intérêts
+      irpfThirteenthInss: IRPF 13ᵉ INSS
     pensionContributionShort: Cot. retraite
     pensionContributionTooltip: Montant des cotisations versées au titre des pensions de retraite privées (hors abondement de l’employeur)
     foreignTaxLabel: '{label} ({country})'

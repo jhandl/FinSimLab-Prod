@@ -1095,9 +1095,7 @@ CountryAccessCheckout:
       sentToast: Revisa tu correo electrónico para encontrar el enlace seguro y completar el canje de tu código promocional.
       fullyRedeemed:
         title: Se han agotado los usos de este código promocional
-        copyAbove: Ya se han cubierto todas las plazas. Si ya canjeaste este código, puedes recuperar el acceso aquí.
-        copyBelow: Introduce el correo electrónico que usaste para canjear el código.
-        sentToast: Si canjeaste este código con esa dirección de correo electrónico, te enviaremos un enlace para recuperar el acceso.
+        message: Ya se han cubierto todas las plazas de esta promoción.
       invalidCode: Este código promocional no es válido o ha caducado.
       checkoutPrompt: Tienes una compra pendiente de pago en Stripe. Aún no has usado tu código promocional. ¿Quieres cancelar la compra y activar la promoción?
       keepCheckout: Mantener compra
@@ -1903,6 +1901,68 @@ CoreCopy:
     definedBenefitStaleOrigin: El evento de ingresos de prestación definida "{event}" está vinculado a {linkedCountry}, pero solo el país de origen inmediato ({originCountry}) puede mantener DBI en {residenceCountry}.
     definedBenefitResidenceUnsupported: El evento de ingresos de prestación definida "{event}" no se admite en {residenceCountry}, que no admite DBI.
   table:
+    taxHeadings:
+      pensionDeductions: Deduc. de pensión
+      socialInsurance: Seguro social
+      incomeTax: Renta
+      investmentIncome: Rentas de capital
+      capitalGains: Ganancias
+      socialAndHealth: Aportes y salud
+      rentalIncome: Alquileres
+      dividends: Dividendos
+      directFederalTax: Imp. federal
+      cantonAndCommune: Cantón y municipio
+      propertyGains: Gan. inmobiliaria
+      wealthTax: Patrimonio
+      irsRent: IRS alquileres
+      irsDividends: IRS dividendos
+      irsInterest: IRS intereses
+      employeeContributions: Aporte laboral
+      irpfIncome: IRPF
+      regionalAdjustment: Ajuste autonómico
+      savingsTax: IRPF del ahorro
+      capitalIncome: Rentas de capital
+      irIncome: Renta (IR)
+      contributionsAndCsg: Aportes + CSG ded.
+      otherTaxes: Otros impuestos
+      pensionLevy: Cuota de pensión
+      pensionsAndRent: Pensión y alquiler
+      deemedIncome: Renta imputada
+      amAndAtp: AM + ATP
+      shareIncome: Renta de acciones
+      shareGains: Gan. en acciones
+      askTax: Impuesto ASK
+      pensionReturns: PAL (pensiones)
+      earnedIncome: Renta laboral
+      otherLevies: Otras cargas
+      box1: Box 1
+      unemploymentAndPillarII: Desemp. + pilar II
+      zusContributions: Aportes ZUS
+      healthAndOther: Salud y otros
+      federalIncomeTax: Federal
+      socialSecurityAndMedicare: SS y Medicare
+      stateAndLocal: Estatal y local
+      municipalTax: Municipal
+      employeeSocialContributions: Aportes laborales
+      sdcDividends: ΕΑΕ dividendos
+      sdcInterest: ΕΑΕ intereses
+      iinIncome: IIN
+      vsaoi: VSAOI
+      otherIin: Otros cargos IIN
+      iinSurtax: IIN adicional
+      socialContributions: Aportes sociales
+      cassRentAndInvestments: CASS alq. e inv.
+      securitiesGains: Gan. en valores
+      szjaIncome: Renta (SZJA)
+      tbContribution: Seguro social
+      interest: Intereses
+      gpmIncome: Renta (GPM)
+      sodraContributions: Aportes Sodra
+      otherGpm: GPM otras rentas
+      gpmGains: GPM valores
+      gpmDividends: GPM dividendos
+      gpmInterest: GPM intereses
+      irpfThirteenthInss: IRPF 13.º INSS
     pensionContributionShort: Aporte pens.
     pensionContributionTooltip: Importe aportado a pensiones privadas (sin incluir el aporte equivalente del empleador)
     foreignTaxLabel: '{label} ({country})'
