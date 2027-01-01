@@ -1094,7 +1094,7 @@ CountryAccessCheckout:
       validationError: Enter a valid email address.
       sentToast: Check your email for a secure link to finish redeeming your promo code.
       fullyRedeemed:
-        title: This promo code has been fully redeemed
+        title: Promo Code Redemption
         message: All available places for this promotion have been claimed.
       invalidCode: This promo code is not valid or has expired.
       checkoutPrompt: You have an unpaid checkout open in Stripe. Your promo code is still unused. Cancel checkout and activate the promo instead?

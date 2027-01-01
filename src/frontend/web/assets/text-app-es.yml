@@ -1094,7 +1094,7 @@ CountryAccessCheckout:
       validationError: Introduce una dirección de correo electrónico válida.
       sentToast: Revisa tu correo electrónico para encontrar el enlace seguro y completar el canje de tu código promocional.
       fullyRedeemed:
-        title: Se han agotado los usos de este código promocional
+        title: Canje del código promocional
         message: Ya se han cubierto todas las plazas de esta promoción.
       invalidCode: Este código promocional no es válido o ha caducado.
       checkoutPrompt: Tienes una compra pendiente de pago en Stripe. Aún no has usado tu código promocional. ¿Quieres cancelar la compra y activar la promoción?

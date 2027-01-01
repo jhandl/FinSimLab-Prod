@@ -1,9 +1,9 @@
 {
   "packId": "tax-lt",
   "country": "lt",
-  "deployId": "a2d3183adaadfca9170e1397b8730430af0874df",
+  "deployId": "02643e48a7a531fa781aee740a4e5a8154673de0",
   "algorithm": "AES-256-GCM",
   "payload": "payload.enc",
-  "nonce": "oxgFVoFA2ugoinv_",
-  "payloadSha256": "ac9b79f0249ec3ba5bf8856d072a31d3c8a2bd8bdb2725867158b280a1674c59"
+  "nonce": "KJUYUT5iNioV2-iZ",
+  "payloadSha256": "9b5c296f056de7a5df7884f13d2c1c678a85081d629d09d502c0d5a8c05fa176"
 }

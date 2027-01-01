@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "assetVersion": "20270101-3",
+  "assetVersion": "20270101-4",
   "surfaces": {
     "landing": {
       "structure": "/src/frontend/web/assets/ui-landing.yml"

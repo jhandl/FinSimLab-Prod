@@ -1065,7 +1065,7 @@ CountryAccessCheckout:
       validationError: Saisissez une adresse e-mail valide.
       sentToast: Consultez votre messagerie pour obtenir un lien sécurisé et terminer l’activation de votre code promotionnel.
       fullyRedeemed:
-        title: Ce code promo a atteint sa limite d’utilisation
+        title: Utilisation du code promo
         message: Toutes les places disponibles pour cette offre ont été prises.
       invalidCode: Ce code promotionnel est invalide ou a expiré.
       checkoutPrompt: Vous avez un achat en attente de paiement sur Stripe. Votre code promo est toujours disponible. Voulez-vous annuler cet achat et activer la promotion à la place ?

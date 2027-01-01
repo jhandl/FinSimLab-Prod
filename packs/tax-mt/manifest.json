@@ -1,9 +1,9 @@
 {
   "packId": "tax-mt",
   "country": "mt",
-  "deployId": "a2d3183adaadfca9170e1397b8730430af0874df",
+  "deployId": "02643e48a7a531fa781aee740a4e5a8154673de0",
   "algorithm": "AES-256-GCM",
   "payload": "payload.enc",
-  "nonce": "iin7igxc_LbUylzg",
-  "payloadSha256": "e2c0b0a0b7499d4afecc160fa5b8678c2646cff9cad48bb2dd85e26fc2fbf132"
+  "nonce": "J7X3NEc_37aJo-XP",
+  "payloadSha256": "83d0cebe7514d7fd6244b498d002bbb337da7c98482b969dbe5da82dd6e1f9a0"
 }

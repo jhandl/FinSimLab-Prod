@@ -1094,7 +1094,7 @@ CountryAccessCheckout:
       validationError: Inserisci un indirizzo email valido.
       sentToast: Controlla la posta elettronica per trovare il link sicuro con cui completare il riscatto del codice promozionale.
       fullyRedeemed:
-        title: Questo codice promozionale ha raggiunto il limite di utilizzi
+        title: Riscatto del codice promozionale
         message: Tutti i posti disponibili per questa promozione sono stati assegnati.
       invalidCode: Questo codice promozionale non è valido o è scaduto.
       checkoutPrompt: Hai un acquisto in attesa di pagamento su Stripe. Non hai ancora usato il codice promozionale. Vuoi annullare l’acquisto e attivare la promozione?
