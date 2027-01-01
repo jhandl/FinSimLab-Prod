@@ -4,13 +4,27 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
+  <script>
+    (function () {
+      const url = new URL(window.location.href);
+      const params = url.searchParams;
+      const promo = (params.get('promo') || params.get('gift') || '').trim();
+      if (!promo) return;
+      const checkout = (params.get('checkout') || '').trim().toLowerCase();
+      const billing = (params.get('billing') || '').trim().toLowerCase();
+      if (checkout === 'success' || checkout === 'cancel' || billing === 'portal' ||
+          params.get('recovery_token')?.trim() || params.get('verification-token')?.trim()) return;
+      url.pathname = '/';
+      window.location.replace(url.href);
+    })();
+  </script>
   <title>Financial Simulator</title>
   <link rel="icon" type="image/svg+xml" href="/src/frontend/web/ifs/IFS.svg?v=20260404-1">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/layout.css?v=20260721-data-table-intrinsic1">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/simulator.css?v=20261230-percent-align">
-  <link rel="stylesheet" href="/src/frontend/web/ifs/css/country-access.css?v=20261231-9">
+  <link rel="stylesheet" href="/src/frontend/web/ifs/css/country-access.css?v=20270101-1">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/event-wizard.css?v=20260712-guided-pair-align1">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/guided-setup.css?v=20260713-priority-cursor1">
   <link rel="stylesheet" href="/src/frontend/web/ifs/css/insights.css?v=20260706-6">
@@ -22,9 +36,9 @@
 
   
   <script>
-    window.FinSimTextManifestUrl = "/src/frontend/web/assets/text-languages.json?v=20270101-4";
+    window.FinSimTextManifestUrl = "/src/frontend/web/assets/text-languages.json?v=20270101-5";
   </script>
-  <script src="/lab/bundle.1798842466118.js" defer=""></script>
+  <script src="/lab/bundle.1798843374536.js" defer=""></script>
   
   
   

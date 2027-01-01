@@ -216,9 +216,7 @@ CountryAccessCheckout:
     recovery:
       actions: {}
     currentAccess: {}
-    gift:
-      fullyRedeemed: {}
-      actions: {}
+    gift: {}
     toasts:
       title: ''
     errorTitles: {}

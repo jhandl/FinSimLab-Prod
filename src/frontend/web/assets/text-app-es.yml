@@ -1087,33 +1087,16 @@ CountryAccessCheckout:
       expires: 'Caduca: {date}'
     gift:
       title: Canjear código promocional
-      copyAbove: Introduce tu correo electrónico y te enviaremos un enlace seguro para completar el canje de este código promocional.
-      copyBelow: Lo necesitamos para identificar tu licencia en caso de que uses otro dispositivo o borres el almacenamiento del navegador.
-      emailLabel: Correo electrónico
-      emailPlaceholder: name@example.com
-      validationError: Introduce una dirección de correo electrónico válida.
-      sentToast: Revisa tu correo electrónico para encontrar el enlace seguro y completar el canje de tu código promocional.
-      fullyRedeemed:
-        title: Canje del código promocional
-        message: Ya se han cubierto todas las plazas de esta promoción.
-      invalidCode: Este código promocional no es válido o ha caducado.
       checkoutPrompt: Tienes una compra pendiente de pago en Stripe. Aún no has usado tu código promocional. ¿Quieres cancelar la compra y activar la promoción?
       keepCheckout: Mantener compra
       cancelCheckout: Cancelar compra
       checkoutPending: Hay una compra en curso. Aún no has usado tu código promocional. Comprueba el estado del pago antes de volver a abrir el enlace de la promoción.
       paidActive: Tu plan de pago está activo. Aún no has usado tu código promocional.
-      activeSubscriptionExists: Este navegador ya tiene un plan activo. Abre Planes para gestionarlo o usa otro navegador o dispositivo para esta promoción.
-      rateLimited: Se envió un enlace seguro recientemente. Espera unos minutos antes de solicitar otro.
-      actions:
-        cancel: Cancelar
-        continue: Enviar enlace
-        redeeming: Enviando...
     toasts:
       countriesUpdated: Países actualizados
       tierChangeSubmitted: Cambio de plan enviado
       planCanceledAndRefunded: 'Stripe ha confirmado el reembolso. Tu acceso se ha actualizado.'
     errorTitles:
-      gift: Código promocional no disponible
       checkout: Pago no disponible
       tierChange: Error al cambiar de plan
       countryUpdate: Error al actualizar países

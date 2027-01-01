@@ -41,6 +41,26 @@ CountryNames:
   ch: Svizzera
   pt: Portogallo
   ar: Argentina
+PromoRedemption:
+  title: Riscatto del codice promozionale
+  checking: Verifica del codice promozionale in corso…
+  copyAbove: Inserisci il tuo indirizzo email e ti invieremo un link sicuro per completare il riscatto di questo codice promozionale.
+  copyBelow: Ci serve per identificare la tua licenza se usi un altro dispositivo o cancelli i dati memorizzati nel browser.
+  emailLabel: Email
+  emailPlaceholder: nome@example.com
+  validationError: Inserisci un indirizzo email valido.
+  sent: Controlla la posta elettronica per trovare il link sicuro con cui completare il riscatto del codice promozionale.
+  fullyRedeemed: Tutti i posti disponibili per questa promozione sono stati assegnati.
+  invalidCode: Questo codice promozionale non è valido o è scaduto.
+  rateLimited: È stato inviato di recente un link sicuro. Attendi qualche minuto prima di richiederne un altro.
+  activeSubscriptionExists: In questo browser è già attivo un piano di accesso per paese. Apri «Piani per paese» nel simulatore per gestirlo oppure usa un altro browser o dispositivo per questa promozione.
+  unavailable: Codice promozionale non disponibile
+  failed: Non è stato possibile elaborare questo codice promozionale. Riprova più tardi.
+  actions:
+    close: Chiudi
+    cancel: Annulla
+    continue: Invia link
+    redeeming: Invio in corso...
 page:
   title: FinSimLab | Laboratorio di simulazione finanziaria
   brand:

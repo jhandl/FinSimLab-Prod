@@ -1058,33 +1058,16 @@ CountryAccessCheckout:
       expires: "Expiration\_: {date}"
     gift:
       title: Utiliser un code promo
-      copyAbove: Saisissez votre adresse e-mail et nous vous enverrons un lien sécurisé pour finaliser l’activation de ce code promo.
-      copyBelow: Nous avons besoin de cette adresse pour identifier votre licence si vous utilisez un autre appareil ou effacez les données stockées par votre navigateur.
-      emailLabel: Adresse e-mail
-      emailPlaceholder: nom@example.com
-      validationError: Saisissez une adresse e-mail valide.
-      sentToast: Consultez votre messagerie pour obtenir un lien sécurisé et terminer l’activation de votre code promotionnel.
-      fullyRedeemed:
-        title: Utilisation du code promo
-        message: Toutes les places disponibles pour cette offre ont été prises.
-      invalidCode: Ce code promotionnel est invalide ou a expiré.
       checkoutPrompt: Vous avez un achat en attente de paiement sur Stripe. Votre code promo est toujours disponible. Voulez-vous annuler cet achat et activer la promotion à la place ?
       keepCheckout: Garder l’achat
       cancelCheckout: Annuler l’achat
       checkoutPending: Un achat est en cours. Vous n’avez pas encore utilisé votre code promo. Vérifiez l’état du paiement avant de rouvrir le lien de la promotion.
       paidActive: Votre formule payante est active. Vous n’avez pas encore utilisé votre code promo.
-      activeSubscriptionExists: "Une formule d’accès par pays est déjà active dans ce navigateur. Ouvrez «\_Formules par pays\_» pour la gérer ou utilisez un autre navigateur ou appareil pour profiter de cette offre."
-      rateLimited: Un lien sécurisé a été envoyé récemment. Veuillez patienter quelques minutes avant d’en demander un autre.
-      actions:
-        cancel: Annuler
-        continue: Envoyer le lien
-        redeeming: Envoi en cours…
     toasts:
       countriesUpdated: Pays mis à jour
       tierChangeSubmitted: Demande de changement de formule envoyée
       planCanceledAndRefunded: 'Stripe a confirmé le remboursement. Votre accès a été mis à jour.'
     errorTitles:
-      gift: Code promotionnel indisponible
       checkout: Paiement indisponible
       tierChange: Échec du changement de formule
       countryUpdate: Échec de la mise à jour des pays

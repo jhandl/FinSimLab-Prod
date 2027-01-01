@@ -114,6 +114,104 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Promo links */
+body:has(#promo-dialog[open]) {
+  overflow: hidden;
+}
+
+#promo-dialog {
+  margin: auto;
+  width: min(26rem, 92vw);
+  padding: var(--space-6);
+  color: var(--neutral-800);
+  background: var(--bg-card);
+  border: none;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+}
+
+#promo-dialog::backdrop {
+  background: rgba(15, 20, 25, 0.48);
+}
+
+#promo-title {
+  padding-inline-end: var(--space-6);
+  font-size: var(--text-xl);
+}
+
+#promo-dialog p {
+  margin-top: var(--space-4);
+  line-height: 1.5;
+  color: var(--neutral-700);
+}
+
+#promo-dialog button {
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+#promo-dialog .promo-close {
+  position: absolute;
+  top: var(--space-3);
+  inset-inline-end: var(--space-3);
+  width: 3rem;
+  height: 3rem;
+  background: transparent;
+  color: var(--neutral-700);
+  font-size: var(--text-2xl);
+}
+
+#promo-dialog input {
+  width: 100%;
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  border: 1px solid var(--neutral-500);
+  border-radius: var(--radius-sm);
+  font: inherit;
+}
+
+#promo-dialog :focus-visible {
+  outline: 2px solid var(--primary-600);
+  outline-offset: 2px;
+}
+
+#promo-dialog #promo-help,
+#promo-dialog #promo-error {
+  font-size: var(--text-sm);
+  margin-top: var(--space-2);
+}
+
+#promo-dialog #promo-error {
+  color: #b42318;
+}
+
+#promo-dialog .promo-actions:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+#promo-dialog .promo-actions button {
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  color: white;
+  background: var(--primary-600);
+}
+
+#promo-dialog .promo-actions .promo-cancel {
+  color: var(--neutral-800);
+  background: var(--neutral-200);
+}
+
+#promo-dialog button:disabled {
+  opacity: 0.65;
+  cursor: progress;
+}
+
 /* Container - refined width */
 .container {
   width: 100%;

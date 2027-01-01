@@ -41,6 +41,26 @@ CountryNames:
   ch: Switzerland
   pt: Portugal
   ar: Argentina
+PromoRedemption:
+  title: Promo Code Redemption
+  checking: Checking this promo code…
+  copyAbove: Enter your email and we'll send a secure link to finish redeeming this promo code.
+  copyBelow: We need it to identify your license if you use another device or clear your browser storage.
+  emailLabel: Email
+  emailPlaceholder: name@example.com
+  validationError: Enter a valid email address.
+  sent: Check your email for a secure link to finish redeeming your promo code.
+  fullyRedeemed: All available places for this promotion have been claimed.
+  invalidCode: This promo code is not valid or has expired.
+  rateLimited: A secure link was sent recently. Please wait a few minutes before requesting another one.
+  activeSubscriptionExists: This browser already has an active Country Plan. Open Country Plans in the Lab to manage it, or use another browser or device for this promo.
+  unavailable: Promo Code Unavailable
+  failed: We couldn’t process this promo code. Please try again later.
+  actions:
+    close: Close
+    cancel: Cancel
+    continue: Send link
+    redeeming: Sending...
 page:
   title: FinSimLab | Finance Simulation Lab
   brand:

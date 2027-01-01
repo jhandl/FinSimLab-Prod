@@ -41,6 +41,26 @@ CountryNames:
   ch: Suisse
   pt: Portugal
   ar: Argentine
+PromoRedemption:
+  title: Utilisation du code promo
+  checking: Vérification du code promo…
+  copyAbove: Saisissez votre adresse e-mail et nous vous enverrons un lien sécurisé pour finaliser l’activation de ce code promo.
+  copyBelow: Nous avons besoin de cette adresse pour identifier votre licence si vous utilisez un autre appareil ou effacez les données stockées par votre navigateur.
+  emailLabel: Adresse e-mail
+  emailPlaceholder: nom@example.com
+  validationError: Saisissez une adresse e-mail valide.
+  sent: Consultez votre messagerie pour obtenir un lien sécurisé et terminer l’activation de votre code promotionnel.
+  fullyRedeemed: Toutes les places disponibles pour cette offre ont été prises.
+  invalidCode: Ce code promotionnel est invalide ou a expiré.
+  rateLimited: Un lien sécurisé a été envoyé récemment. Veuillez patienter quelques minutes avant d’en demander un autre.
+  activeSubscriptionExists: Une formule d’accès par pays est déjà active dans ce navigateur. Ouvrez « Formules par pays » dans le simulateur pour la gérer ou utilisez un autre navigateur ou appareil pour profiter de cette offre.
+  unavailable: Code promotionnel indisponible
+  failed: Nous n’avons pas pu traiter ce code promo. Veuillez réessayer plus tard.
+  actions:
+    close: Fermer
+    cancel: Annuler
+    continue: Envoyer le lien
+    redeeming: Envoi en cours…
 page:
   title: FinSimLab | Laboratoire de simulation financière
   brand:

@@ -41,6 +41,26 @@ CountryNames:
   ch: Schweiz
   pt: Portugal
   ar: Argentinien
+PromoRedemption:
+  title: Einlösung des Aktionscodes
+  checking: Aktionscode wird geprüft…
+  copyAbove: Gib deine E-Mail-Adresse ein. Wir senden dir einen sicheren Link, über den du die Einlösung dieses Aktionscodes abschließen kannst.
+  copyBelow: Wir benötigen deine E-Mail-Adresse, um deine Lizenz zu identifizieren, wenn du ein anderes Gerät verwendest oder deinen Browserspeicher leerst.
+  emailLabel: E-Mail-Adresse
+  emailPlaceholder: name@example.com
+  validationError: Gib eine gültige E-Mail-Adresse ein.
+  sent: Prüfe dein E-Mail-Postfach. Dort findest du einen sicheren Link, mit dem du deinen Aktionscode abschließend einlösen kannst.
+  fullyRedeemed: Alle Plätze für diese Aktion sind vergeben.
+  invalidCode: Dieser Aktionscode ist ungültig oder abgelaufen.
+  rateLimited: Vor Kurzem wurde ein sicherer Link versendet. Bitte warte einige Minuten, bevor du einen weiteren anforderst.
+  activeSubscriptionExists: In diesem Browser ist bereits ein Ländertarif aktiv. Öffne im Lab „Ländertarife“, um ihn zu verwalten, oder nutze für diese Aktion einen anderen Browser oder ein anderes Gerät.
+  unavailable: Aktionscode nicht verfügbar
+  failed: Wir konnten diesen Aktionscode nicht verarbeiten. Bitte versuche es später erneut.
+  actions:
+    close: Schließen
+    cancel: Abbrechen
+    continue: Link senden
+    redeeming: Wird gesendet …
 page:
   title: FinSimLab | Labor für Finanzsimulationen
   brand:

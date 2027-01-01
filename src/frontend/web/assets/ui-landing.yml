@@ -1,6 +1,8 @@
 LanguageSelector: {}
 LanguageNames: {}
 CountryNames: {}
+PromoRedemption:
+  actions: {}
 page:
   language: en
   brand: {}

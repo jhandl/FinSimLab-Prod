@@ -41,6 +41,26 @@ CountryNames:
   ch: Suiza
   pt: Portugal
   ar: Argentina
+PromoRedemption:
+  title: Canje del código promocional
+  checking: Comprobando el código promocional…
+  copyAbove: Introduce tu correo electrónico y te enviaremos un enlace seguro para completar el canje de este código promocional.
+  copyBelow: Lo necesitamos para identificar tu licencia en caso de que uses otro dispositivo o borres el almacenamiento del navegador.
+  emailLabel: Correo electrónico
+  emailPlaceholder: name@example.com
+  validationError: Introduce una dirección de correo electrónico válida.
+  sent: Revisa tu correo electrónico para encontrar el enlace seguro y completar el canje de tu código promocional.
+  fullyRedeemed: Ya se han cubierto todas las plazas de esta promoción.
+  invalidCode: Este código promocional no es válido o ha caducado.
+  rateLimited: Se envió un enlace seguro recientemente. Espera unos minutos antes de solicitar otro.
+  activeSubscriptionExists: Este navegador ya tiene un plan activo. Abre Planes en el simulador para gestionarlo o usa otro navegador o dispositivo para esta promoción.
+  unavailable: Código promocional no disponible
+  failed: No hemos podido procesar este código promocional. Vuelve a intentarlo más tarde.
+  actions:
+    close: Cerrar
+    cancel: Cancelar
+    continue: Enviar enlace
+    redeeming: Enviando...
 page:
   title: FinSimLab | Laboratorio de simulación financiera
   brand:

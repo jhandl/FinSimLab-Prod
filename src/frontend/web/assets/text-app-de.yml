@@ -1087,33 +1087,16 @@ CountryAccessCheckout:
       expires: 'Läuft ab: {date}'
     gift:
       title: Aktionscode einlösen
-      copyAbove: Gib deine E-Mail-Adresse ein. Wir senden dir einen sicheren Link, über den du die Einlösung dieses Aktionscodes abschließen kannst.
-      copyBelow: Wir benötigen deine E-Mail-Adresse, um deine Lizenz zu identifizieren, wenn du ein anderes Gerät verwendest oder deinen Browserspeicher leerst.
-      emailLabel: E-Mail-Adresse
-      emailPlaceholder: name@example.com
-      validationError: Gib eine gültige E-Mail-Adresse ein.
-      sentToast: Prüfe dein E-Mail-Postfach. Dort findest du einen sicheren Link, mit dem du deinen Aktionscode abschließend einlösen kannst.
-      fullyRedeemed:
-        title: Einlösung des Aktionscodes
-        message: Alle Plätze für diese Aktion sind vergeben.
-      invalidCode: Dieser Aktionscode ist ungültig oder abgelaufen.
       checkoutPrompt: Du hast bei Stripe noch einen offenen Kauf. Dein Aktionscode ist noch ungenutzt. Möchtest du den Kauf abbrechen und stattdessen den Aktionscode einlösen?
       keepCheckout: Kauf offen lassen
       cancelCheckout: Kauf abbrechen
       checkoutPending: Ein Kauf läuft bereits. Dein Aktionscode ist noch ungenutzt. Prüfe den Zahlungsstatus, bevor du den Link zur Aktion erneut öffnest.
       paidActive: Dein kostenpflichtiger Tarif ist aktiv. Dein Aktionscode ist noch ungenutzt.
-      activeSubscriptionExists: In diesem Browser ist bereits ein Ländertarif aktiv. Öffne „Ländertarife“, um ihn zu verwalten, oder nutze für diese Aktion einen anderen Browser oder ein anderes Gerät.
-      rateLimited: Vor Kurzem wurde ein sicherer Link versendet. Bitte warte einige Minuten, bevor du einen weiteren anforderst.
-      actions:
-        cancel: Abbrechen
-        continue: Link senden
-        redeeming: Wird gesendet …
     toasts:
       countriesUpdated: Länder aktualisiert
       tierChangeSubmitted: Tarifwechsel beantragt
       planCanceledAndRefunded: 'Stripe hat die Rückerstattung bestätigt. Ihr Zugang wurde aktualisiert.'
     errorTitles:
-      gift: Aktionscode nicht verfügbar
       checkout: Bezahlvorgang nicht verfügbar
       tierChange: Tarifwechsel fehlgeschlagen
       countryUpdate: Aktualisierung der Länder fehlgeschlagen

@@ -1087,33 +1087,16 @@ CountryAccessCheckout:
       expires: 'Scadenza: {date}'
     gift:
       title: Riscatta codice promozionale
-      copyAbove: Inserisci il tuo indirizzo email e ti invieremo un link sicuro per completare il riscatto di questo codice promozionale.
-      copyBelow: Ci serve per identificare la tua licenza se usi un altro dispositivo o cancelli i dati memorizzati nel browser.
-      emailLabel: Email
-      emailPlaceholder: nome@example.com
-      validationError: Inserisci un indirizzo email valido.
-      sentToast: Controlla la posta elettronica per trovare il link sicuro con cui completare il riscatto del codice promozionale.
-      fullyRedeemed:
-        title: Riscatto del codice promozionale
-        message: Tutti i posti disponibili per questa promozione sono stati assegnati.
-      invalidCode: Questo codice promozionale non è valido o è scaduto.
       checkoutPrompt: Hai un acquisto in attesa di pagamento su Stripe. Non hai ancora usato il codice promozionale. Vuoi annullare l’acquisto e attivare la promozione?
       keepCheckout: Mantieni l’acquisto
       cancelCheckout: Annulla l’acquisto
       checkoutPending: È in corso un acquisto. Non hai ancora usato il codice promozionale. Verifica lo stato del pagamento prima di riaprire il link della promozione.
       paidActive: Il tuo piano a pagamento è attivo. Non hai ancora usato il codice promozionale.
-      activeSubscriptionExists: In questo browser è già attivo un piano di accesso per paese. Apri «Piani per paese» per gestirlo oppure usa un altro browser o dispositivo per questa promozione.
-      rateLimited: È stato inviato di recente un link sicuro. Attendi qualche minuto prima di richiederne un altro.
-      actions:
-        cancel: Annulla
-        continue: Invia link
-        redeeming: Invio in corso...
     toasts:
       countriesUpdated: Paesi aggiornati
       tierChangeSubmitted: Richiesta di cambio piano inviata
       planCanceledAndRefunded: 'Stripe ha confermato il rimborso. Il tuo accesso è stato aggiornato.'
     errorTitles:
-      gift: Codice promozionale non disponibile
       checkout: Pagamento non disponibile
       tierChange: Cambio piano non riuscito
       countryUpdate: Aggiornamento dei paesi non riuscito
