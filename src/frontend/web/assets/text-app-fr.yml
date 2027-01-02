@@ -1063,6 +1063,8 @@ CountryAccessCheckout:
       cancelCheckout: Annuler l’achat
       checkoutPending: Un achat est en cours. Vous n’avez pas encore utilisé votre code promo. Vérifiez l’état du paiement avant de rouvrir le lien de la promotion.
       paidActive: Votre formule payante est active. Vous n’avez pas encore utilisé votre code promo.
+      promoActive: Votre offre reste active. Pour la remplacer, le nouveau code doit couvrir tous vos pays actuels et au moins un pays de plus. Vous n’avez pas utilisé ce code.
+      unavailable: Ce code promo a expiré ou n’est plus disponible. Votre accès reste inchangé.
     toasts:
       countriesUpdated: Pays mis à jour
       tierChangeSubmitted: Demande de changement de formule envoyée
@@ -1096,7 +1098,7 @@ CountryAccessCheckout:
         action: Continuer à planifier
       gift:
         eyebrow: Offre promotionnelle activée
-        message: Votre code promotionnel a été confirmé et vos pays sont disponibles.
+        message: Vos pays sont disponibles. Votre accès promotionnel prend fin le {date}.
         action: Commencer à planifier
         activation:
           eyebrow: Activation de votre offre promotionnelle

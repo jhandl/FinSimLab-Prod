@@ -1092,6 +1092,8 @@ CountryAccessCheckout:
       cancelCheckout: Cancelar compra
       checkoutPending: Hay una compra en curso. Aún no has usado tu código promocional. Comprueba el estado del pago antes de volver a abrir el enlace de la promoción.
       paidActive: Tu plan de pago está activo. Aún no has usado tu código promocional.
+      promoActive: Tu promoción sigue activa. Para sustituirla, el nuevo código debe incluir todos tus países actuales y al menos uno más. No has usado este código.
+      unavailable: Este código promocional ha caducado o ya no está disponible. Tu acceso no ha cambiado.
     toasts:
       countriesUpdated: Países actualizados
       tierChangeSubmitted: Cambio de plan enviado
@@ -1125,7 +1127,7 @@ CountryAccessCheckout:
         action: Continuar planificando
       gift:
         eyebrow: Promoción activada
-        message: Tu código promocional ha sido confirmado y tus países están listos.
+        message: Tus países ya están disponibles. Tu acceso promocional termina el {date}.
         action: Empezar a planificar
         activation:
           eyebrow: Activando tu promoción

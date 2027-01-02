@@ -1092,6 +1092,8 @@ CountryAccessCheckout:
       cancelCheckout: Kauf abbrechen
       checkoutPending: Ein Kauf läuft bereits. Dein Aktionscode ist noch ungenutzt. Prüfe den Zahlungsstatus, bevor du den Link zur Aktion erneut öffnest.
       paidActive: Dein kostenpflichtiger Tarif ist aktiv. Dein Aktionscode ist noch ungenutzt.
+      promoActive: Deine aktuelle Aktion bleibt aktiv. Der neue Code muss alle deine bisherigen Länder und mindestens ein weiteres abdecken. Du hast diesen Code noch nicht eingelöst.
+      unavailable: Dieser Aktionscode ist abgelaufen oder nicht mehr verfügbar. Dein Zugang bleibt unverändert.
     toasts:
       countriesUpdated: Länder aktualisiert
       tierChangeSubmitted: Tarifwechsel beantragt
@@ -1125,7 +1127,7 @@ CountryAccessCheckout:
         action: Planung fortsetzen
       gift:
         eyebrow: Aktionscode aktiviert
-        message: Dein Aktionscode wurde bestätigt und deine Länder sind jetzt verfügbar.
+        message: Deine Länder sind jetzt verfügbar. Dein Aktionszeitraum endet am {date}.
         action: Planung starten
         activation:
           eyebrow: Dein Aktionscode wird aktiviert

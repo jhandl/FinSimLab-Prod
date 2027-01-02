@@ -45,7 +45,7 @@ PromoRedemption:
   title: Utilisation du code promo
   checking: Vérification du code promo…
   copyAbove: Saisissez votre adresse e-mail et nous vous enverrons un lien sécurisé pour finaliser l’activation de ce code promo.
-  copyBelow: Nous avons besoin de cette adresse pour identifier votre licence si vous utilisez un autre appareil ou effacez les données stockées par votre navigateur.
+  copyBelow: Votre adresse e-mail vous permet de retrouver votre accès sur un autre appareil. Une offre qui ajoute des pays remplace votre offre actuelle et peut prendre fin plus tôt.
   emailLabel: Adresse e-mail
   emailPlaceholder: nom@example.com
   validationError: Saisissez une adresse e-mail valide.

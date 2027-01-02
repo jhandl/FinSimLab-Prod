@@ -45,7 +45,7 @@ PromoRedemption:
   title: Promo Code Redemption
   checking: Checking this promo code…
   copyAbove: Enter your email and we'll send a secure link to finish redeeming this promo code.
-  copyBelow: We need it to identify your license if you use another device or clear your browser storage.
+  copyBelow: Your email lets you recover access on another device. A promo that adds countries replaces your current promo and may end sooner.
   emailLabel: Email
   emailPlaceholder: name@example.com
   validationError: Enter a valid email address.

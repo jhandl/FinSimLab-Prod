@@ -1092,6 +1092,8 @@ CountryAccessCheckout:
       cancelCheckout: Cancel checkout
       checkoutPending: A purchase is in progress. Your promo code is still unused. Check your payment before trying the promo link again.
       paidActive: Your paid plan is active. Your promo code is still unused.
+      promoActive: Your current promo stays active. A new code must cover all your current countries and add at least one more. You haven’t used this code.
+      unavailable: This promo code has expired or is no longer available. Your access hasn’t changed.
     toasts:
       countriesUpdated: Countries updated
       tierChangeSubmitted: Tier change submitted
@@ -1125,7 +1127,7 @@ CountryAccessCheckout:
         action: Continue planning
       gift:
         eyebrow: Promo activated
-        message: Your promo code has been confirmed and your countries are ready.
+        message: Your countries are ready. Your promo access ends on {date}.
         action: Start planning
         activation:
           eyebrow: Activating your promo

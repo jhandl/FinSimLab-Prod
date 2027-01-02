@@ -45,7 +45,7 @@ PromoRedemption:
   title: Riscatto del codice promozionale
   checking: Verifica del codice promozionale in corso…
   copyAbove: Inserisci il tuo indirizzo email e ti invieremo un link sicuro per completare il riscatto di questo codice promozionale.
-  copyBelow: Ci serve per identificare la tua licenza se usi un altro dispositivo o cancelli i dati memorizzati nel browser.
+  copyBelow: Il tuo indirizzo email ti permette di recuperare l’accesso su un altro dispositivo. Una promozione che aggiunge paesi sostituisce quella attuale e può scadere prima.
   emailLabel: Email
   emailPlaceholder: nome@example.com
   validationError: Inserisci un indirizzo email valido.

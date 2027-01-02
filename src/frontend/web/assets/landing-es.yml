@@ -45,7 +45,7 @@ PromoRedemption:
   title: Canje del código promocional
   checking: Comprobando el código promocional…
   copyAbove: Introduce tu correo electrónico y te enviaremos un enlace seguro para completar el canje de este código promocional.
-  copyBelow: Lo necesitamos para identificar tu licencia en caso de que uses otro dispositivo o borres el almacenamiento del navegador.
+  copyBelow: Tu correo electrónico te permite recuperar el acceso en otro dispositivo. Si una promoción añade países a los que ya tienes, sustituye a la actual y puede terminar antes.
   emailLabel: Correo electrónico
   emailPlaceholder: name@example.com
   validationError: Introduce una dirección de correo electrónico válida.

@@ -45,7 +45,7 @@ PromoRedemption:
   title: Einlösung des Aktionscodes
   checking: Aktionscode wird geprüft…
   copyAbove: Gib deine E-Mail-Adresse ein. Wir senden dir einen sicheren Link, über den du die Einlösung dieses Aktionscodes abschließen kannst.
-  copyBelow: Wir benötigen deine E-Mail-Adresse, um deine Lizenz zu identifizieren, wenn du ein anderes Gerät verwendest oder deinen Browserspeicher leerst.
+  copyBelow: Mit deiner E-Mail-Adresse kannst du deinen Zugang auf einem anderen Gerät wiederherstellen. Eine Aktion, die weitere Länder freischaltet, ersetzt deine aktuelle Aktion und kann früher enden.
   emailLabel: E-Mail-Adresse
   emailPlaceholder: name@example.com
   validationError: Gib eine gültige E-Mail-Adresse ein.
