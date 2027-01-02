@@ -1787,8 +1787,8 @@ CoreCopy:
   validation:
     requiredField: Champ obligatoire
     customPercent: "Saisissez un pourcentage de 0\_% à {max}\_% pour {field}."
-    occupationalPensionMinimumAge: Seuls les régimes de retraite professionnels permettent de partir à la retraite avant {age} ans.
-    privatePensionMinimumAge: Pour les pensions de retraite privées, le départ à la retraite n’est généralement pas possible avant {age} ans.
+    occupationalPensionMinimumAge: Vérifiez si votre régime de retraite professionnel autorise les retraits avant {age} ans.
+    privatePensionMinimumAge: Vous pouvez partir à la retraite plus tôt, mais FinSimLab suppose que vous pouvez effectuer des retraits sur votre retraite privée à partir de {age} ans seulement.
     p1RetirementAgeRequired: L’âge de départ à la retraite de la personne 1 est obligatoire si son âge actuel est renseigné.
     p1CurrentAgeRequired: L’âge actuel de la personne 1 est obligatoire si son âge de départ à la retraite est renseigné.
     p2CurrentAgeRequired: L’âge actuel de la personne 2 est obligatoire si vous renseignez une information la concernant.

@@ -1834,8 +1834,8 @@ CoreCopy:
   validation:
     requiredField: Required field
     customPercent: 'Enter a percentage from 0% to {max}% for {field}.'
-    occupationalPensionMinimumAge: Only occupational pension schemes allow retirement before age {age}.
-    privatePensionMinimumAge: Private pensions don't normally allow retirement before age {age}.
+    occupationalPensionMinimumAge: Check whether your occupational pension allows withdrawals before age {age}.
+    privatePensionMinimumAge: You can retire earlier, but FinSimLab waits until age {age} to draw from your private pension.
     p1RetirementAgeRequired: Person 1 Retirement Age is required if Person 1 Current Age is provided.
     p1CurrentAgeRequired: Person 1 Current Age is required if Person 1 Retirement Age is provided.
     p2CurrentAgeRequired: Person 2 Current Age is required if any Person 2 detail is provided.

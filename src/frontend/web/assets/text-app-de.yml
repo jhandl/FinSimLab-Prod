@@ -1834,8 +1834,8 @@ CoreCopy:
   validation:
     requiredField: Pflichtfeld
     customPercent: "Gib für {field} einen Prozentsatz von 0\_% bis {max}\_% ein."
-    occupationalPensionMinimumAge: Nur mit einer betrieblichen Altersvorsorge kannst du vor deinem {age}. Geburtstag in den Ruhestand gehen.
-    privatePensionMinimumAge: Bei privaten Renten ist der Renteneintritt in der Regel erst ab {age} Jahren möglich.
+    occupationalPensionMinimumAge: Prüfe, ob deine betriebliche Altersvorsorge Entnahmen vor dem Alter von {age} Jahren erlaubt.
+    privatePensionMinimumAge: Du kannst früher in Rente gehen, aber FinSimLab berücksichtigt Entnahmen aus deiner privaten Altersvorsorge erst ab {age} Jahren.
     p1RetirementAgeRequired: Für Person 1 ist das Renteneintrittsalter erforderlich, wenn das aktuelle Alter angegeben ist.
     p1CurrentAgeRequired: Für Person 1 ist das aktuelle Alter erforderlich, wenn das Renteneintrittsalter angegeben ist.
     p2CurrentAgeRequired: Wenn du Angaben zu Person 2 machst, musst du auch das aktuelle Alter von Person 2 angeben.

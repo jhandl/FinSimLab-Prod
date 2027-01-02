@@ -1834,8 +1834,8 @@ CoreCopy:
   validation:
     requiredField: Campo obbligatorio
     customPercent: Inserisci una percentuale compresa tra 0% e {max}% per {field}.
-    occupationalPensionMinimumAge: Solo i regimi pensionistici professionali consentono di andare in pensione prima di compiere {age} anni.
-    privatePensionMinimumAge: Di norma, le pensioni private non consentono di andare in pensione prima di compiere {age} anni.
+    occupationalPensionMinimumAge: Verifica se il tuo fondo pensione aziendale consente prelievi prima dei {age} anni.
+    privatePensionMinimumAge: Puoi andare in pensione prima, ma FinSimLab presume che tu possa effettuare prelievi dalla pensione privata solo a partire dai {age} anni.
     p1RetirementAgeRequired: L’età di pensionamento della persona 1 è obbligatoria se hai indicato l’età attuale della persona 1.
     p1CurrentAgeRequired: L’età attuale della persona 1 è obbligatoria se hai indicato l’età di pensionamento della persona 1.
     p2CurrentAgeRequired: L’età attuale della persona 2 è obbligatoria se hai inserito dati relativi alla persona 2.

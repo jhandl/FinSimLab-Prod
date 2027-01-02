@@ -1834,8 +1834,8 @@ CoreCopy:
   validation:
     requiredField: Campo obligatorio
     customPercent: Introduce un porcentaje entre 0% y {max}% para {field}.
-    occupationalPensionMinimumAge: Solo los planes de pensiones de empleo permiten el retiro antes de los {age} años.
-    privatePensionMinimumAge: Las pensiones privadas normalmente no permiten el retiro antes de los {age} años.
+    occupationalPensionMinimumAge: Comprueba si tu plan de pensiones de empleo permite retiros antes de los {age} años.
+    privatePensionMinimumAge: Puedes jubilarte antes, pero FinSimLab supone que solo puedes retirar dinero de tu pensión privada a partir de los {age} años.
     p1RetirementAgeRequired: La edad de retiro de la persona 1 es obligatoria si se indica la edad actual de la persona 1.
     p1CurrentAgeRequired: La edad actual de la persona 1 es obligatoria si se indica la edad de retiro de la persona 1.
     p2CurrentAgeRequired: La edad actual de la persona 2 es obligatoria si se indica cualquier dato de la persona 2.
