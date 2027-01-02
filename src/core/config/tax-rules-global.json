@@ -1,6 +1,10 @@
 {
   "version": "1.0",
 
+  "currencyFX": {
+    "EUR": { "perEur": 1, "inflation": 2 }
+  },
+
   "countries": {
     "xx": {
       "name": "Sandbox",
@@ -52,6 +56,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.9138,
         "exchangeRate": { "perEur": 1 }
@@ -82,6 +87,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.7375,
         "exchangeRate": { "perEur": 1 }
@@ -123,6 +129,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 3.6342,
         "exchangeRate": { "perEur": 1 }
@@ -204,6 +211,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.1845,
         "exchangeRate": { "perEur": 1 }
@@ -265,6 +273,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 1.8676,
         "exchangeRate": { "perEur": 1 }
@@ -301,6 +310,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.3524,
         "exchangeRate": { "perEur": 1 }
@@ -340,6 +350,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.4657,
         "exchangeRate": { "perEur": 1 }
@@ -374,6 +385,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.0069,
         "exchangeRate": { "perEur": 1 }
@@ -403,6 +415,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.2275,
         "exchangeRate": { "perEur": 1 }
@@ -528,6 +541,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.0294,
         "exchangeRate": { "perEur": 1 }
@@ -558,6 +572,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.6432,
         "exchangeRate": { "perEur": 1 }
@@ -588,6 +603,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 4.205,
         "exchangeRate": { "perEur": 1 }
@@ -707,6 +723,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 3.1203,
         "exchangeRate": { "perEur": 1 }
@@ -740,6 +757,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.4182,
         "exchangeRate": { "perEur": 1 }
@@ -782,6 +800,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 1.8763,
         "exchangeRate": { "perEur": 1 }
@@ -857,6 +876,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 3.9116,
         "exchangeRate": { "perEur": 1 }
@@ -889,6 +909,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.25,
         "exchangeRate": { "perEur": 1 }
@@ -966,6 +987,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.2103,
         "exchangeRate": { "perEur": 1 }
@@ -1053,6 +1075,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 4.0514,
         "exchangeRate": { "perEur": 1 }
@@ -1088,6 +1111,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 3.3918,
         "exchangeRate": { "perEur": 1 }
@@ -1126,6 +1150,7 @@
         }
       },
       "currencyCode": "EUR",
+      "sharedCurrencyFX": true,
       "economicData": {
         "inflation": 2.5736,
         "exchangeRate": { "perEur": 1 }
